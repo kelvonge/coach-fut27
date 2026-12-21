@@ -1,6 +1,6 @@
 // Service worker : l'app s'ouvre même hors connexion.
 // Le rapport (data/report.json) est toujours redemandé au réseau d'abord.
-const CACHE = "coach-fut27-v2";
+const CACHE = "coach-fut27-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {

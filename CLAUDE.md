@@ -18,7 +18,11 @@ Une app compagnon FC 27 Ultimate Team **aussi complète que FUTBIN, EasySBC et F
 
 ## Contrat des données
 
-`app/data/report.json` : `updated` (ISO UTC), `resume`, `a_faire[]`, `classement[]` {nom, type, nouveau, recompense, cout, expiration, tier S/A/B/C/Skip, verdict, raison}, `grind` {chaine[], etapes[{nom, entree, sortie, repetitions, reglage}], garder}, `meta` {updated, postes[{poste, joueurs[{nom, carte, note, meta, prix, budget, acceleration, body, playstyles, pourquoi}]}], body_types[{poste, conseil}]}, `tactiques` {updated, liste[{nom, createur, role, formation, code, popularite, defense, construction, ligne, style}]}, `sources[]` {url, title}.
+`app/data/report.json` : `updated` (ISO UTC), `resume`, `a_faire[]`, `classement[]` {nom, type, nouveau, recompense, cout, expiration, tier S/A/B/C/Skip, verdict, raison}, `grind` {chaine[], etapes[{nom, entree, sortie, repetitions, reglage}], garder}, `meta` {updated, postes[{poste, joueurs[{nom, carte, note, meta, prix, budget, acceleration, body, playstyles, pourquoi}]}], body_types[{poste, conseil}]}, `tactiques` {updated, liste[{nom, createur, role, formation, code, popularite, defense, construction, ligne, style}]}, `sources[]` {url, title}, `evolutions` {updated, liste[{nom, tier, conditions, gains, cout, expiration, chaine, candidats}]}, `objectifs` {updated, liste[{nom, type, reste, recompense, expiration}], semaine[{jour, quoi}]}, `marche` {updated, conseils[], suivi[{nom, carte, prix, variation, historique[nombres]}]}.
+
+`app/data/club.json` (synchro EasySBC à la demande) : `updated`, `source`, `nom`, `valeur`, `joueurs_total`, `fodder` {score_total, par_note[{note, nb, score}]}, `equipe` {nom, formation, meta, collectif, joueurs[{nom, poste, note, meta}]}, `recos[{source, poste, sort, entre, cout, meta_joueur, gain_equipe, collectif}]}, `evolution_conseillee` {joueur, meta_apres, gain}, `sbc_conseille`.
+
+`app/data/report.sample.json` : données factices pour tester (`index.html?data=sample`).
 
 - Pour ajouter des données : **ajoute un nouveau champ ou un nouveau fichier** (`app/data/evolutions.json`, `app/data/joueurs.json`…), ne renomme et ne supprime jamais un champ existant. L'app doit fonctionner si un champ manque.
 - Si un champ nouveau doit être rempli chaque soir, **mets aussi à jour le prompt de la tâche planifiée « Rapport FUT 27 du soir »** (sinon le champ restera vide) et dis-le à Kelvin.
@@ -35,10 +39,12 @@ Une app compagnon FC 27 Ultimate Team **aussi complète que FUTBIN, EasySBC et F
 
 ## Fonctions visées (feuille de route)
 
-Fait : Jour (rapport + grind à cocher + compteur Winter Wildcards), SBC (classement), Grind (chaîne + réglages FC Enhancer), Méta (par poste et budget), Tactiques (codes à copier), Équipe (photo EasySBC).
+Fait : Jour (« Que faire maintenant ? » + grind à cocher + compteur Winter Wildcards), Club (inventaire du fodder, cartes les plus rentables, calculateur de recyclage, meilleurs changements, à ne jamais brûler), SBC (classement), Méta, et dans « Plus » : Grind et FC Enhancer, Évolutions, Objectifs et semaine, Marché (prix suivis + conseils), Tactiques, Équipe méta.
+
+Navigation : 5 onglets en bas (Jour, Club, SBC, Méta, Plus) ; les autres vues s'ouvrent depuis « Plus » (`#reglages`, `#evolutions`, `#objectifs`, `#marche`, `#tactiques`, `#equipe`).
 
 À faire, dans cet ordre conseillé :
-1. **Recherche de joueurs** façon FUTBIN : barre de recherche, fiche joueur (note, note méta, prix, accélération, body type, PlayStyles+, versions), favoris.
+1. **Recherche de joueurs** façon FUTBIN (prochaine étape) : barre de recherche, fiche joueur (note, note méta, prix, accélération, body type, PlayStyles+, versions), favoris.
 2. **Évolutions et chaînes d'évolution** façon EasySBC : conditions, gains, ordre de la chaîne, candidats conseillés.
 3. **Détail d'un SBC** : coût, solution type, réglage FC Enhancer prêt à recopier, historique de la note.
 4. **Suivi de prix** des joueurs favoris (prix relevés chaque soir, petite courbe).
@@ -46,6 +52,12 @@ Fait : Jour (rapport + grind à cocher + compteur Winter Wildcards), SBC (classe
 6. **Mon club** : import manuel (coller un texte ou une capture analysée par Claude) pour des conseils sur ses vrais joueurs.
 
 Chaque fonction = un onglet ou une vue, routée par `#nom` dans l'adresse.
+
+## Synchroniser le club (« synchronise mon club »)
+
+1. Ouvre EasySBC dans le navigateur (easysbc.io/fr/my-club). Si la page demande une connexion, utilise l'outil de connexion du navigateur : Kelvin tape lui-même son mot de passe.
+2. Lis : l'aperçu (valeur, équipe active, note méta, collectif), `my-club/sbc-fodder-breakdown` (note, nb, score), `my-club/recommendations` (appuie sur « Mettre à jour les recommandations » si elles ont plus d'un jour), et la carte d'évolution conseillée.
+3. Réécris `app/data/club.json` au même format, vérifie le JSON, commit « Synchro du club AAAA-MM-JJ », push. Ne lis pas la liste complète des joueurs (trop longue) sauf si Kelvin le demande.
 
 ## Travailler sans gaspiller (important)
 

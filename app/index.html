@@ -55,7 +55,8 @@ header h1 b{color:var(--cy)}
 .chip{background:#0b0f17aa;border:1px solid #2b5c74;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:600}
 .chip b{color:var(--cy)}
 nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#0b0f17f2;border-top:1px solid var(--line);backdrop-filter:blur(8px);padding-bottom:env(safe-area-inset-bottom)}
-nav.tabs .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+nav.tabs .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+section.view.show{animation:fade .18s ease-out}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;color:var(--mut);text-decoration:none;font-size:12px;font-weight:600}
 nav.tabs a svg{width:22px;height:22px}
 nav.tabs a[aria-current=page]{color:var(--cy)}
@@ -92,9 +93,17 @@ section.view{display:none}section.view.show{display:block}
 .next small{display:block;color:var(--mut);font-weight:700;font-size:12px}
 .next b{font-family:"Barlow Condensed";font-size:20px;color:var(--gold)}
 </style>
-<h2 class="vt">Ce soir</h2>
+<style>
+.now{background:linear-gradient(135deg,#12303c,#141b27 70%);border:1px solid #2b5c74}
+.act{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.act:last-child{border-bottom:0}
+.act .n{flex:none;width:32px;height:32px;border-radius:9px;background:var(--cy);color:#06131c;font-family:"Barlow Condensed";font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.act .t{font-weight:700}.act .d{font-size:14px;color:var(--mut)}
+.act .go{margin-left:auto;color:var(--cy);font-size:20px}
+</style>
+<h2 class="vt">Que faire maintenant ?</h2>
 <p id="resume">Chargement du rapport…</p>
-<div class="card"><h3 style="font-size:22px">À faire</h3><ol class="todo" id="todo" style="padding-left:20px;margin:8px 0 0"></ol></div>
+<div class="card now" id="nowList"></div>
 <h2 class="vt">Grind du jour</h2>
 <p>Coche au fur et à mesure. Ça se remet à zéro chaque jour.</p>
 <div class="card" id="dailyList"></div>
@@ -232,6 +241,109 @@ section.view{display:none}section.view.show{display:block}
 </div>
 </section>
 
+<!-- CLUB -->
+<section class="view" id="v-club">
+<style>
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kpi{background:var(--pan2);border-radius:12px;padding:10px;text-align:center}
+.kpi b{display:block;font-family:"Barlow Condensed";font-size:26px;line-height:1.1}
+.kpi span{font-size:12px;color:var(--mut);font-weight:600}
+.band{display:grid;grid-template-columns:86px minmax(0,1fr) 64px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.band:last-child{border-bottom:0}
+.band .l b{display:block;font-family:"Barlow Condensed";font-size:19px}
+.band .l small{font-size:12px;color:var(--mut)}
+.band .bar{height:12px;margin:0}
+.band .bar i{background:var(--cy)}
+.band.keep .bar i{background:var(--gold)}
+.band .c{text-align:right;font-family:"Barlow Condensed";font-size:20px}
+.band .u{grid-column:2/4;font-size:13px;color:var(--mut);margin-top:-4px}
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.calc label{font-size:13px;color:var(--mut);display:block}
+.calc input{width:100%;min-height:44px;background:var(--pan2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:16px;color:var(--ink)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.res div{background:#0f1520;border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
+.res b{display:block;font-family:"Barlow Condensed";font-size:30px;color:var(--cy);line-height:1.1}
+.res span{font-size:12px;color:var(--mut);font-weight:600}
+.reco{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.reco:last-child{border-bottom:0}
+.reco .src{flex:none;font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px;background:var(--pan2);margin:0;color:var(--mut)}
+.reco .src.free{background:#123a2c;color:var(--ok)}
+.reco .t{font-weight:700}.reco .d{font-size:14px;color:var(--mut)}
+.reco .g{margin-left:auto;text-align:right;font-family:"Barlow Condensed";font-size:20px;color:var(--ok);white-space:nowrap}
+.reco .g small{display:block;font-family:Barlow;font-size:12px;color:var(--mut)}
+</style>
+<h2 class="vt">Mon club</h2>
+<p id="clubWhen">Synchro EasySBC.</p>
+<div class="card"><div class="kpis"><div class="kpi"><b id="kScore">—</b><span>score DCE</span></div><div class="kpi"><b id="kJoueurs">—</b><span>joueurs</span></div><div class="kpi"><b id="kValeur">—</b><span>valeur</span></div></div></div>
+<div class="card"><h3 style="font-size:22px">Inventaire du fodder</h3><p class="mut small" style="margin:4px 0 6px">Nombre de cartes par tranche, et ce qu'il faut en faire.</p><div id="bands"></div></div>
+<div class="card"><h3 style="font-size:22px">Les plus rentables à brûler</h3><p class="mut small" style="margin:4px 0 6px">Score DCE moyen par carte : plus c'est haut, moins il faut de cartes pour un SBC à points.</p><div id="eff"></div></div>
+<div class="card">
+  <h3 style="font-size:22px">Calculateur de recyclage</h3>
+  <p class="mut small" style="margin:4px 0 0">Pré-rempli avec ton club. Change les chiffres pour simuler.</p>
+  <div class="calc">
+    <div><label for="cOr">Ors 75-81 (non éch.)</label><input id="cOr" type="number" inputmode="numeric" min="0"></div>
+    <div><label for="cDaily">Ors des dailies du jour</label><input id="cDaily" type="number" inputmode="numeric" min="0" value="30"></div>
+    <div><label for="cTotw">TOTW en réserve</label><input id="cTotw" type="number" inputmode="numeric" min="0" value="0"></div>
+    <div><label for="c8283">Cartes 82-83</label><input id="c8283" type="number" inputmode="numeric" min="0"></div>
+    <div><label for="c84">Cartes 84</label><input id="c84" type="number" inputmode="numeric" min="0"></div>
+    <div><label for="c85">Cartes 85</label><input id="c85" type="number" inputmode="numeric" min="0"></div>
+    <div><label for="c86">Cartes 86</label><input id="c86" type="number" inputmode="numeric" min="0"></div>
+  </div>
+  <div class="res"><div><b id="rWW">0</b><span>tours Winter Wildcards</span></div><div><b id="rIF">0</b><span>SBC IF</span></div><div><b id="r82">0</b><span>10 × 82+</span></div></div>
+  <p class="mut small" id="rTxt" style="margin:10px 0 0"></p>
+</div>
+<div class="card"><h3 style="font-size:22px">Meilleurs changements pour ton équipe</h3><p class="mut small" style="margin:4px 0 6px">Triés par gain de note méta. Les gratuits viennent de ton club.</p><div id="recos"></div></div>
+<div class="card"><h3 style="font-size:20px">Ne jamais brûler</h3><p style="margin:6px 0 0" id="keep"></p></div>
+</section>
+
+<!-- PLUS -->
+<section class="view" id="v-plus">
+<style>
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.menu a{display:flex;flex-direction:column;gap:6px;min-height:104px;background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:14px;color:inherit;text-decoration:none}
+.menu a svg{width:26px;height:26px;color:var(--cy)}
+.menu a b{font-family:"Barlow Condensed";font-size:21px}
+.menu a span{font-size:13px;color:var(--mut)}
+</style>
+<h2 class="vt">Plus</h2>
+<p>Toutes les autres rubriques.</p>
+<div class="menu" id="menu"></div>
+</section>
+
+<!-- ÉVOLUTIONS -->
+<section class="view" id="v-evolutions">
+<h2 class="vt">Évolutions</h2>
+<p>Ce qu'elles donnent, et qui faire évoluer dans ton club. <span id="evoWhen"></span></p>
+<div class="card" id="evoClub"></div>
+<div class="card" id="evoList"></div>
+</section>
+
+<!-- OBJECTIFS -->
+<section class="view" id="v-objectifs">
+<style>
+.wk{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.wk:last-child{border:0}
+.wk b{font-family:"Barlow Condensed";font-size:18px;color:var(--cy)}
+.wk.today b{color:var(--gold)}
+</style>
+<h2 class="vt">Objectifs et semaine</h2>
+<p>Ce qui expire, ce qu'il reste à faire, et quand jouer quoi. <span id="objWhen"></span></p>
+<div class="card"><h3 style="font-size:22px">Expire bientôt</h3><div id="expList"></div></div>
+<div class="card"><h3 style="font-size:22px">Objectifs en cours</h3><div id="objList"></div></div>
+<div class="card"><h3 style="font-size:22px">Ma semaine FUT</h3><div id="weekList"></div></div>
+</section>
+
+<!-- MARCHÉ -->
+<section class="view" id="v-marche">
+<style>
+.spark{width:84px;height:30px;flex:none}
+</style>
+<h2 class="vt">Marché</h2>
+<p>Prix suivis chaque soir, tendances et conseils. Taxe EA de 5 % comprise. <span id="mkWhen"></span></p>
+<div class="card"><h3 style="font-size:22px">Conseils du moment</h3><ul id="mkTips" style="padding-left:18px;margin:8px 0 0"></ul></div>
+<div class="card"><h3 style="font-size:22px">Prix suivis</h3><div id="mkList"></div></div>
+</section>
+
 <p class="mut small" id="footer" style="margin:24px 0 0;text-align:center"></p>
 </main>
 
@@ -249,11 +361,13 @@ const srcHtml=list=>{const l=(list||[]).map(s=>({u:safeUrl(s.url),t:s.title||s.u
 
 /* navigation */
 const ico={jour:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',sbc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',reglages:'<path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="18" r="2"/>',meta:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',tactiques:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/><circle cx="12" cy="12" r="3"/>',equipe:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5.5"/>'};
-const views=[['jour','Jour'],['sbc','SBC'],['reglages','Grind'],['meta','Méta'],['tactiques','Tactiques'],['equipe','Équipe']];
-$('tabs').innerHTML=views.map(([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ico[k]}</svg>${l}</a>`).join('');
-function route(){const h=location.hash.slice(1);const v=views.some(x=>x[0]===h)?h:'jour';
+ico.club='<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>';ico.plus='<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>';
+const tabs=[['jour','Jour'],['club','Club'],['sbc','SBC'],['meta','Méta'],['plus','Plus']];
+const allViews=['jour','club','sbc','meta','plus','reglages','tactiques','equipe','evolutions','objectifs','marche'];
+$('tabs').innerHTML=tabs.map(([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ico[k]}</svg>${l}</a>`).join('');
+function route(){const h=location.hash.slice(1);const v=allViews.includes(h)?h:'jour';const tab=tabs.some(t=>t[0]===v)?v:'plus';
   document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('show',s.id==='v-'+v));
-  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   window.scrollTo(0,0)}
 addEventListener('hashchange',route);route();
 
@@ -295,7 +409,7 @@ let R=null,tf='Toutes';
 function render(r){R=r;
   $('hdrRep').textContent=r.updated?fmtDate(r.updated):'—';
   $('resume').textContent=r.resume||'Pas encore de rapport du soir.';
-  const todo=(r.a_faire||[]);$('todo').innerHTML=todo.length?todo.map(t=>`<li>${esc(t)}</li>`).join(''):'<li class="mut">Fais ton grind du jour.</li>';
+  drawNow();drawEvos();drawObj();drawMarche();
   const items=r.classement||[];$('sbcWhen').textContent=r.updated?'Mis à jour le '+fmtDate(r.updated)+'.':'';
   $('sbcList').innerHTML=items.length?items.map(s=>`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier==='Skip'?'Skip':s.tier)}</div><div><div class="t">${esc(s.nom)}${s.nouveau?'<span class="new">NOUVEAU</span>':''}</div><div class="d">${esc(s.recompense)}${s.cout?' · coût '+esc(s.cout):''}${s.expiration?' · '+esc(s.expiration):''}</div><span class="verdict">${esc(s.verdict)}</span><div class="d" style="margin-top:4px">${esc(s.raison)}</div></div></div>`).join(''):'<p class="empty">Le premier classement arrive au prochain rapport du soir.</p>';
   $('sbcSrc').innerHTML=srcHtml(r.sources);
@@ -319,8 +433,78 @@ function drawTac(){const L=R?.tactiques?.liste||[];const forms=['Toutes',...new 
   $('tacList').innerHTML=L.filter(t=>tf==='Toutes'||t.formation===tf).map(t=>`<div class="tac"><div class="form">${esc(t.formation)}</div><div><div class="t">${esc(t.nom)}</div><div class="d">${esc(t.createur)}${t.role?' · '+esc(t.role):''}${t.style?' · '+esc(t.style):''}${t.defense?' · défense '+esc(t.defense):''}${t.construction?' · '+esc(t.construction):''}${t.ligne?' · ligne '+esc(t.ligne):''}</div>${t.popularite?`<div class="pop"><i style="width:${Math.min(100,Number(t.popularite)*10)||0}%"></i></div>`:''}</div>${t.code?`<div class="code"><button data-c="${esc(t.code)}" aria-label="Copier le code ${esc(t.code)}">${esc(t.code)}</button>${t.popularite?`<span class="mut small">pop. ${esc(t.popularite)}</span>`:''}</div>`:''}</div>`).join('')||'<p class="empty">Aucune tactique.</p>'}
 $('tacF').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tf=b.dataset.f;drawTac()});
 
-const cached=store.get('report',null);if(cached)render(cached);
-fetch('data/report.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(r=>{store.set('report',r);render(r)}).catch(()=>{if(!cached)$('resume').textContent='Rapport indisponible hors connexion.'});
+/* ---------- Plus ---------- */
+const MENU=[['reglages','Grind et FC Enhancer','Chaîne de recyclage et réglages',ico.reglages],['evolutions','Évolutions','Gains et candidats du club','<path d="M4 20l6-6 4 4 6-8"/><path d="M16 10h4v4"/>'],['objectifs','Objectifs','Expirations et semaine FUT','<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>'],['marche','Marché','Prix suivis et conseils','<path d="M4 18l5-6 4 3 7-9"/><path d="M4 20h16"/>'],['tactiques','Tactiques','Codes des pros',ico.tactiques],['equipe','Équipe méta','Ton 4-3-1-2 conseillé',ico.equipe]];
+$('menu').innerHTML=MENU.map(([k,t,s,i])=>`<a href="#${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${i}</svg><b>${t}</b><span>${s}</span></a>`).join('');
+
+/* ---------- Club ---------- */
+let C=null;
+const nf=n=>Number(n||0).toLocaleString('fr-CH');
+const sumBy=(rows,f)=>rows.filter(f).reduce((a,r)=>a+(r.nb||0),0);
+const scoreBy=(rows,f)=>rows.filter(f).reduce((a,r)=>a+(r.score||0),0);
+const BANDS=[[87,99,'87+','On garde pour les gros SBC et TOTY',1],[84,86,'84-86','SBC IF et amélioration 85+'],[82,83,'82-83','Renfort 10 × 82+'],[75,81,'75-81','Winter Wildcards (79-80 max)'],[65,74,'Argent','Daily Argent'],[0,64,'Bronze','Daily Bronze']];
+function drawClub(){if(!C)return;const rows=C.fodder?.par_note||[];
+  $('clubWhen').textContent=`${C.nom||'Ton club'} · synchro EasySBC du ${fmtDate(C.updated)}. Dis à Claude « synchronise mon club » pour la mettre à jour.`;
+  $('kScore').textContent=C.fodder?.score_total?Math.round(C.fodder.score_total/1000)+'K':'—';$('kJoueurs').textContent=nf(C.joueurs_total);$('kValeur').textContent=C.valeur||'—';
+  const counts=BANDS.map(b=>sumBy(rows,r=>r.note>=b[0]&&r.note<=b[1]));const max=Math.max(1,...counts);
+  $('bands').innerHTML=BANDS.map((b,i)=>`<div class="band${b[4]?' keep':''}"><div class="l"><b>${b[2]}</b><small>${nf(scoreBy(rows,r=>r.note>=b[0]&&r.note<=b[1]))} pts</small></div><div class="bar"><i style="width:${counts[i]/max*100}%"></i></div><div class="c">${counts[i]}</div><div class="u">${b[3]}</div></div>`).join('');
+  const eff=rows.filter(r=>r.nb&&r.note>=82&&r.note<=86).map(r=>({n:r.note,per:Math.round(r.score/r.nb),nb:r.nb})).sort((a,b)=>b.per/b.n-a.per/a.n);
+  $('eff').innerHTML=eff.map(e=>`<div class="item"><div class="tier tB">${e.n}</div><div><div class="t">${nf(e.per)} pts par carte</div><div class="d">${e.nb} en stock · ${e.n>=85?'très rentable : peu de cartes pour beaucoup de score':e.n===84?'bon rapport, garde-en pour les IF':'faible score : surtout pour les 10 × 82+'}</div></div></div>`).join('')+'<p class="mut small" style="margin:8px 0 0">Les 87+ rapportent encore plus, mais on ne les brûle pas.</p>';
+  const g=n=>sumBy(rows,r=>r.note===n);
+  if(!$('cOr').dataset.set){$('cOr').value=sumBy(rows,r=>r.note>=75&&r.note<=81);$('c8283').value=g(82)+g(83);$('c84').value=g(84);$('c85').value=g(85);$('c86').value=g(86);$('cOr').dataset.set=1}
+  calc();
+  const rec=(C.recos||[]).slice().sort((a,b)=>(a.cout?1:0)-(b.cout?1:0)||b.gain_equipe-a.gain_equipe);
+  $('recos').innerHTML=rec.map(r=>`<div class="reco"><span class="src${r.cout?'':' free'}">${esc(r.source)}</span><div><div class="t">${esc(r.entre)}</div><div class="d">à la place de ${esc(r.sort)} (${esc(r.poste)})${r.cout?' · '+nf(r.cout)+' cr.':' · gratuit'}${r.collectif?' · collectif '+(r.collectif>0?'+':'')+r.collectif:''}</div></div><div class="g">+${esc(r.gain_equipe)}<small>note méta</small></div></div>`).join('')||'<p class="empty">Pas encore de recommandations.</p>';
+  $('keep').textContent=`Tes ${sumBy(rows,r=>r.note>=87)} cartes 87+, les 11 joueurs de ton équipe et les récompenses des 100 tours (pour TOTY).`;
+  drawNow();drawEvos()}
+function calc(){const v=id=>Math.max(0,parseInt($(id).value)||0);
+  const golds=v('cOr')+v('cDaily');const ww=golds>=7?1+Math.floor((golds-7)/2):0;
+  let n86=v('c86'),n85=v('c85'),n84=v('c84');const ifs=Math.min(Math.floor(n86/3),n85,n84);n84-=ifs;
+  const fod=v('c8283')+n84+Math.max(0,n85-ifs);const x82=Math.min(v('cTotw'),Math.floor(fod/9));
+  $('rWW').textContent=ww;$('rIF').textContent=ifs;$('r82').textContent=x82;
+  $('rTxt').textContent=`Ordre conseillé : d'abord les ${ww} tours Winter Wildcards avec tes Ors, puis ${ifs?ifs+' SBC IF (3 × 86 + 85 + 84)':'pas de SBC IF (il manque des 84-86)'}, puis ${x82?x82+' × 10 × 82+ avec tes TOTW':'les 10 × 82+ dès qu\'un TOTW tombe'}. Les 87+ ne sont jamais comptés.`}
+document.querySelector('.calc').addEventListener('input',calc);
+
+/* ---------- Que faire maintenant ---------- */
+function drawNow(){const A=[];const done=Object.values(day.t).filter(Boolean).length;
+  if(done<9)A.push(['Finis tes dailies',`${done}/9 faits : Bronze, Argent puis Gold, 3 fois chacun.`,'#jour']);
+  if(ww<100)A.push(['Tours Winter Wildcards',`Environ 12 tours avec les 30 Ors du jour · ${100-ww} tours restants.`,'#club']);
+  const top=(R?.classement||[]).find(s=>(s.tier==='S'||s.tier==='A')&&/faire/i.test(s.verdict||''));
+  if(top)A.push([top.nom,`${top.tier} · ${top.raison||top.recompense||''}`,'#sbc']);
+  const free=(C?.recos||[]).filter(r=>!r.cout).sort((a,b)=>b.gain_equipe-a.gain_equipe)[0];
+  if(free)A.push([`Mets ${free.entre} dans ton équipe`,`Gratuit, déjà dans ton club · +${free.gain_equipe} de note méta`,'#club']);
+  (R?.a_faire||[]).forEach(t=>A.push([t,'Conseil du rapport du soir','#sbc']));
+  $('nowList').innerHTML=A.slice(0,3).map((a,i)=>`<a class="act" href="${a[2]}"><span class="n">${i+1}</span><div><div class="t">${esc(a[0])}</div><div class="d">${esc(a[1])}</div></div><span class="go" aria-hidden="true">›</span></a>`).join('')}
+$('dailyList').addEventListener('click',()=>setTimeout(drawNow,0));$('wwPlus').addEventListener('click',drawNow);$('wwMinus').addEventListener('click',drawNow);
+
+/* ---------- Évolutions ---------- */
+function drawEvos(){const e=R?.evolutions||{};$('evoWhen').textContent=e.updated?'Mis à jour le '+fmtDate(e.updated)+'.':'';
+  const c=C?.evolution_conseillee;$('evoClub').innerHTML=`<h3 style="font-size:22px">Pour ton club</h3>`+(c?`<div class="item"><div class="tier tS">+${esc(c.gain)}</div><div><div class="t">${esc(c.joueur)}</div><div class="d">L'évolution la plus méta de ton club : note méta ${esc(c.meta_apres)} après évolution.</div></div></div>`:'<p class="empty">Synchronise ton club pour voir tes candidats.</p>');
+  const L=e.liste||[];$('evoList').innerHTML='<h3 style="font-size:22px">Évolutions actives</h3>'+(L.length?L.map(v=>`<div class="item"><div class="tier ${tierCls(v.tier)}">${esc(v.tier||'—')}</div><div><div class="t">${esc(v.nom)}</div><div class="d">${esc(v.conditions)}</div><div class="d">Gains : ${esc(v.gains)}${v.cout?' · coût '+esc(v.cout):''}${v.expiration?' · '+esc(v.expiration):''}</div>${v.chaine?`<div class="d">Chaîne : ${esc(v.chaine)}</div>`:''}${v.candidats?`<span class="verdict">${esc(v.candidats)}</span>`:''}</div></div>`).join(''):'<p class="empty">La liste arrive avec le prochain rapport du soir.</p>')}
+
+/* ---------- Objectifs ---------- */
+function drawObj(){const o=R?.objectifs||{};$('objWhen').textContent=o.updated?'Mis à jour le '+fmtDate(o.updated)+'.':'';
+  const exp=(R?.classement||[]).filter(s=>s.expiration&&s.tier!=='Skip'&&s.tier!=='C').slice(0,6);
+  $('expList').innerHTML=exp.length?exp.map(s=>`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier)}</div><div><div class="t">${esc(s.nom)}</div><div class="d">Expire : ${esc(s.expiration)} · ${esc(s.verdict)}</div></div></div>`).join(''):'<p class="empty">Rien d\'important n\'expire pour l\'instant.</p>';
+  const L=o.liste||[];$('objList').innerHTML=L.length?L.map(x=>`<div class="item"><div class="tier tB">${esc(String(x.type||'').slice(0,3))}</div><div><div class="t">${esc(x.nom)}</div><div class="d">${esc(x.reste)}${x.recompense?' · '+esc(x.recompense):''}${x.expiration?' · '+esc(x.expiration):''}</div></div></div>`).join(''):'<p class="empty">Les objectifs arrivent avec le prochain rapport du soir.</p>';
+  const W=o.semaine||[];const td=new Date().toLocaleDateString('fr-CH',{weekday:'long'});
+  $('weekList').innerHTML=W.length?W.map(w=>`<div class="wk${String(w.jour).toLowerCase()===td?' today':''}"><b>${esc(w.jour)}</b><span>${esc(w.quoi)}</span></div>`).join(''):'<p class="empty">Le planning arrive avec le prochain rapport du soir.</p>'}
+
+/* ---------- Marché ---------- */
+function spark(h){const v=(h||[]).map(Number).filter(x=>!isNaN(x));if(v.length<2)return'';const mn=Math.min(...v),mx=Math.max(...v),W=84,H=30;
+  const pts=v.map((x,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(H-2-(mx===mn?0.5:(x-mn)/(mx-mn))*(H-4)).toFixed(1)}`).join(' ');const up=v[v.length-1]>=v[0];
+  return`<svg class="spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${up?'#4ade80':'#ff8a8a'}" stroke-width="2" stroke-linejoin="round"/></svg>`}
+function drawMarche(){const m=R?.marche||{};$('mkWhen').textContent=m.updated?'Mis à jour le '+fmtDate(m.updated)+'.':'';
+  $('mkTips').innerHTML=(m.conseils||[]).map(t=>`<li>${esc(t)}</li>`).join('')||'<li class="mut">Les conseils arrivent avec le prochain rapport du soir.</li>';
+  const L=m.suivi||[];$('mkList').innerHTML=L.length?L.map(p=>`<div class="pl" style="align-items:center"><div><div class="t">${esc(p.nom)}</div><div class="d">${esc(p.carte||'')}${p.variation?' · '+esc(p.variation):''}</div></div><div style="margin-left:auto;display:flex;gap:10px;align-items:center">${spark(p.historique)}<div class="price">${esc(p.prix)}<small>FUTBIN</small></div></div></div>`).join(''):'<p class="empty">Les prix suivis arrivent avec le prochain rapport du soir.</p>'}
+
+/* ---------- données ---------- */
+const sample=/[?&]data=sample/.test(location.search);
+const RF=sample?'data/report.sample.json':'data/report.json';
+const cached=sample?null:store.get('report',null);if(cached)render(cached);
+fetch(RF+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(r=>{if(!sample)store.set('report',r);render(r)}).catch(()=>{if(!cached)$('resume').textContent='Rapport indisponible hors connexion.'});
+const cc=store.get('club',null);if(cc){C=cc;drawClub()}
+fetch('data/club.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(c=>{store.set('club',c);C=c;drawClub()}).catch(()=>{if(!C)$('clubWhen').textContent='Club pas encore synchronisé.'});
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
