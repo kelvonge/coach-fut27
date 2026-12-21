@@ -127,7 +127,20 @@ section.view{display:none}section.view.show{display:block}
 <!-- RAPPORT SBC -->
 <section class="view" id="v-sbc">
 <h2 class="vt">SBC et évolutions</h2>
-<p>Classés par rapport qualité-prix. <span id="sbcWhen"></span></p>
+<style>
+.rk{font-family:"Barlow Condensed";font-weight:700;color:var(--mut);font-size:15px;margin-right:6px}
+.sbm{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mut);margin-top:3px}
+.sbm b{color:var(--ink);font-weight:600}
+.vt2{display:inline-flex;align-items:center;gap:6px}.vt2 i{width:46px;height:5px;border-radius:3px;background:var(--pan2);overflow:hidden;display:inline-block}.vt2 i u{display:block;height:100%;background:var(--ok)}
+.tl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.tl:last-child{border:0}
+.tl .tier{width:52px;height:auto;min-height:52px}
+.tl .chips{display:flex;flex-wrap:wrap;gap:6px}
+.tl .chips a{font-size:14px;font-weight:600;background:var(--pan2);border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:inherit;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.tl .chips a small{color:var(--mut);margin-right:5px;font-family:"Barlow Condensed"}
+.item a.sl{color:var(--cy);font-size:13px;text-decoration:none}
+</style>
+<p>Tous les SBC du moment, classés par rapport qualité-prix. <span id="sbcWhen"></span></p>
+<div class="qf" id="sbcTabs" role="tablist" aria-label="Catégories de SBC"></div>
 <div class="card" id="sbcList"></div>
 <div id="sbcSrc"></div>
 </section>
@@ -479,6 +492,7 @@ function render(r){R=r;
   $('resume').textContent=r.resume||'Pas encore de rapport du soir.';
   drawNow();drawEvos();drawObj();drawMarche();
   const items=r.classement||[];$('sbcWhen').textContent=r.updated?'Mis à jour le '+fmtDate(r.updated)+'.':'';
+  if((r.sbc?.liste||[]).length){$('sbcWhen').textContent=r.sbc.updated?'Mis à jour le '+fmtDate(r.sbc.updated)+'.':'';drawSbc()}else
   $('sbcList').innerHTML=items.length?items.map(s=>`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier==='Skip'?'Skip':s.tier)}</div><div><div class="t">${esc(s.nom)}${s.nouveau?'<span class="new">NOUVEAU</span>':''}</div><div class="d">${esc(s.recompense)}${s.cout?' · coût '+esc(s.cout):''}${s.expiration?' · '+esc(s.expiration):''}</div><span class="verdict">${esc(s.verdict)}</span><div class="d" style="margin-top:4px">${esc(s.raison)}</div></div></div>`).join(''):'<p class="empty">Le premier classement arrive au prochain rapport du soir.</p>';
   $('sbcSrc').innerHTML=srcHtml(r.sources);
   const g=r.grind||{};$('chain').innerHTML=(g.chaine||[]).map(esc).map((s,i)=>(i?'<i>→</i>':'')+`<span>${s}</span>`).join('');
@@ -565,6 +579,21 @@ function spark(h){const v=(h||[]).map(Number).filter(x=>!isNaN(x));if(v.length<2
 function drawMarche(){const m=R?.marche||{};$('mkWhen').textContent=m.updated?'Mis à jour le '+fmtDate(m.updated)+'.':'';
   $('mkTips').innerHTML=(m.conseils||[]).map(t=>`<li>${esc(t)}</li>`).join('')||'<li class="mut">Les conseils arrivent avec le prochain rapport du soir.</li>';
   const L=m.suivi||[];$('mkList').innerHTML=L.length?L.map(p=>`<div class="pl" style="align-items:center"><div><div class="t">${esc(p.nom)}</div><div class="d">${esc(p.carte||'')}${p.variation?' · '+esc(p.variation):''}</div></div><div style="margin-left:auto;display:flex;gap:10px;align-items:center">${spark(p.historique)}<div class="price">${esc(p.prix)}<small>FUTBIN</small></div></div></div>`).join(''):'<p class="empty">Les prix suivis arrivent avec le prochain rapport du soir.</p>'}
+
+/* ---------- SBC ---------- */
+let sbcTab=store.get('sbcTab','tier');
+const nfk=n=>n==null||n===''?'':Number(n)>=1000?(Number(n)/1000).toFixed(1).replace(/\.0$/,'')+'K':String(n);
+function drawSbc(){const S=R?.sbc||{};const L=(S.liste||[]).slice().sort((a,b)=>(a.rang||99)-(b.rang||99));
+  const cats=S.categories?.length?S.categories:[...new Set(L.map(s=>s.categorie).filter(Boolean))];
+  const tabsL=[['tier','Tier list'],['tout','Tout ('+L.length+')'],...cats.map(c=>[c,c+' ('+L.filter(s=>s.categorie===c).length+')'])];
+  if(!tabsL.some(t=>t[0]===sbcTab))sbcTab='tier';
+  $('sbcTabs').innerHTML=tabsL.map(([k,l])=>`<button role="tab" data-t="${esc(k)}" aria-pressed="${k===sbcTab}">${esc(l)}</button>`).join('');
+  if(sbcTab==='tier'){const T=['S','A','B','C','Skip'];
+    $('sbcList').innerHTML='<h3 style="font-size:22px;margin-bottom:4px">Tier list des SBC</h3><p class="mut small" style="margin:0 0 6px">Le numéro est le rang général. Touche un SBC pour le détail sur EasySBC.</p>'+T.map(t=>{const g=L.filter(s=>s.tier===t);return g.length?`<div class="tl"><div class="tier ${tierCls(t)}">${t}</div><div class="chips">${g.map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener"><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`:`<a><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`}).join('')}</div></div>`:''}).join('');return}
+  const V=sbcTab==='tout'?L:L.filter(s=>s.categorie===sbcTab);
+  $('sbcList').innerHTML=V.length?V.map(s=>{const u=safeUrl(s.url);const cost=[s.cout_score?nfk(s.cout_score)+' pts':'',s.cout_credits?'≈ '+nfk(s.cout_credits)+' cr.':''].filter(Boolean).join(' · ');
+    return`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier==='Skip'?'Skip':s.tier)}</div><div style="flex:1;min-width:0"><div class="t"><span class="rk">#${esc(s.rang)}</span>${esc(s.nom)}${s.nouveau?'<span class="new">NOUVEAU</span>':''}</div><div class="d">${esc(s.recompense)}${s.meta_recompense?' · méta '+esc(s.meta_recompense):''}</div><div class="sbm">${cost?`<span><b>${esc(cost)}</b></span>`:''}${s.expiration&&s.expiration!=='—'?`<span>expire dans ${esc(s.expiration)}</span>`:''}${s.repetable&&s.repetable!=='Non'?`<span>répétable : ${esc(s.repetable)}</span>`:''}${s.votes_pct!=null?`<span class="vt2"><i><u style="width:${Math.max(0,Math.min(100,+s.votes_pct||0))}%"></u></i>${esc(s.votes_pct)} % pour</span>`:''}</div><span class="verdict">${esc(s.verdict)}</span><div class="d" style="margin-top:4px">${esc(s.raison)}</div>${u?`<a class="sl" href="${esc(u)}" target="_blank" rel="noopener">Solution sur EasySBC ›</a>`:''}</div></div>`}).join(''):'<p class="empty">Aucun SBC dans cette catégorie.</p>'}
+$('sbcTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sbcTab=b.dataset.t;store.set('sbcTab',sbcTab);drawSbc()});
 
 /* ---------- Joueurs ---------- */
 let JD=[],jShown=30;const F={q:'',pos:'',pays:'',ch:'',ps:'',acc:'',prix:'',mp:0,gt:0,dri:60,sort:'meta',fav:false,club:false};
