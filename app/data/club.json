@@ -1,51 +1,46 @@
 {
- "updated": "2026-12-21T13:55:00Z",
+ "updated": "2026-12-21T14:30:00Z",
  "source": "EasySBC (import du club il y a ~4 h)",
  "nom": "Liverpool",
- "valeur": "4,43M",
- "joueurs_total": 517,
+ "valeur": "4,31M",
+ "joueurs_total": 184,
  "fodder": {
-  "score_total": 386000,
+  "score_total": 383858,
   "par_note": [
    {
     "note": 89,
-    "nb": 3,
-    "score": 55000
+    "nb": 4,
+    "score": 68750
    },
    {
     "note": 88,
-    "nb": 8,
-    "score": 97525
+    "nb": 9,
+    "score": 109975
    },
    {
     "note": 87,
-    "nb": 9,
-    "score": 74250
+    "nb": 10,
+    "score": 79750
    },
    {
     "note": 86,
     "nb": 15,
-    "score": 80975
+    "score": 79950
    },
    {
     "note": 85,
-    "nb": 14,
-    "score": 34125
+    "nb": 12,
+    "score": 30450
    },
    {
     "note": 84,
-    "nb": 21,
-    "score": 19300
-   },
-   {
-    "note": 83,
-    "nb": 17,
-    "score": 6970
+    "nb": 9,
+    "score": 9340
    },
    {
     "note": 82,
-    "nb": 40,
-    "score": 13685
+    "nb": 4,
+    "score": 1445
    },
    {
     "note": 81,
@@ -54,18 +49,8 @@
    },
    {
     "note": 80,
-    "nb": 2,
-    "score": 405
-   },
-   {
-    "note": 79,
     "nb": 1,
-    "score": 160
-   },
-   {
-    "note": 77,
-    "nb": 1,
-    "score": 120
+    "score": 225
    },
    {
     "note": 74,
@@ -160,22 +145,22 @@
   ]
  },
  "equipe": {
-  "nom": "Love",
+  "nom": "Romand",
   "formation": "4-3-3 (2)",
-  "meta": 88.4,
+  "meta": 82.9,
   "collectif": 33,
   "joueurs": [
    {
-    "nom": "Tzolakis",
+    "nom": "Mvogo",
     "poste": "G",
-    "note": 81,
-    "meta": 87.2
+    "note": 83,
+    "meta": 84.8
    },
    {
-    "nom": "Kayode",
+    "nom": "Dähler",
     "poste": "DD",
-    "note": 83,
-    "meta": 87.8
+    "note": 81,
+    "meta": 78.1
    },
    {
     "nom": "Amenda",
@@ -184,155 +169,125 @@
     "meta": 89.1
    },
    {
-    "nom": "Hato",
+    "nom": "Sow",
     "poste": "DC",
-    "note": 85,
-    "meta": 90.0
+    "note": 83,
+    "meta": 81.2
    },
    {
-    "nom": "Kerkez",
+    "nom": "Lotomba",
     "poste": "DG",
-    "note": 87,
-    "meta": 93.7
+    "note": 81,
+    "meta": 82.2
    },
    {
-    "nom": "O'Reilly",
+    "nom": "Manzambi",
     "poste": "MDC",
-    "note": 88,
-    "meta": 94.5
-   },
-   {
-    "nom": "Scott",
-    "poste": "MC",
-    "note": 86,
-    "meta": 87.6
-   },
-   {
-    "nom": "Ayari",
-    "poste": "MC",
-    "note": 87,
-    "meta": 90.6
-   },
-   {
-    "nom": "Alysson",
-    "poste": "AD",
     "note": 85,
-    "meta": 86.6
+    "meta": 84.1
    },
    {
-    "nom": "Diogo Jota",
+    "nom": "Aebischer",
+    "poste": "MC",
+    "note": 86,
+    "meta": 87.2
+   },
+   {
+    "nom": "Alvyn Sanches",
+    "poste": "MC",
+    "note": 84,
+    "meta": 84.7
+   },
+   {
+    "nom": "Beney",
+    "poste": "AD",
+    "note": 82,
+    "meta": 68.4
+   },
+   {
+    "nom": "Mambimbi",
     "poste": "BU",
-    "note": 86,
-    "meta": 86.9
+    "note": 87,
+    "meta": 84.6
    },
    {
-    "nom": "Rashford",
+    "nom": "Ndoye",
     "poste": "AG",
-    "note": 86,
-    "meta": 84.2
+    "note": 85,
+    "meta": 86.2
    }
   ]
  },
  "recos": [
   {
    "source": "Club",
-   "poste": "DC",
-   "sort": "Amenda",
-   "entre": "Álvaro Carreras 89",
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "Gervinho",
    "cout": 0,
-   "meta_joueur": 96.8,
-   "gain_equipe": 0.9,
-   "collectif": -2
-  },
-  {
-   "source": "Club",
-   "poste": "DC",
-   "sort": "Hato",
-   "entre": "Álvaro Carreras 89",
-   "cout": 0,
-   "meta_joueur": 96.8,
-   "gain_equipe": 0.8,
-   "collectif": -2
-  },
-  {
-   "source": "Club",
-   "poste": "AG",
-   "sort": "Rashford",
-   "entre": "Gervinho 87",
-   "cout": 0,
-   "meta_joueur": 90.1,
-   "gain_equipe": 0.7,
+   "meta_joueur": 89.3,
+   "gain_equipe": 2.4,
    "collectif": 0
   },
   {
-   "source": "SBC",
-   "poste": "AG",
-   "sort": "Rashford",
-   "entre": "Jairzinho 87",
-   "cout": 226500,
-   "meta_joueur": 89.4,
-   "gain_equipe": 0.6,
+   "source": "DCE",
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "Jairzinho",
+   "cout": 212100,
+   "meta_joueur": 88.7,
+   "gain_equipe": 2.3,
    "collectif": 0
   },
   {
    "source": "Marché",
-   "poste": "DC",
-   "sort": "Amenda",
-   "entre": "Walker 86",
-   "cout": 38750,
-   "meta_joueur": 93.9,
-   "gain_equipe": 0.5,
-   "collectif": -2
-  },
-  {
-   "source": "Club",
-   "poste": "MC",
-   "sort": "Scott",
-   "entre": "Fernández 89",
-   "cout": 0,
-   "meta_joueur": 93.5,
-   "gain_equipe": 0.5,
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "Abedi Pelé",
+   "cout": 14000,
+   "meta_joueur": 88.0,
+   "gain_equipe": 2.2,
    "collectif": 0
   },
   {
    "source": "Évolution",
-   "poste": "MC",
-   "sort": "Scott",
-   "entre": "McGinn 87",
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "Vargas",
+   "cout": 0,
+   "meta_joueur": 84.2,
+   "gain_equipe": 1.8,
+   "collectif": 0
+  },
+  {
+   "source": "Évolution",
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "McGinn",
    "cout": 40000,
-   "meta_joueur": 91.8,
-   "gain_equipe": 0.4,
-   "collectif": 0
+   "meta_joueur": 83.9,
+   "gain_equipe": 1.8,
+   "collectif": -1
   },
   {
    "source": "Club",
-   "poste": "G",
-   "sort": "Tzolakis",
-   "entre": "Vandevoordt 85",
+   "poste": "DC",
+   "sort": "Sow",
+   "entre": "Álvaro Carreras",
    "cout": 0,
-   "meta_joueur": 92.8,
-   "gain_equipe": 0.3,
-   "collectif": 0
+   "meta_joueur": 95.6,
+   "gain_equipe": 1.6,
+   "collectif": -3
   },
   {
-   "source": "Club",
-   "poste": "DD",
-   "sort": "Kayode",
-   "entre": "Miley 87",
+   "source": "Évolution",
+   "poste": "AD",
+   "sort": "Beney",
+   "entre": "Pedro Neto",
    "cout": 0,
-   "meta_joueur": 92.2,
-   "gain_equipe": 0.2,
-   "collectif": 0
-  },
-  {
-   "source": "Marché",
-   "poste": "G",
-   "sort": "Tzolakis",
-   "entre": "Donnarumma 90",
-   "cout": 63000,
-   "meta_joueur": 91.2,
-   "gain_equipe": 0.2,
-   "collectif": 0
+   "meta_joueur": 81.2,
+   "gain_equipe": 1.5,
+   "collectif": -2
   }
  ],
  "evolution_conseillee": {
@@ -340,5 +295,5 @@
   "meta_apres": 90.2,
   "gain": 5.4
  },
- "sbc_conseille": "Jairzinho 87 AD (le plus voté faisable avec ton club, expire dans ~18 jours)"
+ "sbc_conseille": "Jairzinho 87 (expire dans 18 jours)"
 }
