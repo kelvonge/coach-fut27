@@ -22,7 +22,7 @@ Une app compagnon FC 27 Ultimate Team **aussi complète que FUTBIN, EasySBC et F
 
 `app/data/club.json` (synchro EasySBC à la demande) : `updated`, `source`, `nom`, `valeur`, `joueurs_total`, `fodder` {score_total, par_note[{note, nb, score}]}, `equipe` {nom, formation, meta, collectif, joueurs[{nom, poste, note, meta}]}, `recos[{source, poste, sort, entre, cout, meta_joueur, gain_equipe, collectif}]}, `evolution_conseillee` {joueur, meta_apres, gain}, `sbc_conseille`.
 
-`app/data/joueurs.json` (base de la recherche, enrichie par la tâche du soir) : `updated`, `source`, `joueurs[{nom, note, postes[], carte, meta, tier, role, prix (nombre), gestes, mauvais_pied, playstyles_plus[], playstyles[], pays, championnat, club, acceleration, body, taille, pied, url, dans_club, stats{RAP,TIR,PAS,DRI,DEF,PHY} ou {PLO,JAM,DEG,REF,VIT,POS} pour les gardiens}]`.
+`app/data/joueurs.json` (base de la recherche, enrichie par la tâche du soir) : `updated`, `source`, `joueurs[{nom, note, postes[], carte, meta, tier, role, prix (nombre), gestes, mauvais_pied, playstyles_plus[], playstyles[], pays, championnat, club, acceleration, body, taille, pied, url, photo (image FUT.GG player-item), club_logo, dans_club, stats{RAP,TIR,PAS,DRI,DEF,PHY} ou {PLO,JAM,DEG,REF,VIT,POS} pour les gardiens}]`.
 
 `app/data/report.sample.json` : données factices pour tester (`index.html?data=sample`).
 
