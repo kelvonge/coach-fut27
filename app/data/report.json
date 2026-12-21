@@ -434,9 +434,9 @@
       "meta": "90.0 S",
       "prix": "26.3K",
       "budget": "Moins de 50K",
-      "acceleration": "",
-      "body": "",
-      "playstyles": "Latéral / MC · 4★ gestes · 3★ mauvais pied",
+      "acceleration": "Contrôlé",
+      "body": "Unique, 1,84 m",
+      "playstyles": "PlayStyle+ Passe incisive · Contre, Technique, Rapide, Foulée rapide, Agressif · 4★ gestes · 3★ mauvais pied",
       "pourquoi": "Note S pour 26K : le meilleur rapport au milieu."
      },
      {
@@ -499,9 +499,9 @@
       "meta": "92.5 S",
       "prix": "31.8K",
       "budget": "Moins de 50K",
-      "acceleration": "",
-      "body": "",
-      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "acceleration": "Contrôlé",
+      "body": "Petit et fin, 1,56 m",
+      "playstyles": "PlayStyle+ Passe fusante · Tiki-taka, Génie, Lutte, Interception, Résiste au pressing, Passe incisive · 4★ gestes · 4★ mauvais pied",
       "pourquoi": "Note S pour 32K : achat prioritaire si tu as besoin d'un MDC."
      },
      {
@@ -653,9 +653,9 @@
       "meta": "92.6 S",
       "prix": "38K",
       "budget": "Moins de 50K",
-      "acceleration": "",
-      "body": "",
-      "playstyles": "Défenseur · 3★ gestes · 4★ mauvais pied",
+      "acceleration": "Contrôlé",
+      "body": "Unique, 1,83 m",
+      "playstyles": "PlayStyle+ Foulée rapide · Lutte, Tacle glissé, Tir puissant, Rapide, Agressif · 3★ gestes · 4★ mauvais pied",
       "pourquoi": "Note S pour 38K : le meilleur DC à moins de 50K."
      },
      {
@@ -741,35 +741,35 @@
   "body_types": [
    {
     "poste": "Buteur (BU)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Ailier (AG/AD)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Meneur (MOC)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Milieu (MC)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Sentinelle (MDC)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Latéral (DG/DD)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Défenseur central (DC)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    },
    {
     "poste": "Gardien (G)",
-    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+    "conseil": "Accélération et body type des autres joueurs : ajoutés par la mise à jour méta de vendredi soir."
    }
   ]
  },
