@@ -22,6 +22,8 @@ Une app compagnon FC 27 Ultimate Team **aussi complète que FUTBIN, EasySBC et F
 
 `app/data/club.json` (synchro EasySBC à la demande) : `updated`, `source`, `nom`, `valeur`, `joueurs_total`, `fodder` {score_total, par_note[{note, nb, score}]}, `equipe` {nom, formation, meta, collectif, joueurs[{nom, poste, note, meta}]}, `recos[{source, poste, sort, entre, cout, meta_joueur, gain_equipe, collectif}]}, `evolution_conseillee` {joueur, meta_apres, gain}, `sbc_conseille`.
 
+`app/data/joueurs.json` (base de la recherche, enrichie par la tâche du soir) : `updated`, `source`, `joueurs[{nom, note, postes[], carte, meta, tier, role, prix (nombre), gestes, mauvais_pied, playstyles_plus[], playstyles[], pays, championnat, club, acceleration, body, taille, pied, url, dans_club, stats{RAP,TIR,PAS,DRI,DEF,PHY} ou {PLO,JAM,DEG,REF,VIT,POS} pour les gardiens}]`.
+
 `app/data/report.sample.json` : données factices pour tester (`index.html?data=sample`).
 
 - Pour ajouter des données : **ajoute un nouveau champ ou un nouveau fichier** (`app/data/evolutions.json`, `app/data/joueurs.json`…), ne renomme et ne supprime jamais un champ existant. L'app doit fonctionner si un champ manque.
@@ -44,7 +46,7 @@ Fait : Jour (« Que faire maintenant ? » + grind à cocher + compteur Winter Wi
 Navigation : 5 onglets en bas (Jour, Club, SBC, Méta, Plus) ; les autres vues s'ouvrent depuis « Plus » (`#reglages`, `#evolutions`, `#objectifs`, `#marche`, `#tactiques`, `#equipe`).
 
 À faire, dans cet ordre conseillé :
-1. **Recherche de joueurs** façon FUTBIN (prochaine étape) : barre de recherche, fiche joueur (note, note méta, prix, accélération, body type, PlayStyles+, versions), favoris.
+1. ~~Recherche de joueurs~~ : fait (`#joueurs`, depuis « Plus » et l'onglet Méta : filtres poste, pays, championnat, PlayStyle+, accélération, prix, mauvais pied, gestes, dribbles, tri, favoris, fiche).
 2. **Évolutions et chaînes d'évolution** façon EasySBC : conditions, gains, ordre de la chaîne, candidats conseillés.
 3. **Détail d'un SBC** : coût, solution type, réglage FC Enhancer prêt à recopier, historique de la note.
 4. **Suivi de prix** des joueurs favoris (prix relevés chaque soir, petite courbe).

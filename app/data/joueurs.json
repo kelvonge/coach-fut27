@@ -1,0 +1,1637 @@
+{
+ "updated": "2026-12-21T15:20:00Z",
+ "source": "EasySBC (notes méta, stats, PlayStyles), prix du marché EasySBC",
+ "joueurs": [
+  {
+   "nom": "Álvaro Carreras",
+   "note": 89,
+   "postes": [
+    "DG",
+    "DC"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 95.6,
+   "tier": "S",
+   "role": "",
+   "prix": 700000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": true
+  },
+  {
+   "nom": "Lilian Thuram",
+   "note": 91,
+   "postes": [
+    "DC"
+   ],
+   "carte": "Icône Jokers Hiver",
+   "meta": 95.3,
+   "tier": "S",
+   "role": "",
+   "prix": 2220000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "France",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Nuno Mendes",
+   "note": 90,
+   "postes": [
+    "DG"
+   ],
+   "carte": "TOTW",
+   "meta": 94.6,
+   "tier": "S",
+   "role": "",
+   "prix": 1060000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Portugal",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Ronaldo",
+   "note": 95,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Icône Thunderstruck",
+   "meta": 94.4,
+   "tier": "S",
+   "role": "",
+   "prix": 12710000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Brésil",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Homare Sawa",
+   "note": 92,
+   "postes": [
+    "MC"
+   ],
+   "carte": "Icône Thunderstruck",
+   "meta": 94.3,
+   "tier": "S",
+   "role": "",
+   "prix": 899000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Japon",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Carlos Alberto",
+   "note": 92,
+   "postes": [
+    "DD"
+   ],
+   "carte": "Icône Thunderstruck",
+   "meta": 94.1,
+   "tier": "S",
+   "role": "",
+   "prix": 900000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Brésil",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Oliver Kahn",
+   "note": 92,
+   "postes": [
+    "G"
+   ],
+   "carte": "Icône Thunderstruck",
+   "meta": 94.0,
+   "tier": "S",
+   "role": "",
+   "prix": 389000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Allemagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Lothar Matthäus",
+   "note": 90,
+   "postes": [
+    "MC",
+    "MDC"
+   ],
+   "carte": "Icône",
+   "meta": 93.8,
+   "tier": "S",
+   "role": "",
+   "prix": 2060000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Allemagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Lamine Yamal",
+   "note": 93,
+   "postes": [
+    "AD"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 93.3,
+   "tier": "S",
+   "role": "",
+   "prix": 2220000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Kylian Mbappé",
+   "note": 92,
+   "postes": [
+    "BU"
+   ],
+   "carte": "TOTW",
+   "meta": 93.2,
+   "tier": "S",
+   "role": "",
+   "prix": 3440000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "France",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Thierry Correia",
+   "note": 86,
+   "postes": [
+    "DD"
+   ],
+   "carte": "Or rare",
+   "meta": 93.1,
+   "tier": "S",
+   "role": "",
+   "prix": 56500,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Portugal",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Kyle Walker",
+   "note": 86,
+   "postes": [
+    "DD",
+    "DC",
+    "DG"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": 92.6,
+   "tier": "S",
+   "role": "Défenseur",
+   "prix": 39500,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Foulée rapide"
+   ],
+   "playstyles": [
+    "Lutte",
+    "Tacle glissé",
+    "Tir puissant",
+    "Rapide",
+    "Agressif"
+   ],
+   "pays": "Angleterre",
+   "championnat": "EFL Championship",
+   "club": "Burnley",
+   "acceleration": "Contrôlé",
+   "body": "Unique",
+   "taille": "1,83 m",
+   "pied": "Droit",
+   "url": "https://www.easysbc.io/fr/players/kyle-walker/winter-wildcards/50520025",
+   "dans_club": false,
+   "stats": {
+    "RAP": 90,
+    "TIR": 68,
+    "PAS": 74,
+    "DRI": 75,
+    "DEF": 85,
+    "PHY": 87
+   }
+  },
+  {
+   "nom": "Yui Hasegawa",
+   "note": 89,
+   "postes": [
+    "MDC",
+    "MOC",
+    "MC"
+   ],
+   "carte": "RTTK UWCL",
+   "meta": 92.5,
+   "tier": "S",
+   "role": "Meneur reculé",
+   "prix": 31800,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Tiki-taka",
+    "Génie",
+    "Lutte",
+    "Interception",
+    "Résiste au pressing",
+    "Passe incisive"
+   ],
+   "pays": "Japon",
+   "championnat": "Barclays WSL",
+   "club": "Manchester City",
+   "acceleration": "Contrôlé",
+   "body": "Petit et fin",
+   "taille": "1,56 m",
+   "pied": "Droit",
+   "url": "https://www.easysbc.io/fr/players/yui-hasegawa/uefa-womens-champions-league-rttk/50577478",
+   "dans_club": false,
+   "stats": {
+    "RAP": 81,
+    "TIR": 75,
+    "PAS": 89,
+    "DRI": 89,
+    "DEF": 85,
+    "PHY": 79
+   }
+  },
+  {
+   "nom": "Thibaut Courtois",
+   "note": 90,
+   "postes": [
+    "G"
+   ],
+   "carte": "Or rare",
+   "meta": 92.2,
+   "tier": "S",
+   "role": "Gardien",
+   "prix": 21000,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Belgique",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/thibaut-courtois/common/192119",
+   "dans_club": false,
+   "stats": {
+    "PLO": 87,
+    "JAM": 89,
+    "DEG": 78,
+    "REF": 90,
+    "VIT": 46,
+    "POS": 90
+   }
+  },
+  {
+   "nom": "Kenan Yıldız",
+   "note": 90,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Or rare",
+   "meta": 91.7,
+   "tier": "A+",
+   "role": "",
+   "prix": 147000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Turquie",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Gianluigi Donnarumma",
+   "note": 90,
+   "postes": [
+    "G"
+   ],
+   "carte": "Or rare",
+   "meta": 91.2,
+   "tier": "A+",
+   "role": "",
+   "prix": 63000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Italie",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Maarten Vandevoordt",
+   "note": 85,
+   "postes": [
+    "G"
+   ],
+   "carte": "Évolution",
+   "meta": 90.8,
+   "tier": "S",
+   "role": "Gardien",
+   "prix": 30500,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Belgique",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/maarten-vandevoordt/positional-excellence/50574527",
+   "dans_club": true,
+   "stats": {
+    "PLO": 87,
+    "JAM": 84,
+    "DEG": 89,
+    "REF": 85,
+    "VIT": 64,
+    "POS": 83
+   }
+  },
+  {
+   "nom": "Cha Bum Kun",
+   "note": 89,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Héros",
+   "meta": 90.5,
+   "tier": "A",
+   "role": "",
+   "prix": 56500,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Corée du Sud",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "",
+   "dans_club": false
+  },
+  {
+   "nom": "Milos Kerkez",
+   "note": 87,
+   "postes": [
+    "DG",
+    "MG"
+   ],
+   "carte": "Évolution",
+   "meta": 90.4,
+   "tier": "S",
+   "role": "Latéral",
+   "prix": 39000,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Contre",
+    "Tacle glissé",
+    "Rapide",
+    "Foulée rapide"
+   ],
+   "pays": "Hongrie",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/milos-kerkez/season-ladder-excellence/67369772",
+   "dans_club": true,
+   "stats": {
+    "RAP": 86,
+    "TIR": 62,
+    "PAS": 81,
+    "DRI": 82,
+    "DEF": 85,
+    "PHY": 86
+   }
+  },
+  {
+   "nom": "Alisson",
+   "note": 87,
+   "postes": [
+    "G"
+   ],
+   "carte": "Or rare",
+   "meta": 90.3,
+   "tier": "S",
+   "role": "Gardien libéro",
+   "prix": 4900,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Brésil",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/alisson/common/212831",
+   "dans_club": false,
+   "stats": {
+    "PLO": 85,
+    "JAM": 87,
+    "DEG": 82,
+    "REF": 86,
+    "VIT": 50,
+    "POS": 86
+   }
+  },
+  {
+   "nom": "Gregor Kobel",
+   "note": 87,
+   "postes": [
+    "G"
+   ],
+   "carte": "Or rare",
+   "meta": 90.0,
+   "tier": "S",
+   "role": "Gardien",
+   "prix": 4900,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Suisse",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/gregor-kobel/common/235073",
+   "dans_club": false,
+   "stats": {
+    "PLO": 88,
+    "JAM": 85,
+    "DEG": 64,
+    "REF": 88,
+    "VIT": 44,
+    "POS": 86
+   }
+  },
+  {
+   "nom": "Theo Hernández",
+   "note": 87,
+   "postes": [
+    "MC",
+    "DG",
+    "MG",
+    "AG"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": 90.0,
+   "tier": "S",
+   "role": "Latéral",
+   "prix": 26300,
+   "gestes": 4,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Passe incisive"
+   ],
+   "playstyles": [
+    "Contre",
+    "Technique",
+    "Rapide",
+    "Foulée rapide",
+    "Agressif"
+   ],
+   "pays": "France",
+   "championnat": "ROSHN Saudi League",
+   "club": "Al Hilal",
+   "acceleration": "Contrôlé",
+   "body": "Unique",
+   "taille": "1,84 m",
+   "pied": "Gauche",
+   "url": "https://www.easysbc.io/fr/players/theo-hernandez/winter-wildcards/50564304",
+   "dans_club": false,
+   "stats": {
+    "RAP": 91,
+    "TIR": 84,
+    "PAS": 85,
+    "DRI": 85,
+    "DEF": 80,
+    "PHY": 84
+   }
+  },
+  {
+   "nom": "Pedri",
+   "note": 90,
+   "postes": [
+    "MC",
+    "MOC",
+    "MDC"
+   ],
+   "carte": "Or rare",
+   "meta": 89.8,
+   "tier": "A+",
+   "role": "Meneur reculé",
+   "prix": 18800,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Tiki-taka",
+    "Technique",
+    "Résiste au pressing",
+    "Passe incisive"
+   ],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/pedri/common/251854",
+   "dans_club": false,
+   "stats": {
+    "RAP": 76,
+    "TIR": 75,
+    "PAS": 89,
+    "DRI": 91,
+    "DEF": 77,
+    "PHY": 75
+   }
+  },
+  {
+   "nom": "Georgia Stanway",
+   "note": 87,
+   "postes": [
+    "MC",
+    "MDC"
+   ],
+   "carte": "TOTW",
+   "meta": 89.8,
+   "tier": "A+",
+   "role": "Meneur reculé",
+   "prix": 30800,
+   "gestes": 3,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Lutte",
+    "Technique"
+   ],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/georgia-stanway/team-of-the-week/50575052",
+   "dans_club": false,
+   "stats": {
+    "RAP": 83,
+    "TIR": 81,
+    "PAS": 82,
+    "DRI": 87,
+    "DEF": 80,
+    "PHY": 80
+   }
+  },
+  {
+   "nom": "Joan García",
+   "note": 86,
+   "postes": [
+    "G"
+   ],
+   "carte": "Évolution",
+   "meta": 89.5,
+   "tier": "S",
+   "role": "Gardien libéro",
+   "prix": 3900,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/joan-garcia/common/259532",
+   "dans_club": true,
+   "stats": {
+    "PLO": 85,
+    "JAM": 85,
+    "DEG": 80,
+    "REF": 88,
+    "VIT": 46,
+    "POS": 84
+   }
+  },
+  {
+   "nom": "Jan Oblak",
+   "note": 88,
+   "postes": [
+    "G"
+   ],
+   "carte": "Or rare",
+   "meta": 89.4,
+   "tier": "A+",
+   "role": "Gardien",
+   "prix": 7000,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Slovénie",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/jan-oblak/common/200389",
+   "dans_club": false,
+   "stats": {
+    "PLO": 85,
+    "JAM": 90,
+    "DEG": 79,
+    "REF": 87,
+    "VIT": 46,
+    "POS": 86
+   }
+  },
+  {
+   "nom": "Ardon Jashari",
+   "note": 86,
+   "postes": [
+    "MDC",
+    "MC"
+   ],
+   "carte": "Évolution",
+   "meta": 89.0,
+   "tier": "A+",
+   "role": "Meneur reculé",
+   "prix": 2900,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Passe incisive",
+    "Technique",
+    "Rapide"
+   ],
+   "pays": "Suisse",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/ardon-jashari/common/257186",
+   "dans_club": false,
+   "stats": {
+    "RAP": 83,
+    "TIR": 81,
+    "PAS": 87,
+    "DRI": 86,
+    "DEF": 79,
+    "PHY": 79
+   }
+  },
+  {
+   "nom": "Yasin Ayari",
+   "note": 87,
+   "postes": [
+    "MOC",
+    "MDC",
+    "MC"
+   ],
+   "carte": "TOTW",
+   "meta": 88.9,
+   "tier": "A+",
+   "role": "Meneur reculé",
+   "prix": 21000,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe incisive"
+   ],
+   "playstyles": [
+    "Tir puissant",
+    "Passe fusante",
+    "Tiki-taka",
+    "Résiste au pressing"
+   ],
+   "pays": "Suède",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/yasin-ayari/team-of-the-week/67366264",
+   "dans_club": true,
+   "stats": {
+    "RAP": 84,
+    "TIR": 84,
+    "PAS": 85,
+    "DRI": 87,
+    "DEF": 80,
+    "PHY": 81
+   }
+  },
+  {
+   "nom": "Fiamma Benítez",
+   "note": 87,
+   "postes": [
+    "MOC",
+    "MDC",
+    "MC",
+    "MG",
+    "MD"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.8,
+   "tier": "A+",
+   "role": "Meneur reculé",
+   "prix": 11800,
+   "gestes": 4,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Technique"
+   ],
+   "playstyles": [
+    "Génie",
+    "Tir puissant",
+    "Résiste au pressing",
+    "Passe incisive",
+    "Passe fusante"
+   ],
+   "pays": "Argentine",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/fiamma-benitez/thunderstruck/50603742",
+   "dans_club": false,
+   "stats": {
+    "RAP": 88,
+    "TIR": 83,
+    "PAS": 87,
+    "DRI": 87,
+    "DEF": 75,
+    "PHY": 81
+   }
+  },
+  {
+   "nom": "Melchie Dumornay",
+   "note": 88,
+   "postes": [
+    "BU",
+    "MOC",
+    "MDC",
+    "MC"
+   ],
+   "carte": "Or rare",
+   "meta": 88.6,
+   "tier": "A+",
+   "role": "Faux 9",
+   "prix": 32000,
+   "gestes": 4,
+   "mauvais_pied": 5,
+   "playstyles_plus": [],
+   "playstyles": [
+    "Technique",
+    "Foulée rapide",
+    "Passe incisive"
+   ],
+   "pays": "Haïti",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/melchie-dumornay/common/265898",
+   "dans_club": false,
+   "stats": {
+    "RAP": 92,
+    "TIR": 85,
+    "PAS": 79,
+    "DRI": 90,
+    "DEF": 60,
+    "PHY": 73
+   }
+  },
+  {
+   "nom": "Miguel Layún",
+   "note": 86,
+   "postes": [
+    "DG",
+    "MG",
+    "DD",
+    "MD"
+   ],
+   "carte": "Hall of FUT",
+   "meta": 88.6,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 40000,
+   "gestes": 3,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Lutte",
+    "Contre",
+    "Passe fusante"
+   ],
+   "pays": "Mexique",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/miguel-layun/hall-of-fut-unleashed/50509970",
+   "dans_club": false,
+   "stats": {
+    "RAP": 88,
+    "TIR": 78,
+    "PAS": 82,
+    "DRI": 83,
+    "DEF": 83,
+    "PHY": 80
+   }
+  },
+  {
+   "nom": "Achraf Hakimi",
+   "note": 88,
+   "postes": [
+    "DD",
+    "MD"
+   ],
+   "carte": "Or rare",
+   "meta": 88.4,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 15500,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [],
+   "playstyles": [
+    "Lutte",
+    "Résiste au pressing",
+    "Foulée rapide"
+   ],
+   "pays": "Maroc",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/achraf-hakimi/common/235212",
+   "dans_club": false,
+   "stats": {
+    "RAP": 92,
+    "TIR": 79,
+    "PAS": 81,
+    "DRI": 82,
+    "DEF": 82,
+    "PHY": 81
+   }
+  },
+  {
+   "nom": "Lena Oberdorf",
+   "note": 88,
+   "postes": [
+    "MDC",
+    "MC",
+    "DD",
+    "MD"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.4,
+   "tier": "A+",
+   "role": "Milieu déf.",
+   "prix": 18000,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Tir puissant",
+    "Résiste au pressing",
+    "Agressif",
+    "Passe fusante"
+   ],
+   "pays": "Allemagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/lena-oberdorf/thunderstruck/50580365",
+   "dans_club": false,
+   "stats": {
+    "RAP": 80,
+    "TIR": 68,
+    "PAS": 82,
+    "DRI": 80,
+    "DEF": 88,
+    "PHY": 88
+   }
+  },
+  {
+   "nom": "Federico Valverde",
+   "note": 87,
+   "postes": [
+    "MC",
+    "MDC",
+    "DD",
+    "MD",
+    "AD"
+   ],
+   "carte": "Or rare",
+   "meta": 88.4,
+   "tier": "A+",
+   "role": "Box-to-box",
+   "prix": 18800,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Tir puissant"
+   ],
+   "playstyles": [
+    "Interception",
+    "Rapide",
+    "Foulée rapide"
+   ],
+   "pays": "Uruguay",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/federico-valverde/common/239053",
+   "dans_club": false,
+   "stats": {
+    "RAP": 90,
+    "TIR": 84,
+    "PAS": 83,
+    "DRI": 81,
+    "DEF": 81,
+    "PHY": 85
+   }
+  },
+  {
+   "nom": "Malik Tillman",
+   "note": 88,
+   "postes": [
+    "MOC",
+    "MDC",
+    "MC",
+    "MG",
+    "AG",
+    "AD",
+    "BU"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.3,
+   "tier": "A+",
+   "role": "Meneur de jeu",
+   "prix": 17300,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe incisive"
+   ],
+   "playstyles": [
+    "Génie",
+    "Tir puissant",
+    "Résiste au pressing"
+   ],
+   "pays": "États-Unis",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/malik-tillman/thunderstruck/50588501",
+   "dans_club": false,
+   "stats": {
+    "RAP": 83,
+    "TIR": 88,
+    "PAS": 88,
+    "DRI": 89,
+    "DEF": 76,
+    "PHY": 85
+   }
+  },
+  {
+   "nom": "Wesley",
+   "note": 85,
+   "postes": [
+    "DG",
+    "MG",
+    "DD",
+    "MD"
+   ],
+   "carte": "Festive Showdown",
+   "meta": 88.3,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 30000,
+   "gestes": 3,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Lutte"
+   ],
+   "playstyles": [
+    "Foulée rapide",
+    "Agressif"
+   ],
+   "pays": "Brésil",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/wesley/festive-showdown/50411818",
+   "dans_club": false,
+   "stats": {
+    "RAP": 91,
+    "TIR": 68,
+    "PAS": 80,
+    "DRI": 85,
+    "DEF": 82,
+    "PHY": 82
+   }
+  },
+  {
+   "nom": "Adam Wharton",
+   "note": 87,
+   "postes": [
+    "MC",
+    "MOC",
+    "DC",
+    "MDC"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.3,
+   "tier": "A+",
+   "role": "Milieu déf.",
+   "prix": 17000,
+   "gestes": 3,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Tiki-taka",
+    "Génie",
+    "Résiste au pressing",
+    "Passe incisive"
+   ],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/adam-wharton/thunderstruck/67368104",
+   "dans_club": false,
+   "stats": {
+    "RAP": 77,
+    "TIR": 83,
+    "PAS": 88,
+    "DRI": 86,
+    "DEF": 88,
+    "PHY": 86
+   }
+  },
+  {
+   "nom": "Marcos Llorente",
+   "note": 85,
+   "postes": [
+    "DD",
+    "MC",
+    "MD"
+   ],
+   "carte": "Évolution",
+   "meta": 88.2,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 2400,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [],
+   "playstyles": [
+    "Tir puissant",
+    "Rapide",
+    "Foulée rapide"
+   ],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/marcos-llorente/common/226161",
+   "dans_club": false,
+   "stats": {
+    "RAP": 91,
+    "TIR": 79,
+    "PAS": 80,
+    "DRI": 82,
+    "DEF": 79,
+    "PHY": 83
+   }
+  },
+  {
+   "nom": "Jerzy Dudek",
+   "note": 86,
+   "postes": [
+    "G"
+   ],
+   "carte": "Héros",
+   "meta": 88.2,
+   "tier": "A",
+   "role": "Gardien",
+   "prix": 26000,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Pologne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/jerzy-dudek/base-hero/44897",
+   "dans_club": false,
+   "stats": {
+    "PLO": 86,
+    "JAM": 83,
+    "DEG": 78,
+    "REF": 90,
+    "VIT": 60,
+    "POS": 85
+   }
+  },
+  {
+   "nom": "Aitana Bonmatí",
+   "note": 90,
+   "postes": [
+    "MC",
+    "MOC"
+   ],
+   "carte": "Évolution",
+   "meta": 88.1,
+   "tier": "A",
+   "role": "Meneur reculé",
+   "prix": 17800,
+   "gestes": 4,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Tiki-taka",
+    "Génie",
+    "Technique",
+    "Passe incisive"
+   ],
+   "pays": "Espagne",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/aitana-bonmati/common/241667",
+   "dans_club": false,
+   "stats": {
+    "RAP": 80,
+    "TIR": 85,
+    "PAS": 86,
+    "DRI": 88,
+    "DEF": 75,
+    "PHY": 72
+   }
+  },
+  {
+   "nom": "Jordan Teze",
+   "note": 87,
+   "postes": [
+    "DD",
+    "DC",
+    "MDC",
+    "MC",
+    "DG",
+    "MD",
+    "AD"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.1,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 23800,
+   "gestes": 2,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Contre"
+   ],
+   "playstyles": [
+    "Tiki-taka",
+    "Résiste au pressing"
+   ],
+   "pays": "Pays-Bas",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/jordan-teze/thunderstruck/50576859",
+   "dans_club": false,
+   "stats": {
+    "RAP": 85,
+    "TIR": 64,
+    "PAS": 80,
+    "DRI": 82,
+    "DEF": 85,
+    "PHY": 87
+   }
+  },
+  {
+   "nom": "Andrea Cambiaso",
+   "note": 85,
+   "postes": [
+    "DG",
+    "MG",
+    "DD",
+    "MD"
+   ],
+   "carte": "Festive Showdown",
+   "meta": 88.0,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 30000,
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Lutte",
+    "Foulée rapide"
+   ],
+   "pays": "Italie",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/andrea-cambiaso/festive-showdown/50590614",
+   "dans_club": false,
+   "stats": {
+    "RAP": 87,
+    "TIR": 77,
+    "PAS": 83,
+    "DRI": 87,
+    "DEF": 83,
+    "PHY": 77
+   }
+  },
+  {
+   "nom": "Moussa Diaby",
+   "note": 87,
+   "postes": [
+    "MG",
+    "MOC",
+    "AG",
+    "MD",
+    "AD",
+    "BU"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.0,
+   "tier": "A+",
+   "role": "Att. intérieur",
+   "prix": 34000,
+   "gestes": 4,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Foulée rapide"
+   ],
+   "playstyles": [
+    "Génie",
+    "Technique",
+    "Rapide"
+   ],
+   "pays": "France",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/moussa-diaby/thunderstruck/67350716",
+   "dans_club": false,
+   "stats": {
+    "RAP": 96,
+    "TIR": 82,
+    "PAS": 81,
+    "DRI": 88,
+    "DEF": 51,
+    "PHY": 64
+   }
+  },
+  {
+   "nom": "Curtis Jones",
+   "note": 87,
+   "postes": [
+    "MC",
+    "MOC",
+    "MDC",
+    "DD",
+    "MD"
+   ],
+   "carte": "Thunderstruck",
+   "meta": 88.0,
+   "tier": "A+",
+   "role": "Latéral",
+   "prix": 26800,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [],
+   "playstyles": [
+    "Interception",
+    "Tir puissant",
+    "Résiste au pressing",
+    "Agressif",
+    "Passe fusante"
+   ],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/curtis-jones/thunderstruck/50574082",
+   "dans_club": false,
+   "stats": {
+    "RAP": 83,
+    "TIR": 83,
+    "PAS": 87,
+    "DRI": 86,
+    "DEF": 84,
+    "PHY": 83
+   }
+  },
+  {
+   "nom": "Alyssa Thompson",
+   "note": 88,
+   "postes": [
+    "MG",
+    "AG",
+    "MD",
+    "AD"
+   ],
+   "carte": "RTTK UWCL",
+   "meta": 87.9,
+   "tier": "A+",
+   "role": "Att. intérieur",
+   "prix": 32300,
+   "gestes": 4,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Foulée rapide"
+   ],
+   "playstyles": [
+    "Technique",
+    "Résiste au pressing",
+    "Passe fusante"
+   ],
+   "pays": "États-Unis",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/alyssa-thompson/uefa-womens-champions-league-rttk/50605114",
+   "dans_club": false,
+   "stats": {
+    "RAP": 96,
+    "TIR": 84,
+    "PAS": 83,
+    "DRI": 87,
+    "DEF": 50,
+    "PHY": 71
+   }
+  },
+  {
+   "nom": "Micah Richards",
+   "note": 85,
+   "postes": [
+    "DD",
+    "DC"
+   ],
+   "carte": "Hall of FUT",
+   "meta": 87.1,
+   "tier": "A+",
+   "role": "Défenseur",
+   "prix": 500,
+   "gestes": 2,
+   "mauvais_pied": 3,
+   "playstyles_plus": [
+    "Agressif"
+   ],
+   "playstyles": [
+    "Lutte",
+    "Tacle glissé"
+   ],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.easysbc.io/fr/players/micah-richards/base-hall-of-fut/169721",
+   "dans_club": true,
+   "stats": {
+    "RAP": 86,
+    "TIR": 57,
+    "PAS": 73,
+    "DRI": 76,
+    "DEF": 84,
+    "PHY": 89
+   }
+  }
+ ]
+}
