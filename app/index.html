@@ -41,6 +41,25 @@ select{min-height:44px;width:100%;background:var(--pan2);border:1px solid var(--
 .new{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--vio);color:#120b2b;margin-left:6px;vertical-align:2px}
 .src{margin-top:10px;font-size:13px}.src a{margin-right:10px;word-break:break-word}
 .empty{color:var(--mut);padding:8px 0}
+/* carte FUT */
+.fc{position:relative;flex:none;width:66px;height:92px;border-radius:12px 12px 16px 16px;overflow:hidden;color:#1a1206;background:linear-gradient(165deg,#f6dc8c,#c99a3b 60%,#9c7322);box-shadow:0 6px 14px #0007,inset 0 0 0 1px #ffffff30}
+.fc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#ffffff38 0%,#ffffff00 38%);pointer-events:none}
+.fc img.ph{position:absolute;right:-6px;bottom:0;width:64px;height:78px;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.fc .ini{position:absolute;right:6px;bottom:12px;font-family:"Barlow Condensed";font-weight:800;font-size:22px;opacity:.35}
+.fc .ov{position:absolute;left:6px;top:5px;font-family:"Barlow Condensed";font-weight:800;font-size:22px;line-height:1;z-index:1;text-shadow:0 1px 0 #ffffff40}
+.fc .po{position:absolute;left:6px;top:27px;font-family:"Barlow Condensed";font-weight:700;font-size:12px;z-index:1}
+.fc .fl{position:absolute;left:6px;top:44px;width:16px;height:11px;border-radius:2px;object-fit:cover;z-index:1;box-shadow:0 0 0 1px #0003}
+.fc .cl{position:absolute;left:5px;top:58px;width:18px;height:18px;object-fit:contain;z-index:1}
+.fc.big{width:104px;height:144px;border-radius:16px 16px 22px 22px}.fc.big img.ph{width:100px;height:124px;right:-8px}.fc.big .ov{font-size:34px;left:9px;top:8px}.fc.big .po{font-size:15px;top:42px;left:10px}.fc.big .fl{width:24px;height:16px;top:66px;left:9px}.fc.big .cl{width:26px;height:26px;top:86px;left:8px}.fc.big .ini{font-size:34px}
+.r-ico{background:linear-gradient(165deg,#fbf1cf,#e2c57a 55%,#b48a3a)}
+.r-thu{background:linear-gradient(165deg,#24346e,#0e1534 70%);color:#ffe36e}
+.r-ww{background:linear-gradient(165deg,#bdf3ff,#4aa8d8 55%,#1b4f86);color:#06223a}
+.r-totw{background:linear-gradient(165deg,#3a3326,#0c0b09 70%);color:#f3cf6b}
+.r-hero{background:linear-gradient(165deg,#3f3175,#171030 70%);color:#f0e6ff}
+.r-evo{background:linear-gradient(165deg,#145b52,#062420 70%);color:#8ff5d6}
+.r-rttk{background:linear-gradient(165deg,#1a4fb8,#081b45 70%);color:#eaf2ff}
+.r-red{background:linear-gradient(165deg,#8a1a2b,#2c0710 70%);color:#ffe4c2}
+.card{background:linear-gradient(180deg,#151d2b,#111826);border:1px solid #1f2a3d}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -190,11 +209,11 @@ section.view{display:none}section.view.show{display:block}
 .pl:last-child{border:0}
 .ovr{flex:none;width:52px;height:60px;border-radius:10px;background:linear-gradient(160deg,#ffe58a,#a77d24);color:#1a1206;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Barlow Condensed";font-weight:800;font-size:24px;line-height:1}
 .ovr small{font-size:12px}
-.pl .t{font-weight:700}.pl .d{font-size:14px;color:var(--mut)}
+.pl .t{font-weight:700}.mtag{font-family:"Barlow Condensed";font-size:15px;color:var(--gold);background:#2a2412;border-radius:6px;padding:0 6px;margin-left:4px;white-space:nowrap}.pl .d{font-size:14px;color:var(--mut)}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
 .tags span{font-size:12px;font-weight:600;background:var(--pan2);border:1px solid var(--line);border-radius:7px;padding:2px 7px}
 .price{margin-left:auto;text-align:right;font-family:"Barlow Condensed";font-size:20px;color:var(--gold);white-space:nowrap}
-.price small{display:block;font-family:Barlow;font-size:12px;color:var(--mut)}
+.price small{display:block;font-family:Barlow;font-size:12px;color:var(--mut);white-space:normal}
 </style>
 <h2 class="vt">Joueurs méta</h2>
 <p>Notes méta EasySBC, prix FUTBIN, body type. <span id="metaWhen"></span></p>
@@ -398,7 +417,7 @@ dialog.sheet[open]{animation:up .2s ease-out}
 .st div{display:grid;grid-template-columns:38px 30px minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
 .st b{font-family:"Barlow Condensed";font-size:18px}
 .st i{height:6px;border-radius:3px;background:var(--pan2);overflow:hidden}.st i u{display:block;height:100%;background:var(--cy)}
-.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin-top:14px;font-size:15px}.kv dt{color:var(--mut)}.kv dd{margin:0}
+.fkv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin-top:14px;font-size:15px}.fkv dt{color:var(--mut)}.fkv dd{margin:0}
 .psp{background:#3a2e0b!important;border-color:var(--gold)!important;color:var(--gold)}
 </style>
 <h2 class="vt">Joueurs</h2>
@@ -508,7 +527,7 @@ function render(r){R=r;
 function drawMeta(){const m=R?.meta||{};const pos=$('mPos').value,bud=$('mBud').value;const p=(m.postes||[]).find(x=>x.poste===pos);
   const bt=(m.body_types||[]).find(x=>x.poste===pos);$('bodyTip').innerHTML=bt?`<b>Body type :</b> ${esc(bt.conseil)}`:'';
   const js=(p?.joueurs||[]).filter(j=>!bud||j.budget===bud);
-  $('metaList').innerHTML=js.length?js.map(j=>`<div class="pl"><div class="ovr">${esc(j.note)}<small>${esc(String(j.meta||'').slice(0,6))}</small></div><div><div class="t">${esc(j.nom)}</div><div class="d">${esc(j.carte)}</div><div class="tags">${[j.acceleration,j.body,j.playstyles].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="d" style="margin-top:4px">${esc(j.pourquoi)}</div></div><div class="price">${esc(j.prix)}<small>${esc(j.budget||'FUTBIN')}</small></div></div>`).join(''):'<p class="empty">Pas encore de joueurs pour ce filtre. La liste méta se met à jour chaque soir.</p>'}
+  $('metaList').innerHTML=js.length?js.map(j=>`<div class="pl">${fcard(Object.assign({},findJ(j.nom)||{},{note:j.note,carte:j.carte,poste:pos.match(/\(([^)]+)\)/)?.[1]?.split('/')[0]}))}<div style="flex:1;min-width:0"><div class="t">${esc(j.nom)} <span class="mtag">${esc(j.meta)}</span></div><div class="d">${esc(j.carte)}</div><div class="tags">${[j.acceleration,j.body,j.playstyles].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="d" style="margin-top:4px">${esc(j.pourquoi)}</div></div><div class="price">${esc(j.prix)}<small>${esc(j.budget||'FUTBIN')}</small></div></div>`).join(''):'<p class="empty">Pas encore de joueurs pour ce filtre. La liste méta se met à jour chaque soir.</p>'}
 $('mPos').onchange=drawMeta;$('mBud').onchange=drawMeta;
 function drawTac(){const L=R?.tactiques?.liste||[];const forms=['Toutes',...new Set(L.map(t=>t.formation))];
   $('tacF').innerHTML=forms.map(f=>`<button aria-pressed="${f===tf}" data-f="${esc(f)}">${esc(f)}</button>`).join('');
@@ -602,12 +621,18 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const kfmt=p=>!p?'—':p>=1e6?(p/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':p>=1000?(p/1000).toFixed(1).replace(/\.0$/,'')+'K':String(p);
 const star='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>';
 const isG=j=>(j.postes||[])[0]==='G';
+const ISO={'France':'fr','Espagne':'es','Angleterre':'gb-eng','Brésil':'br','Allemagne':'de','Portugal':'pt','Italie':'it','Belgique':'be','Pays-Bas':'nl','Suisse':'ch','Japon':'jp','Argentine':'ar','Uruguay':'uy','Maroc':'ma','États-Unis':'us','Mexique':'mx','Hongrie':'hu','Slovénie':'si','Suède':'se','Haïti':'ht','Pologne':'pl','Turquie':'tr','Corée du Sud':'kr','Croatie':'hr','Norvège':'no','Danemark':'dk','Écosse':'gb-sct','Pays de Galles':'gb-wls','Colombie':'co','Nigeria':'ng','Sénégal':'sn','Côte d\'Ivoire':'ci','Ghana':'gh','Cameroun':'cm','Algérie':'dz','Autriche':'at','Serbie':'rs','Australie':'au','Canada':'ca','Irlande':'ie','Grèce':'gr','Chili':'cl','Égypte':'eg'};
+const flagUrl=p=>ISO[p]?'https://flagcdn.com/w40/'+ISO[p]+'.png':'';
+const rCls=c=>{c=String(c||'').toLowerCase();return /icône|icon/.test(c)?'r-ico':/thunder|fulgur/.test(c)?'r-thu':/joker|wildcard/.test(c)?'r-ww':/totw|semaine/.test(c)?'r-totw':/héros|hero/.test(c)?'r-hero':/évolution|evo/.test(c)?'r-evo':/rttk|uwcl|champions/.test(c)?'r-rttk':/hall|showdown|festi/.test(c)?'r-red':''};
+const findJ=n=>{n=norm(n);return JD.find(j=>norm(j.nom)===n)||JD.find(j=>norm(j.nom).endsWith(' '+n))||JD.find(j=>n.length>3&&norm(j.nom).includes(n))};
+function fcard(j,big){j=j||{};const ph=safeUrl(j.photo),cl=safeUrl(j.club_logo),fl=flagUrl(j.pays);const ini=String(j.nom||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2);
+  return`<div class="fc ${rCls(j.carte)}${big?' big':''}" aria-hidden="true"><span class="ov">${esc(j.note||'')}</span><span class="po">${esc((j.postes||[])[0]||j.poste||'')}</span>${fl?`<img class="fl" src="${esc(fl)}" alt="" loading="lazy" onerror="this.remove()">`:''}${cl?`<img class="cl" src="${esc(cl)}" alt="" loading="lazy" onerror="this.remove()">`:''}${ph?`<img class="ph" src="${esc(ph)}" alt="" loading="lazy" onerror="this.remove()">`:`<span class="ini">${esc(ini)}</span>`}</div>`}
 const ovrCls=j=>/icône/i.test(j.carte||'')?'ic-g':/thunder|jokers|totw|rttk|showdown|hall|héros/i.test(j.carte||'')?'ic-s':'';
 function opts(id,vals,all){const cur=$(id).value;$(id).innerHTML=`<option value="">${all}</option>`+[...new Set(vals.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
 function jSetup(d){JD=(d?.joueurs||[]).filter(j=>j&&j.nom);$('jWhen').textContent=d?.updated?'Base du '+fmtDate(d.updated)+'.':'';
   const ORD=['G','DD','DC','DG','MDC','MC','MOC','MD','MG','AD','AG','BU'];
   $('fPos').innerHTML='<option value="">Tous</option>'+ORD.filter(p=>JD.some(j=>(j.postes||[]).includes(p))).map(p=>`<option>${p}</option>`).join('');
-  opts('fPays',JD.map(j=>j.pays),'Tous');opts('fCh',JD.map(j=>j.championnat),'Tous');opts('fPs',JD.flatMap(j=>j.playstyles_plus||[]),'Tous');opts('fAcc',JD.map(j=>j.acceleration),'Toutes');
+  if(R)drawMeta();opts('fPays',JD.map(j=>j.pays),'Tous');opts('fCh',JD.map(j=>j.championnat),'Tous');opts('fPs',JD.flatMap(j=>j.playstyles_plus||[]),'Tous');opts('fAcc',JD.map(j=>j.acceleration),'Toutes');
   jDraw()}
 function jFilter(){const q=norm(F.q).trim().split(/\s+/).filter(Boolean);
   let L=JD.filter(j=>{if(F.fav&&!FAV.includes(j.nom))return false;if(F.club&&!j.dans_club)return false;
@@ -619,7 +644,7 @@ function jFilter(){const q=norm(F.q).trim().split(/\s+/).filter(Boolean);
     return true});
   const s=F.sort;L.sort((a,b)=>s==='prix'?(a.prix||9e9)-(b.prix||9e9):s==='note'?b.note-a.note:s==='meta'?b.meta-a.meta:(b.stats?.[s]||0)-(a.stats?.[s]||0));return L}
 function jRow(j){const fav=FAV.includes(j.nom);const sub=[(j.postes||[]).join(' · '),j.carte,j.gestes?`${j.gestes}★ GT ${j.mauvais_pied}★ MP`:'',(j.playstyles_plus||[])[0]?'+ '+j.playstyles_plus[0]:''].filter(Boolean).join(' · ');
-  return`<button class="jr" data-n="${esc(j.nom)}"><div class="ovr ${ovrCls(j)}">${esc(j.note)}<small>${esc((j.postes||[])[0]||'')}</small></div><div style="min-width:0;flex:1"><div class="t">${esc(j.nom)}${fav?star:''}</div><div class="d">${esc(sub)}</div><div class="d">${esc([j.pays,j.championnat].filter(Boolean).join(' · '))}${j.dans_club?' · <span class="yes">dans ton club</span>':''}</div></div><div class="mr"><b>${esc(j.meta)}</b><span>${esc(kfmt(j.prix))}</span></div></button>`}
+  return`<button class="jr" data-n="${esc(j.nom)}">${fcard(j)}<div style="min-width:0;flex:1"><div class="t">${esc(j.nom)}${fav?star:''}</div><div class="d">${esc(sub)}</div><div class="d">${esc([j.pays,j.championnat].filter(Boolean).join(' · '))}${j.dans_club?' · <span class="yes">dans ton club</span>':''}</div></div><div class="mr"><b>${esc(j.meta)}</b><span>${esc(kfmt(j.prix))}</span></div></button>`}
 function jDraw(){const L=jFilter();const n=['pos','pays','ch','ps','acc','prix'].filter(k=>F[k]).length+(F.mp?1:0)+(F.gt?1:0)+(F.dri>60?1:0);
   $('jFn').hidden=!n;$('jFn').textContent=n;$('jCount').textContent=L.length+' joueur'+(L.length>1?'s':'');
   $('jQf').innerHTML=[['fav','Favoris ('+FAV.length+')'],['club','Dans mon club'],['p50','Moins de 50K'],['mp4','Mauvais pied 4★+'],['gt5','Gestes 5★']].map(([k,l])=>{const on=k==='fav'?F.fav:k==='club'?F.club:k==='p50'?F.prix==='50000':k==='mp4'?F.mp>=4:F.gt>=5;return`<button data-q="${k}" aria-pressed="${on}">${l}</button>`}).join('');
@@ -638,11 +663,11 @@ $('fReset').onclick=()=>{['fPos','fPays','fCh','fPs','fAcc','fPrix'].forEach(i=>
 $('jMore').onclick=()=>{jShown+=30;jDraw()};
 function jOpen(n){const j=JD.find(x=>x.nom===n);if(!j)return;const fav=FAV.includes(j.nom);const S=j.stats||{};const g=isG(j);
   const url=safeUrl(j.url);
-  $('jSh').innerHTML=`<div class="shh"><div class="ovr ${ovrCls(j)}">${esc(j.note)}<small>${esc((j.postes||[])[0]||'')}</small></div><div style="flex:1;min-width:0"><h3 style="font-size:28px">${esc(j.nom)}</h3><div class="mut">${esc(j.carte)}${j.role?' · '+esc(j.role):''}</div></div><button class="ibtn" id="jFav" aria-pressed="${fav}" aria-label="${fav?'Retirer des':'Ajouter aux'} favoris" style="color:${fav?'var(--gold)':'var(--mut)'}"><svg viewBox="0 0 24 24" fill="${fav?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></button></div>
+  $('jSh').innerHTML=`<div class="shh">${fcard(j,1)}<div style="flex:1;min-width:0"><h3 style="font-size:28px">${esc(j.nom)}</h3><div class="mut">${esc(j.carte)}${j.role?' · '+esc(j.role):''}</div></div><button class="ibtn" id="jFav" aria-pressed="${fav}" aria-label="${fav?'Retirer des':'Ajouter aux'} favoris" style="color:${fav?'var(--gold)':'var(--mut)'}"><svg viewBox="0 0 24 24" fill="${fav?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></button></div>
   <div class="row" style="margin-top:14px;gap:8px"><span class="verdict" style="margin:0;font-size:15px">Méta ${esc(j.meta)} ${esc(j.tier||'')}</span><span class="verdict" style="margin:0;font-size:15px;color:var(--gold)">${esc(kfmt(j.prix))}</span>${j.dans_club?'<span class="verdict yes" style="margin:0;font-size:15px">Dans ton club</span>':''}</div>
   ${Object.keys(S).length?`<div class="st">${Object.entries(S).map(([k,v])=>`<div><span class="mut">${esc(k)}</span><b>${esc(v)}</b><i><u style="width:${Math.max(0,Math.min(100,(v-40)/59*100))}%;background:${v>=85?'var(--ok)':v>=70?'var(--cy)':'var(--gold)'}"></u></i></div>`).join('')}</div>`:''}
   ${(j.playstyles_plus||[]).length||(j.playstyles||[]).length?`<div class="tags" style="margin-top:14px">${(j.playstyles_plus||[]).map(p=>`<span class="psp">${esc(p)}+</span>`).join('')}${(j.playstyles||[]).map(p=>`<span>${esc(p)}</span>`).join('')}</div>`:''}
-  <dl class="kv"><dt>Postes</dt><dd>${esc((j.postes||[]).join(', '))}</dd>${g?'':`<dt>Gestes / pied</dt><dd>${esc(j.gestes||'—')}★ gestes · ${esc(j.mauvais_pied||'—')}★ mauvais pied${j.pied?' · '+esc(j.pied):''}</dd><dt>Accélération</dt><dd>${esc(j.acceleration||'à compléter')}</dd><dt>Body type</dt><dd>${esc([j.body,j.taille].filter(Boolean).join(', ')||'à compléter')}</dd>`}<dt>Pays</dt><dd>${esc(j.pays||'—')}</dd><dt>Club</dt><dd>${esc([j.club,j.championnat].filter(Boolean).join(' · ')||'à compléter')}</dd></dl>
+  <dl class="fkv"><dt>Postes</dt><dd>${esc((j.postes||[]).join(', '))}</dd>${g?'':`<dt>Gestes / pied</dt><dd>${esc(j.gestes||'—')}★ gestes · ${esc(j.mauvais_pied||'—')}★ mauvais pied${j.pied?' · '+esc(j.pied):''}</dd><dt>Accélération</dt><dd>${esc(j.acceleration||'à compléter')}</dd><dt>Body type</dt><dd>${esc([j.body,j.taille].filter(Boolean).join(', ')||'à compléter')}</dd>`}<dt>Pays</dt><dd>${esc(j.pays||'—')}</dd><dt>Club</dt><dd>${esc([j.club,j.championnat].filter(Boolean).join(' · ')||'à compléter')}</dd></dl>
   <div class="row" style="margin-top:18px">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Voir sur EasySBC</a>`:''}<button class="btn" id="jClose" style="background:var(--pan2);color:var(--ink)">Fermer</button></div>`;
   $('jFav').onclick=()=>{FAV=FAV.includes(j.nom)?FAV.filter(x=>x!==j.nom):[...FAV,j.nom];store.set('fav',FAV);jOpen(j.nom);jDraw()};
   $('jClose').onclick=()=>$('jSheet').close();
