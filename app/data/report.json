@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T14:25:00Z",
- "resume": "Winter Wildcards bat son plein (jusqu'au 1er janvier) : le craft reste le meilleur SBC, et Traoré et Quenda règlent ton attaque sans toucher à tes 87+.",
+ "updated": "2026-12-21T18:25:00Z",
+ "resume": "Nouveau ce soir : Modrić 89 MC Jokers Hiver (75K de score, 7 j) : avec Traoré, c'est le meilleur usage de tes 84-86. Le craft Winter Wildcards reste le SBC n°1, et l'équipe 2 arrive le 25 décembre.",
  "a_faire": [
-  "Fais tes dailies puis environ 12 tours de Winter Wildcards Craft : le SBC le plus rentable du moment.",
-  "Fais Adama Traoré 88 BU (expire dans 5 j, 70K de score) ou Geovany Quenda 87 AG (6 j, 40K) avec tes 84-86 : ton attaque est ton point faible.",
-  "Mets Carreras en DC et Fernández au milieu : gratuit, déjà dans ton club."
+  "Fais tes dailies puis environ 12 tours de Winter Wildcards Craft : toujours le SBC le plus rentable.",
+  "Fais Modrić 89 MC (75K, 7 j) ou Adama Traoré 88 BU (70K, 5 j) avec tes 84-86 ; garde tes 87+ pour TOTY.",
+  "Avant demain soir : Renfort 85+ avec tes 82-83 en double, et laisse filer Diouf et Rovella."
  ],
  "classement": [
   {
@@ -17,6 +17,17 @@
    "tier": "S",
    "verdict": "À faire",
    "raison": "Répétable, 89 % d'avis positifs : transforme les Ors des dailies en 79+ pour tes 82+ et IF."
+  },
+  {
+   "nom": "Luka Modrić 89 MC",
+   "type": "joueur",
+   "nouveau": true,
+   "recompense": "Modrić Jokers Hiver (non éch.)",
+   "cout": "75 000 pts · ≈43K cr.",
+   "expiration": "7 j",
+   "tier": "A",
+   "verdict": "À faire",
+   "raison": "Monte ton milieu (Sanches 84,7) avec tes 84-86, sans toucher aux 87+ : à vérifier dans le jeu avant de valider."
   },
   {
    "nom": "Adama Traoré 88 BU",
@@ -32,7 +43,7 @@
   {
    "nom": "Geovany Quenda 87 AG",
    "type": "joueur",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "Quenda Jokers Hiver, méta 86,3 (A)",
    "cout": "40 000 pts · ≈29K cr.",
    "expiration": "6 j",
@@ -63,6 +74,28 @@
    "raison": "Le plus voté (85 %), mais il demande une partie de tes 87+ : attends d'avoir plus de 84-86."
   },
   {
+   "nom": "Nico O'Reilly 88 MDC",
+   "type": "joueur",
+   "nouveau": true,
+   "recompense": "O'Reilly Jokers Hiver + 2 grands packs Or",
+   "cout": "180 000 pts · ≈103K cr.",
+   "expiration": "11 j",
+   "tier": "B",
+   "verdict": "Si fodder gratuit",
+   "raison": "Meilleur que Manzambi en MDC, mais coûte la moitié de ton fodder : après Modrić et Traoré."
+  },
+  {
+   "nom": "Renfort 85+",
+   "type": "amélioration",
+   "nouveau": true,
+   "recompense": "1 joueur 85+",
+   "cout": "5 000 pts · ≈3K cr.",
+   "expiration": "1 j",
+   "tier": "B",
+   "verdict": "Si fodder gratuit",
+   "raison": "Transforme tes 82-83 en double en 85+ avant demain soir."
+  },
+  {
    "nom": "Renfort TOTW 1-14 83+",
    "type": "amélioration",
    "nouveau": false,
@@ -76,7 +109,7 @@
   {
    "nom": "Marek Hamšík 89 BU (Héros)",
    "type": "joueur",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "Héros Jokers Hiver, méta 88,6 (A+)",
    "cout": "150 000 pts · ≈108K cr.",
    "expiration": "13 j",
@@ -131,7 +164,7 @@
   {
    "nom": "1/3 choix Icône de base",
    "type": "pick",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "1 Icône de base au choix parmi 3",
    "cout": "480 000 pts · ≈344K cr.",
    "expiration": "23 j",
@@ -147,7 +180,7 @@
    "Gold ×3 = 30 Ors",
    "Winter Wildcards ×12",
    "TOTW 83+ → 10 × 82+",
-   "84-86 → Traoré / Quenda"
+   "84-86 → Modrić / Traoré"
   ],
   "etapes": [
    {
@@ -193,8 +226,8 @@
     "reglage": "note 79-86, prix max 15 000, ne pas exclure TOTW"
    },
    {
-    "nom": "Traoré ou Quenda",
-    "entree": "70K ou 40K pts de 84-86",
+    "nom": "Modrić ou Traoré",
+    "entree": "75K ou 70K pts de 84-86",
     "sortie": "Attaquant méta",
     "repetitions": "1 fois",
     "reglage": "note 80-86, prix max 15 000, 87+ jamais"
@@ -990,10 +1023,34 @@
   {
    "url": "https://timesaver.gg/blog/fc-27-market-crash-december-sell-before-winter-wildcards-toty",
    "title": "Timesaver : marché FC 27 en décembre"
+  },
+  {
+   "url": "https://www.futwiz.com/sbcs",
+   "title": "FUTWIZ : SBC en cours (soir du 21 décembre)"
+  },
+  {
+   "url": "https://futmind.com/articles/25284/nico-o-reilly-sbc-88-ovr-cdm-for-180000-score",
+   "title": "FUT Mind : SBC Nico O'Reilly"
+  },
+  {
+   "url": "https://www.futwiz.com/guides/fc-27-promo-calendar",
+   "title": "FUTWIZ : calendrier des promos FC 27"
+  },
+  {
+   "url": "https://www.futbin.com/27/player/24639/cha",
+   "title": "FUTBIN : Cha Bum Kun 89 (prix)"
+  },
+  {
+   "url": "https://www.futbin.com/27/player/25245/kyle-walker",
+   "title": "FUTBIN : Walker Winter Wildcards (prix)"
+  },
+  {
+   "url": "https://www.futbin.com/27/player/23168/gianluigi-donnarumma",
+   "title": "FUTBIN : Donnarumma 90 (prix)"
   }
  ],
  "evolutions": {
-  "updated": "2026-12-21T14:25:00Z",
+  "updated": "2026-12-21T18:25:00Z",
   "liste": [
    {
     "nom": "Retraite hivernale",
@@ -1068,7 +1125,7 @@
   ]
  },
  "objectifs": {
-  "updated": "2026-12-21T14:25:00Z",
+  "updated": "2026-12-21T18:25:00Z",
   "liste": [
    {
     "nom": "Daily Play Completionist (calendrier de l'Avent)",
@@ -1076,6 +1133,13 @@
     "reste": "Un objectif par jour jusqu'à Noël",
     "recompense": "Jetons, packs et joueurs Winter Wildcards, dont Koni De Winter",
     "expiration": "25 déc."
+   },
+   {
+    "nom": "Défi Jokers Hiver 2",
+    "type": "SBC",
+    "reste": "1 défi",
+    "recompense": "Petit pack Or échangeable",
+    "expiration": "24 déc."
    },
    {
     "nom": "100 tours de Winter Wildcards Craft",
@@ -1090,12 +1154,19 @@
     "reste": "4 équipes",
     "recompense": "Jairzinho 87 AD + prêt 5 matchs",
     "expiration": "18 j"
+   },
+   {
+    "nom": "Équipe 2 Winter Wildcards",
+    "type": "Promo",
+    "reste": "Sortie annoncée par EA",
+    "recompense": "Nouveaux Héros et Icônes en packs",
+    "expiration": "25 déc."
    }
   ],
   "semaine": [
    {
     "jour": "lundi",
-    "quoi": "Dailies, ≈12 tours Winter Wildcards, Traoré ou Quenda"
+    "quoi": "Dailies, ≈12 tours Winter Wildcards, Modrić ou Traoré"
    },
    {
     "jour": "mardi",
@@ -1111,7 +1182,7 @@
    },
    {
     "jour": "vendredi",
-    "quoi": "Noël : dernier jour de l'Avent, contenu spécial vers 19h"
+    "quoi": "Noël : équipe 2 Winter Wildcards en packs, dernier jour de l'Avent"
    },
    {
     "jour": "samedi",
@@ -1124,46 +1195,49 @@
   ]
  },
  "marche": {
-  "updated": "2026-12-21T14:25:00Z",
+  "updated": "2026-12-21T18:25:00Z",
   "conseils": [
-   "Les Icônes de base ont perdu environ 47 % entre mi-novembre et mi-décembre : n'en achète pas pour revendre, ça peut continuer à baisser.",
-   "Le fodder 84 a repris environ 60 % depuis le 10 décembre : utilise tes 84-86 dans des SBC plutôt que d'en acheter.",
-   "Garde des crédits disponibles pour les SBC Winter Wildcards (jusqu'au 1er janvier) et pour TOTY, attendu vers le 15 janvier.",
+   "Cha Bum Kun 89 remonte (+13 % depuis ce matin) : si tu l'as en double, c'est le moment de vendre.",
+   "Walker et Donnarumma baissent avant l'équipe 2 du 25 décembre : attends Noël si tu veux en acheter.",
+   "Garde des crédits pour les SBC Winter Wildcards (jusqu'au 1er janvier) et pour TOTY, attendu vers le 15 janvier (non confirmé).",
    "Chaque vente perd 5 % de taxe EA : revends seulement si l'écart de prix dépasse largement 5 %."
   ],
   "suivi": [
    {
     "nom": "Cha Bum Kun",
     "carte": "89 BU",
-    "prix": "56 500",
-    "variation": "premier relevé",
+    "prix": "64 000",
+    "variation": "+13 %",
     "historique": [
-     56500
+     56500,
+     64000
     ]
    },
    {
     "nom": "Walker",
     "carte": "86 DC",
-    "prix": "38 750",
-    "variation": "premier relevé",
+    "prix": "36 000",
+    "variation": "-7 %",
     "historique": [
-     38750
+     38750,
+     36000
     ]
    },
    {
     "nom": "Donnarumma",
     "carte": "90 G",
-    "prix": "63 000",
-    "variation": "premier relevé",
+    "prix": "54 000",
+    "variation": "-14 %",
     "historique": [
-     63000
+     63000,
+     54000
     ]
    }
   ]
  },
  "sbc": {
-  "updated": "2026-12-21T14:40:00Z",
-  "source": "EasySBC (coûts, votes), classement Coach FUT",
+  "updated": "2026-12-21T18:25:00Z",
+  "source": "EasySBC (coûts, votes du matin), FUTWIZ (SBC du soir), classement Coach FUT",
   "categories": [
    "Quotidiens",
    "Joueurs",
@@ -1245,76 +1319,22 @@
     "rang": 4
    },
    {
-    "nom": "Renfort 10 éléments j. 82+",
-    "categorie": "Quotidiens",
+    "nom": "Luka Modrić",
+    "categorie": "Joueurs",
     "tier": "A",
-    "cout_credits": 16500,
-    "cout_score": null,
-    "recompense": "10 Ors 82+",
+    "cout_score": 75000,
+    "cout_credits": 43200,
+    "recompense": "Modrić 89 MC Jokers Hiver (non éch.)",
     "meta_recompense": "",
-    "expiration": "22 j",
-    "repetable": "3 fois par jour",
-    "nouveau": false,
-    "votes_pct": 87,
-    "votes": 223,
-    "verdict": "Faire si TOTW à brûler",
-    "raison": "Le TOTW + fodder devient 10 × 82+.",
-    "url": "https://www.easysbc.io/fr/sbc/10x-82-upgrade/310",
+    "expiration": "7 j",
+    "repetable": "Non",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Faire avec tes 84-86",
+    "raison": "Meilleur que Sanches (84,7) au milieu pour 75K de score, sans toucher à tes 87+ ; vérifie la carte dans le jeu.",
+    "url": "https://www.futwiz.com/sbcs",
     "rang": 5
-   },
-   {
-    "nom": "Jairzinho",
-    "categorie": "Joueurs",
-    "tier": "A",
-    "cout_credits": 212100,
-    "cout_score": 315000,
-    "recompense": "Jairzinho 87 AD Icône Jokers Hiver",
-    "meta_recompense": "88.2",
-    "expiration": "18 j",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": 85,
-    "votes": 456,
-    "verdict": "Faire avec ton fodder",
-    "raison": "88,2 de note méta et +2,3 pour ton équipe. Le plus voté.",
-    "url": "https://www.easysbc.io/fr/sbc/jairzinho/298",
-    "rang": 6
-   },
-   {
-    "nom": "Merry Guffmas",
-    "categorie": "Joueurs",
-    "tier": "A",
-    "cout_credits": 16800,
-    "cout_score": 25000,
-    "recompense": "Oli McBurnie 87 BU Jokers Hiver",
-    "meta_recompense": "82.3",
-    "expiration": "4 j",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": 81,
-    "votes": 140,
-    "verdict": "Faire si fodder gratuit",
-    "raison": "Pas cher, bonne carte de banc.",
-    "url": "https://www.easysbc.io/fr/sbc/merry-guffmas/308",
-    "rang": 7
-   },
-   {
-    "nom": "Relance en Or",
-    "categorie": "Fondamentaux",
-    "tier": "A",
-    "cout_credits": 2300,
-    "cout_score": 1250,
-    "recompense": "2 Ors 78+",
-    "meta_recompense": "",
-    "expiration": "—",
-    "repetable": "Illimité",
-    "nouveau": false,
-    "votes_pct": 81,
-    "votes": 813,
-    "verdict": "Faire avec tes doublons",
-    "raison": "Recycle des Ors inutiles en 78+.",
-    "url": "https://www.easysbc.io/fr/sbc/gold-re-roll/9",
-    "rang": 8
    },
    {
     "nom": "Adama Traoré",
@@ -1332,79 +1352,25 @@
     "verdict": "Faire",
     "raison": "Vitesse 93, 87,4 de note méta pour 70K de score.",
     "url": "https://www.easysbc.io/fr/sbc/adama-traore/297",
-    "rang": 9
+    "rang": 6
    },
    {
-    "nom": "1/3 choix j. Or 80+",
-    "categorie": "Choix et packs",
+    "nom": "Renfort 10 éléments j. 82+",
+    "categorie": "Quotidiens",
     "tier": "A",
-    "cout_credits": 3200,
+    "cout_credits": 16500,
     "cout_score": null,
-    "recompense": "1/3 Or 80+",
+    "recompense": "10 Ors 82+",
     "meta_recompense": "",
-    "expiration": "3 h",
-    "repetable": "Illimité",
+    "expiration": "22 j",
+    "repetable": "3 fois par jour",
     "nouveau": false,
-    "votes_pct": 65,
-    "votes": 176,
-    "verdict": "Faire avant ce soir",
-    "raison": "Très peu cher, sert de fodder 80+.",
-    "url": "https://www.easysbc.io/fr/sbc/1-of-3-80-gold-player-pick/269",
-    "rang": 10
-   },
-   {
-    "nom": "POTM de novembre de Serie A",
-    "categorie": "Joueurs",
-    "tier": "B",
-    "cout_credits": 31500,
-    "cout_score": 47000,
-    "recompense": "Donyell Malen 87 BU",
-    "meta_recompense": "84.2",
-    "expiration": "16 j",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": 76,
-    "votes": 212,
-    "verdict": "Si tu as besoin d'un BU",
-    "raison": "84,2 de note méta, correct.",
-    "url": "https://www.easysbc.io/fr/sbc/serie-a-potm-november/264",
-    "rang": 11
-   },
-   {
-    "nom": "Marek Hamšík",
-    "categorie": "Joueurs",
-    "tier": "B",
-    "cout_credits": 101000,
-    "cout_score": 150000,
-    "recompense": "Hamšík 89 BU Héros Jokers Hiver",
-    "meta_recompense": "88.6",
-    "expiration": "13 j",
-    "repetable": "Non",
-    "nouveau": true,
-    "votes_pct": 74,
-    "votes": 135,
-    "verdict": "Attendre TOTY",
-    "raison": "88,6 de note méta mais 150K de score.",
-    "url": "https://www.easysbc.io/fr/sbc/marek-hamsik/306",
-    "rang": 12
-   },
-   {
-    "nom": "Bremer",
-    "categorie": "Joueurs",
-    "tier": "B",
-    "cout_credits": 120000,
-    "cout_score": 180000,
-    "recompense": "Bremer 88 DC Jokers Hiver",
-    "meta_recompense": "88.4",
-    "expiration": "12 j",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": 68,
-    "votes": 149,
-    "verdict": "Si tu cherches un DC",
-    "raison": "88,4 mais Walker fait mieux pour 38K.",
-    "url": "https://www.easysbc.io/fr/sbc/bremer/311",
-    "rang": 13
+    "votes_pct": 87,
+    "votes": 223,
+    "verdict": "Faire si TOTW à brûler",
+    "raison": "Le TOTW + fodder devient 10 × 82+.",
+    "url": "https://www.easysbc.io/fr/sbc/10x-82-upgrade/310",
+    "rang": 7
    },
    {
     "nom": "Geovany Quenda",
@@ -1416,67 +1382,157 @@
     "meta_recompense": "86.3",
     "expiration": "6 j",
     "repetable": "Non",
-    "nouveau": true,
+    "nouveau": false,
     "votes_pct": 65,
     "votes": 124,
     "verdict": "Optionnel",
     "raison": "Vitesse 94, 86,3 de note méta.",
     "url": "https://www.easysbc.io/fr/sbc/geovany-quenda/316",
-    "rang": 14
+    "rang": 8
    },
    {
-    "nom": "Vivian Moreno",
+    "nom": "Jairzinho",
     "categorie": "Joueurs",
-    "tier": "B",
-    "cout_credits": 46900,
-    "cout_score": 70000,
-    "recompense": "Vivian 86 DC Show festif",
-    "meta_recompense": "88.3",
-    "expiration": "3 h",
+    "tier": "A",
+    "cout_credits": 212100,
+    "cout_score": 315000,
+    "recompense": "Jairzinho 87 AD Icône Jokers Hiver",
+    "meta_recompense": "88.2",
+    "expiration": "18 j",
     "repetable": "Non",
     "nouveau": false,
-    "votes_pct": 64,
-    "votes": 143,
-    "verdict": "Seulement si besoin d'un DC",
-    "raison": "88,3 de note méta, expire ce soir.",
-    "url": "https://www.easysbc.io/fr/sbc/vivian-moreno/279",
-    "rang": 15
+    "votes_pct": 85,
+    "votes": 456,
+    "verdict": "Faire avec ton fodder",
+    "raison": "88,2 de note méta et +2,3 pour ton équipe. Le plus voté.",
+    "url": "https://www.easysbc.io/fr/sbc/jairzinho/298",
+    "rang": 9
    },
    {
-    "nom": "Relance Bronze et Argent",
+    "nom": "1/4 choix j. mix campagne",
+    "categorie": "Choix et packs",
+    "tier": "A",
+    "cout_score": 75000,
+    "cout_credits": 43200,
+    "recompense": "1 joueur au choix parmi 4 (campagnes)",
+    "meta_recompense": "",
+    "expiration": "4 j",
+    "repetable": "1 fois",
+    "nouveau": false,
+    "votes_pct": 69,
+    "votes": null,
+    "verdict": "Si fodder gratuit",
+    "raison": "Bon pick, mais passe après Modrić et Traoré pour ton fodder 84-86.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 10
+   },
+   {
+    "nom": "Relance en Or",
     "categorie": "Fondamentaux",
-    "tier": "B",
-    "cout_credits": 3000,
-    "cout_score": 500,
-    "recompense": "1 Or 75+",
+    "tier": "A",
+    "cout_credits": 2300,
+    "cout_score": 1250,
+    "recompense": "2 Ors 78+",
     "meta_recompense": "",
     "expiration": "—",
     "repetable": "Illimité",
     "nouveau": false,
-    "votes_pct": 67,
-    "votes": 330,
-    "verdict": "Avec tes surplus",
-    "raison": "Vide le club de bronzes et argents.",
-    "url": "https://www.easysbc.io/fr/sbc/bronze-and-silver-re-roll/8",
-    "rang": 16
+    "votes_pct": 81,
+    "votes": 813,
+    "verdict": "Faire avec tes doublons",
+    "raison": "Recycle des Ors inutiles en 78+.",
+    "url": "https://www.easysbc.io/fr/sbc/gold-re-roll/9",
+    "rang": 11
    },
    {
-    "nom": "1/4 choix j. Bilan de l'année",
+    "nom": "Renfort 85+",
     "categorie": "Choix et packs",
     "tier": "B",
-    "cout_credits": 40600,
-    "cout_score": 60000,
-    "recompense": "1/4 joueur SBC de nov.",
+    "cout_score": 5000,
+    "cout_credits": 3100,
+    "recompense": "1 joueur 85+",
     "meta_recompense": "",
-    "expiration": "23 j",
-    "repetable": "1 fois",
+    "expiration": "1 j",
+    "repetable": "Répétable",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Avec tes 82-83 en double",
+    "raison": "Pas cher, transforme du petit fodder en 85+ ; expire demain.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 12
+   },
+   {
+    "nom": "Merry Guffmas",
+    "categorie": "Joueurs",
+    "tier": "A",
+    "cout_credits": 16800,
+    "cout_score": 25000,
+    "recompense": "Oli McBurnie 87 BU Jokers Hiver",
+    "meta_recompense": "82.3",
+    "expiration": "4 j",
+    "repetable": "Non",
     "nouveau": false,
-    "votes_pct": 62,
-    "votes": 235,
-    "verdict": "Avec fodder gratuit",
-    "raison": "Bon choix mais coûteux en score.",
-    "url": "https://www.easysbc.io/fr/sbc/1-of-4-year-in-review-player-pick/276",
-    "rang": 17
+    "votes_pct": 81,
+    "votes": 140,
+    "verdict": "Faire si fodder gratuit",
+    "raison": "Pas cher, bonne carte de banc.",
+    "url": "https://www.easysbc.io/fr/sbc/merry-guffmas/308",
+    "rang": 13
+   },
+   {
+    "nom": "Défi Jokers Hiver 2",
+    "categorie": "Choix et packs",
+    "tier": "B",
+    "cout_score": null,
+    "cout_credits": null,
+    "recompense": "Petit pack Or (éch.)",
+    "meta_recompense": "",
+    "expiration": "3 j",
+    "repetable": "Non",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Si tu as des Ors en trop",
+    "raison": "Pack échangeable pour presque rien.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 14
+   },
+   {
+    "nom": "Renfort 3 × 80+",
+    "categorie": "Choix et packs",
+    "tier": "B",
+    "cout_score": null,
+    "cout_credits": null,
+    "recompense": "3 joueurs 80+",
+    "meta_recompense": "",
+    "expiration": "7 j",
+    "repetable": "Répétable",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Avec tes doublons",
+    "raison": "Bon recyclage des Ors 79-80 du craft Winter Wildcards.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 15
+   },
+   {
+    "nom": "Matchs phares",
+    "categorie": "Choix et packs",
+    "tier": "B",
+    "cout_score": null,
+    "cout_credits": null,
+    "recompense": "Jumbo pack mixte Électrum (éch.)",
+    "meta_recompense": "",
+    "expiration": "3 j",
+    "repetable": "4 défis",
+    "nouveau": false,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Avec tes doublons",
+    "raison": "Récompense échangeable, utilise tes bronzes et argents.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 16
    },
    {
     "nom": "Renfort TOTW 1-14 83+",
@@ -1494,7 +1550,133 @@
     "verdict": "Pour relancer le 10 × 82+",
     "raison": "Un TOTW sert d'entrée au 10 × 82+.",
     "url": "https://www.easysbc.io/fr/sbc/83-totw-1-14-upgrade/322",
+    "rang": 17
+   },
+   {
+    "nom": "POTM de novembre de Serie A",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_credits": 31500,
+    "cout_score": 47000,
+    "recompense": "Donyell Malen 87 BU",
+    "meta_recompense": "84.2",
+    "expiration": "16 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": 76,
+    "votes": 212,
+    "verdict": "Si tu as besoin d'un BU",
+    "raison": "84,2 de note méta, correct.",
+    "url": "https://www.easysbc.io/fr/sbc/serie-a-potm-november/264",
     "rang": 18
+   },
+   {
+    "nom": "POTM de novembre de Premier League",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_score": null,
+    "cout_credits": 40300,
+    "recompense": "Florian Wirtz 88 MOC",
+    "meta_recompense": "",
+    "expiration": "18 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Si tu cherches un MOC",
+    "raison": "Bonne carte mais ta formation 4-3-3 (2) n'a pas de MOC.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 19
+   },
+   {
+    "nom": "Marek Hamšík",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_credits": 101000,
+    "cout_score": 150000,
+    "recompense": "Hamšík 89 BU Héros Jokers Hiver",
+    "meta_recompense": "88.6",
+    "expiration": "13 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": 74,
+    "votes": 135,
+    "verdict": "Attendre TOTY",
+    "raison": "88,6 de note méta mais 150K de score.",
+    "url": "https://www.easysbc.io/fr/sbc/marek-hamsik/306",
+    "rang": 20
+   },
+   {
+    "nom": "Nico O'Reilly",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_score": 180000,
+    "cout_credits": 103200,
+    "recompense": "O'Reilly 88 MDC Jokers Hiver (non éch.) + 2 grands packs Or",
+    "meta_recompense": "",
+    "expiration": "11 j",
+    "repetable": "Non",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Seulement si fodder en trop",
+    "raison": "Upgrade sur Manzambi (84,1) en MDC, mais 180K de score = la moitié de ton fodder.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 21
+   },
+   {
+    "nom": "Bremer",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_credits": 120000,
+    "cout_score": 180000,
+    "recompense": "Bremer 88 DC Jokers Hiver",
+    "meta_recompense": "88.4",
+    "expiration": "12 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": 68,
+    "votes": 149,
+    "verdict": "Si tu cherches un DC",
+    "raison": "88,4 mais Walker fait mieux pour 38K.",
+    "url": "https://www.easysbc.io/fr/sbc/bremer/311",
+    "rang": 22
+   },
+   {
+    "nom": "Relance Bronze et Argent",
+    "categorie": "Fondamentaux",
+    "tier": "B",
+    "cout_credits": 3000,
+    "cout_score": 500,
+    "recompense": "1 Or 75+",
+    "meta_recompense": "",
+    "expiration": "—",
+    "repetable": "Illimité",
+    "nouveau": false,
+    "votes_pct": 67,
+    "votes": 330,
+    "verdict": "Avec tes surplus",
+    "raison": "Vide le club de bronzes et argents.",
+    "url": "https://www.easysbc.io/fr/sbc/bronze-and-silver-re-roll/8",
+    "rang": 23
+   },
+   {
+    "nom": "1/4 choix j. Bilan de l'année",
+    "categorie": "Choix et packs",
+    "tier": "B",
+    "cout_credits": 40600,
+    "cout_score": 60000,
+    "recompense": "1/4 joueur SBC de nov.",
+    "meta_recompense": "",
+    "expiration": "23 j",
+    "repetable": "1 fois",
+    "nouveau": false,
+    "votes_pct": 62,
+    "votes": 235,
+    "verdict": "Avec fodder gratuit",
+    "raison": "Bon choix mais coûteux en score.",
+    "url": "https://www.easysbc.io/fr/sbc/1-of-4-year-in-review-player-pick/276",
+    "rang": 24
    },
    {
     "nom": "Andy Diouf",
@@ -1512,7 +1694,25 @@
     "verdict": "Bof",
     "raison": "86,5 mais poste peu utile.",
     "url": "https://www.easysbc.io/fr/sbc/andy-diouf/289",
-    "rang": 19
+    "rang": 25
+   },
+   {
+    "nom": "POTM de novembre de LALIGA",
+    "categorie": "Joueurs",
+    "tier": "C",
+    "cout_score": null,
+    "cout_credits": 14300,
+    "recompense": "Joueur du mois LALIGA",
+    "meta_recompense": "",
+    "expiration": "11 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Bof",
+    "raison": "Pas prioritaire pour ton équipe.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 26
    },
    {
     "nom": "Renfort Icône base",
@@ -1530,7 +1730,7 @@
     "verdict": "Non",
     "raison": "Loterie chère, ICÔNES en baisse.",
     "url": "https://www.easysbc.io/fr/sbc/base-icon-upgrade/283",
-    "rang": 20
+    "rang": 27
    },
    {
     "nom": "Nicolò Rovella",
@@ -1548,7 +1748,7 @@
     "verdict": "Non",
     "raison": "Pas méta.",
     "url": "https://www.easysbc.io/fr/sbc/nicolo-rovella/290",
-    "rang": 21
+    "rang": 28
    },
    {
     "nom": "POTM de novembre de Ligue 1",
@@ -1566,7 +1766,7 @@
     "verdict": "Non",
     "raison": "83,5, pas mieux que ce que tu as.",
     "url": "https://www.easysbc.io/fr/sbc/ligue-1-potm-november/301",
-    "rang": 22
+    "rang": 29
    },
    {
     "nom": "Renfort Campagnes mix 86+",
@@ -1584,7 +1784,7 @@
     "verdict": "Seulement fodder gratuit",
     "raison": "Souvent une carte faible.",
     "url": "https://www.easysbc.io/fr/sbc/86-campaign-mix-upgrade/287",
-    "rang": 23
+    "rang": 30
    },
    {
     "nom": "POTM de novembre de Bundesliga",
@@ -1602,7 +1802,7 @@
     "verdict": "Skip",
     "raison": "78,2 de note méta.",
     "url": "https://www.easysbc.io/fr/sbc/bundesliga-potm-november/263",
-    "rang": 24
+    "rang": 31
    },
    {
     "nom": "POTM Liga F novembre",
@@ -1620,7 +1820,43 @@
     "verdict": "Skip",
     "raison": "82,0, pas méta.",
     "url": "https://www.easysbc.io/fr/sbc/liga-f-potm-november/252",
-    "rang": 25
+    "rang": 32
+   },
+   {
+    "nom": "POTM d'octobre de Ligue 1",
+    "categorie": "Joueurs",
+    "tier": "Skip",
+    "cout_score": null,
+    "cout_credits": 7200,
+    "recompense": "Joueur du mois Ligue 1 (oct.)",
+    "meta_recompense": "",
+    "expiration": "1 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Skip",
+    "raison": "Ancienne carte, pas méta.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 33
+   },
+   {
+    "nom": "POTM d'octobre Liga F",
+    "categorie": "Joueurs",
+    "tier": "Skip",
+    "cout_score": null,
+    "cout_credits": 8400,
+    "recompense": "Joueuse du mois Liga F (oct.)",
+    "meta_recompense": "",
+    "expiration": "7 j",
+    "repetable": "Non",
+    "nouveau": false,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Skip",
+    "raison": "Pas méta pour ton équipe.",
+    "url": "https://www.futwiz.com/sbcs",
+    "rang": 34
    },
    {
     "nom": "Choix j. Icône de base JdM",
@@ -1638,7 +1874,7 @@
     "verdict": "Skip",
     "raison": "400K de score, beaucoup trop cher.",
     "url": "https://www.easysbc.io/fr/sbc/base-icon-matchday-player-pick/270",
-    "rang": 26
+    "rang": 35
    },
    {
     "nom": "1/3 choix j. Icône de base",
@@ -1650,31 +1886,13 @@
     "meta_recompense": "",
     "expiration": "23 j",
     "repetable": "2 fois",
-    "nouveau": true,
+    "nouveau": false,
     "votes_pct": 18,
     "votes": 134,
     "verdict": "Skip",
     "raison": "480K de score, garde ton fodder pour TOTY.",
     "url": "https://www.easysbc.io/fr/sbc/1-of-3-base-icon-player-pick/284",
-    "rang": 27
-   },
-   {
-    "nom": "Natan de Souza",
-    "categorie": "Joueurs",
-    "tier": "Skip",
-    "cout_credits": 46900,
-    "cout_score": 70000,
-    "recompense": "Natan 86 DC Show festif",
-    "meta_recompense": "84.1",
-    "expiration": "3 h",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": 17,
-    "votes": 102,
-    "verdict": "Skip",
-    "raison": "84,1, trop cher pour ce que c'est.",
-    "url": "https://www.easysbc.io/fr/sbc/natan-de-souza/280",
-    "rang": 28
+    "rang": 36
    },
    {
     "nom": "Amélioration Or",
@@ -1692,7 +1910,7 @@
     "verdict": "Skip",
     "raison": "Perd de la valeur.",
     "url": "https://www.easysbc.io/fr/sbc/gold-upgrade/6",
-    "rang": 29
+    "rang": 37
    },
    {
     "nom": "Renfort Bronze",
@@ -1710,7 +1928,7 @@
     "verdict": "Skip",
     "raison": "Le Bronze quotidien fait mieux.",
     "url": "https://www.easysbc.io/fr/sbc/bronze-upgrade/4",
-    "rang": 30
+    "rang": 38
    },
    {
     "nom": "Amélioration Argent",
@@ -1728,7 +1946,7 @@
     "verdict": "Skip",
     "raison": "Le Daily Argent fait mieux.",
     "url": "https://www.easysbc.io/fr/sbc/silver-upgrade/5",
-    "rang": 31
+    "rang": 39
    }
   ]
  }
