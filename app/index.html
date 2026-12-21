@@ -83,6 +83,65 @@ section.view{display:none}section.view.show{display:block}
 .vt{margin-top:20px;font-size:30px;font-weight:800}
 .vt+p{margin:4px 0 0;color:var(--mut)}
 </style>
+<style>
+/* ===== Refonte visuelle ===== */
+header{background:radial-gradient(120% 140% at 0% 0%,#123d4c 0%,#0f2233 45%,#0b0f17 100%);border-bottom:1px solid #1d3140}
+header h1{letter-spacing:.3px}
+.chip{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:999px;padding:6px 12px}
+.vt{font-size:32px;margin-top:26px}
+.card{border-radius:20px;padding:18px;margin-top:14px;background:linear-gradient(180deg,#161f2e,#111826);border:1px solid #1e2939;box-shadow:0 1px 0 #ffffff0a inset,0 10px 24px #0005}
+.card h3{font-size:22px!important;letter-spacing:.2px}
+/* Jour */
+.now{background:radial-gradient(130% 120% at 100% 0%,#1a4a57 0%,#13202f 55%,#111826 100%)!important;border:1px solid #24485a}
+.act .n{border-radius:50%;background:linear-gradient(135deg,var(--cy),#3bb7c9)}
+.step{background:#0f1622;border:1px solid #1e2939;border-radius:16px;padding:14px}
+.ic{border-radius:12px;box-shadow:inset 0 1px 0 #ffffff55,0 4px 10px #0006}
+.tick{border-radius:50%}
+.bar{height:12px;background:#0b111b;border:1px solid #1e2939}
+.bar i{background:linear-gradient(90deg,var(--cy),var(--gold))!important;border-radius:6px}
+.next div{background:#0f1622;border:1px solid #1e2939}
+/* Club */
+.kpi{background:radial-gradient(120% 120% at 50% 0%,#1b2a3d,#101723);border:1px solid #1e2939;border-radius:16px;padding:14px 8px}
+.kpi b{font-size:30px;color:var(--ink)}
+.res div{background:#0f1622;border-radius:16px}
+.xi{position:relative;margin-top:12px;border-radius:18px;padding:14px 6px 10px;background:repeating-linear-gradient(180deg,#14402c 0 34px,#113a28 34px 68px);border:1px solid #1f5a3d;overflow:hidden}
+.xi::before{content:"";position:absolute;left:50%;top:50%;width:90px;height:90px;margin:-45px 0 0 -45px;border:2px solid #ffffff22;border-radius:50%}
+.xi::after{content:"";position:absolute;left:8px;right:8px;top:50%;border-top:2px solid #ffffff22}
+.xr{position:relative;z-index:1;display:flex;justify-content:space-evenly;gap:4px;margin:6px 0}
+.xp{display:flex;flex-direction:column;align-items:center;width:68px;min-width:0}
+.xp .nm{font-size:12px;font-weight:700;margin-top:3px;max-width:68px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px #000}
+.xp .mt{font-family:"Barlow Condensed";font-size:13px;color:var(--gold);background:#0009;border-radius:6px;padding:0 5px}
+.fc.sm{width:50px;height:68px;border-radius:9px 9px 12px 12px}.fc.sm img.ph{width:48px;height:58px;right:-5px}.fc.sm .ov{font-size:17px;left:5px;top:4px}.fc.sm .po{font-size:10px;top:21px;left:5px}.fc.sm .fl{width:13px;height:9px;top:35px;left:5px}.fc.sm .cl{display:none}.fc.sm .ini{font-size:16px;right:5px;bottom:8px}
+.reco{gap:12px}.reco .fc{width:46px;height:64px}
+/* Grind / FC Enhancer */
+.pre{border-radius:18px;background:linear-gradient(180deg,#161f2e,#111826);border:1px solid #1e2939}
+.pre.key{border:1px solid var(--cy);box-shadow:0 0 0 3px #5fe1e01f}
+.pre summary .r{background:#0f1622;border:1px solid #1e2939;border-radius:999px;padding:2px 12px;font-size:18px}
+.kv div:nth-child(even).yes,.kv div:nth-child(even).no{justify-self:end;align-self:center}
+.kv div.yes,.kv div.no{font-size:13px}
+.kv div:nth-child(even).yes::before,.kv div:nth-child(even).no::before{content:"";display:inline-block;width:30px;height:18px;border-radius:999px;vertical-align:-4px;margin-right:6px;background:#2b3547;box-shadow:inset 0 0 0 2px #2b3547}
+.kv div:nth-child(even).yes::before{background:radial-gradient(circle at 21px 9px,#fff 6px,transparent 7px),var(--ok)}
+.kv div:nth-child(even).no::before{background:radial-gradient(circle at 9px 9px,#9fb0c6 6px,transparent 7px),#2b3547}
+.chain span{border-radius:999px;background:#0f1622;border-color:#1e2939}
+/* SBC tuiles */
+.sbt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:14px;border-radius:18px;background:#0f1622;border:1px solid #1e2939;margin-top:10px}
+.sbt:first-child{margin-top:4px}
+.sbt .hd{grid-column:1/-1;display:flex;align-items:center;gap:8px;min-width:0}
+.sbt .hd .nm{font-weight:800;font-size:17px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sbt .tb{flex:none;min-width:34px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed";font-weight:800;font-size:18px;color:#0b0f17;padding:0 6px}
+.sbt .rkb{flex:none;font-family:"Barlow Condensed";color:var(--mut);font-size:16px}
+.sbt .cost{margin-left:auto;flex:none;text-align:right;font-family:"Barlow Condensed";font-size:18px;line-height:1.05;color:var(--cy);white-space:nowrap}
+.sbt .cost small{display:block;font-family:Barlow;font-size:12px;color:var(--gold)}
+.pack{width:46px;height:64px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#25344c,#121a28);border:1px solid #2b3b55;color:var(--cy)}
+.pack svg{width:24px;height:24px}
+.sbt .rw{font-weight:600;font-size:15px}
+.sbt .why{padding:0;margin-top:6px;font-size:14px;color:var(--mut)}
+.sbt .ft{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.sbt .vb{flex:1 1 110px;height:6px;border-radius:3px;background:#1e2939;overflow:hidden}.sbt .vb i{display:block;height:100%;background:linear-gradient(90deg,#2fbf71,var(--ok))}
+.sbt .vp{font-family:"Barlow Condensed";font-size:15px;color:var(--ok)}
+.qf button{border-radius:999px}
+.tl .tier{border-radius:14px}
+</style>
 <header><div class="wrap">
   <h1>Coach <b>FUT 27</b></h1>
   <div class="status">
@@ -160,7 +219,7 @@ section.view{display:none}section.view.show{display:block}
 </style>
 <p>Tous les SBC du moment, classés par rapport qualité-prix. <span id="sbcWhen"></span></p>
 <div class="qf" id="sbcTabs" role="tablist" aria-label="Catégories de SBC"></div>
-<div class="card" id="sbcList"></div>
+<div id="sbcList" style="margin-top:6px"></div>
 <div id="sbcSrc"></div>
 </section>
 
@@ -308,6 +367,7 @@ section.view{display:none}section.view.show{display:block}
 <h2 class="vt">Mon club</h2>
 <p id="clubWhen">Synchro EasySBC.</p>
 <div class="card"><div class="kpis"><div class="kpi"><b id="kScore">—</b><span>score DCE</span></div><div class="kpi"><b id="kJoueurs">—</b><span>joueurs</span></div><div class="kpi"><b id="kValeur">—</b><span>valeur</span></div></div></div>
+<div class="card"><h3 style="font-size:22px" id="pitchT">Ton équipe</h3><p class="mut small" id="pitchS" style="margin:4px 0 0"></p><div class="xi" id="xiPitch"></div></div>
 <div class="card"><h3 style="font-size:22px">Inventaire du fodder</h3><p class="mut small" style="margin:4px 0 6px">Nombre de cartes par tranche, et ce qu'il faut en faire.</p><div id="bands"></div></div>
 <div class="card"><h3 style="font-size:22px">Les plus rentables à brûler</h3><p class="mut small" style="margin:4px 0 6px">Score DCE moyen par carte : plus c'est haut, moins il faut de cartes pour un SBC à points.</p><div id="eff"></div></div>
 <div class="card">
@@ -555,7 +615,10 @@ function drawClub(){if(!C)return;const rows=C.fodder?.par_note||[];
   if(!$('cOr').dataset.set){$('cOr').value=sumBy(rows,r=>r.note>=75&&r.note<=81);$('c8283').value=g(82)+g(83);$('c84').value=g(84);$('c85').value=g(85);$('c86').value=g(86);$('cOr').dataset.set=1}
   calc();
   const rec=(C.recos||[]).slice().sort((a,b)=>(a.cout?1:0)-(b.cout?1:0)||b.gain_equipe-a.gain_equipe);
-  $('recos').innerHTML=rec.map(r=>`<div class="reco"><span class="src${r.cout?'':' free'}">${esc(r.source)}</span><div><div class="t">${esc(r.entre)}</div><div class="d">à la place de ${esc(r.sort)} (${esc(r.poste)})${r.cout?' · '+nf(r.cout)+' cr.':' · gratuit'}${r.collectif?' · collectif '+(r.collectif>0?'+':'')+r.collectif:''}</div></div><div class="g">+${esc(r.gain_equipe)}<small>note méta</small></div></div>`).join('')||'<p class="empty">Pas encore de recommandations.</p>';
+  $('recos').innerHTML=rec.map(r=>`<div class="reco">${fcard(Object.assign({},findJ(r.entre)||{},{nom:r.entre,postes:[r.poste]})).replace('class="fc ','class="fc sm ')}<div style="flex:1;min-width:0"><span class="src${r.cout?'':' free'}">${esc(r.source)}</span><div class="t">${esc(r.entre)}</div><div class="d">à la place de ${esc(r.sort)} (${esc(r.poste)})${r.cout?' · '+nf(r.cout)+' cr.':' · gratuit'}${r.collectif?' · collectif '+(r.collectif>0?'+':'')+r.collectif:''}</div></div><div class="g">+${esc(r.gain_equipe)}<small>note méta</small></div></div>`).join('')||'<p class="empty">Pas encore de recommandations.</p>';
+  const E=C.equipe||{};const XO={DG:0,AG:0,MG:0,DC:1,MC:1,MDC:1,MOC:1,BU:1,DD:2,AD:2,MD:2};const RW=[['AG','AD','BU','MG','MD','ATT'],['MC','MDC','MOC'],['DG','DC','DD'],['G']];
+  const EJ=(E.joueurs||[]);$('pitchT').textContent=E.nom?'Ton équipe : '+E.nom:'Ton équipe';$('pitchS').textContent=[E.formation,E.meta?'note méta '+E.meta:'',E.collectif?'collectif '+E.collectif:''].filter(Boolean).join(' · ');
+  $('xiPitch').innerHTML=EJ.length?RW.map(r=>{const g=EJ.filter(j=>r.includes(j.poste)).sort((a,b)=>(XO[a.poste]??1)-(XO[b.poste]??1));return g.length?`<div class="xr">${g.map(j=>{const f=findJ(j.nom)||{};return`<div class="xp">${fcard(Object.assign({},f,{nom:j.nom,note:j.note,postes:[j.poste]})).replace('class="fc ','class="fc sm ')}<span class="nm">${esc(j.nom)}</span><span class="mt">${esc(j.meta)}</span></div>`}).join('')}</div>`:''}).join(''):'<p class="empty">Synchronise ton club pour voir ton équipe.</p>';
   $('keep').textContent=`Tes ${sumBy(rows,r=>r.note>=87)} cartes 87+, les 11 joueurs de ton équipe et les récompenses des 100 tours (pour TOTY).`;
   drawNow();drawEvos()}
 function calc(){const v=id=>Math.max(0,parseInt($(id).value)||0);
@@ -608,10 +671,15 @@ function drawSbc(){const S=R?.sbc||{};const L=(S.liste||[]).slice().sort((a,b)=>
   if(!tabsL.some(t=>t[0]===sbcTab))sbcTab='tier';
   $('sbcTabs').innerHTML=tabsL.map(([k,l])=>`<button role="tab" data-t="${esc(k)}" aria-pressed="${k===sbcTab}">${esc(l)}</button>`).join('');
   if(sbcTab==='tier'){const T=['S','A','B','C','Skip'];
-    $('sbcList').innerHTML='<h3 style="font-size:22px;margin-bottom:4px">Tier list des SBC</h3><p class="mut small" style="margin:0 0 6px">Le numéro est le rang général. Touche un SBC pour le détail sur EasySBC.</p>'+T.map(t=>{const g=L.filter(s=>s.tier===t);return g.length?`<div class="tl"><div class="tier ${tierCls(t)}">${t}</div><div class="chips">${g.map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener"><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`:`<a><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`}).join('')}</div></div>`:''}).join('');return}
+    $('sbcList').innerHTML='<div class="card"><h3 style="font-size:22px;margin-bottom:4px">Tier list des SBC</h3><p class="mut small" style="margin:0 0 6px">Le numéro est le rang général. Touche un SBC pour le détail sur EasySBC.</p>'+T.map(t=>{const g=L.filter(s=>s.tier===t);return g.length?`<div class="tl"><div class="tier ${tierCls(t)}">${t}</div><div class="chips">${g.map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener"><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`:`<a><small>#${esc(s.rang)}</small>${esc(s.nom)}</a>`}).join('')}</div></div>`:''}).join('')+'</div>';return}
   const V=sbcTab==='tout'?L:L.filter(s=>s.categorie===sbcTab);
-  $('sbcList').innerHTML=V.length?V.map(s=>{const u=safeUrl(s.url);const cost=[s.cout_score?nfk(s.cout_score)+' pts':'',s.cout_credits?'≈ '+nfk(s.cout_credits)+' cr.':''].filter(Boolean).join(' · ');
-    return`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier==='Skip'?'Skip':s.tier)}</div><div style="flex:1;min-width:0"><div class="t"><span class="rk">#${esc(s.rang)}</span>${esc(s.nom)}${s.nouveau?'<span class="new">NOUVEAU</span>':''}</div><div class="d">${esc(s.recompense)}${s.meta_recompense?' · méta '+esc(s.meta_recompense):''}</div><div class="sbm">${cost?`<span><b>${esc(cost)}</b></span>`:''}${s.expiration&&s.expiration!=='—'?`<span>expire dans ${esc(s.expiration)}</span>`:''}${s.repetable&&s.repetable!=='Non'?`<span>répétable : ${esc(s.repetable)}</span>`:''}${s.votes_pct!=null?`<span class="vt2"><i><u style="width:${Math.max(0,Math.min(100,+s.votes_pct||0))}%"></u></i>${esc(s.votes_pct)} % pour</span>`:''}</div><span class="verdict">${esc(s.verdict)}</span><div class="d" style="margin-top:4px">${esc(s.raison)}</div>${u?`<a class="sl" href="${esc(u)}" target="_blank" rel="noopener">Solution sur EasySBC ›</a>`:''}</div></div>`}).join(''):'<p class="empty">Aucun SBC dans cette catégorie.</p>'}
+  $('sbcList').innerHTML=V.length?V.map(sbcTile).join(''):'<p class="empty">Aucun SBC dans cette catégorie.</p>'}
+const TBG={S:'var(--gold)',A:'var(--ok)',B:'var(--cy)',C:'#8ea0b8',Skip:'var(--bad)'};
+const PACK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 4h14v16H5z"/><path d="M5 9h14M9 4v5M15 4v5"/></svg>';
+function sbcTile(s){const u=safeUrl(s.url);const rec=String(s.recompense||'');
+  let vis;if(s.meta_recompense){const n=(rec.match(/\b(\d{2})\b/)||[])[1]||'';const po=(rec.match(/\b(BU|AG|AD|MOC|MC|MDC|DC|DD|DG|MG|MD|G)\b/)||[])[1]||'';const nm=rec.replace(/\s\d{2}\b.*$/,'');vis=fcard(Object.assign({},findJ(nm)||{},{nom:nm,note:n,postes:[po],carte:rec}));vis=vis.replace('class="fc ','class="fc sm ')}else vis=`<div class="pack" aria-hidden="true">${PACK}</div>`;
+  const cost=s.cout_score?nfk(s.cout_score)+' pts':(s.cout_credits?nfk(s.cout_credits)+' cr.':'');
+  return`<article class="sbt"><div class="hd"><span class="tb" style="background:${TBG[s.tier]||'#8ea0b8'}">${esc(s.tier)}</span><span class="rkb">#${esc(s.rang)}</span><span class="nm">${esc(s.nom)}</span>${s.nouveau?'<span class="new">NOUVEAU</span>':''}<span class="cost">${esc(cost)}${s.cout_score&&s.cout_credits?`<small>≈ ${esc(nfk(s.cout_credits))} cr.</small>`:''}</span></div>${vis}<div style="min-width:0"><div class="rw">${esc(rec)}${s.meta_recompense?` <span class="mtag">${esc(s.meta_recompense)}</span>`:''}</div><div class="mut small">${s.expiration&&s.expiration!=='—'?'Expire dans '+esc(s.expiration):'Sans limite'}${s.repetable&&s.repetable!=='Non'?' · répétable '+esc(s.repetable):''}</div><span class="verdict">${esc(s.verdict)}</span><p class="why">${esc(s.raison)}</p><div class="ft">${s.votes_pct!=null?`<div class="vb"><i style="width:${Math.max(0,Math.min(100,+s.votes_pct||0))}%"></i></div><span class="vp">${esc(s.votes_pct)} %</span>`:''}${u?`<a class="sl" href="${esc(u)}" target="_blank" rel="noopener">Solution ›</a>`:''}</div></div></article>`}
 $('sbcTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sbcTab=b.dataset.t;store.set('sbcTab',sbcTab);drawSbc()});
 
 /* ---------- Joueurs ---------- */
@@ -632,7 +700,7 @@ function opts(id,vals,all){const cur=$(id).value;$(id).innerHTML=`<option value=
 function jSetup(d){JD=(d?.joueurs||[]).filter(j=>j&&j.nom);$('jWhen').textContent=d?.updated?'Base du '+fmtDate(d.updated)+'.':'';
   const ORD=['G','DD','DC','DG','MDC','MC','MOC','MD','MG','AD','AG','BU'];
   $('fPos').innerHTML='<option value="">Tous</option>'+ORD.filter(p=>JD.some(j=>(j.postes||[]).includes(p))).map(p=>`<option>${p}</option>`).join('');
-  if(R)drawMeta();opts('fPays',JD.map(j=>j.pays),'Tous');opts('fCh',JD.map(j=>j.championnat),'Tous');opts('fPs',JD.flatMap(j=>j.playstyles_plus||[]),'Tous');opts('fAcc',JD.map(j=>j.acceleration),'Toutes');
+  if(R){drawMeta();if(R.sbc)drawSbc()}if(C)drawClub();opts('fPays',JD.map(j=>j.pays),'Tous');opts('fCh',JD.map(j=>j.championnat),'Tous');opts('fPs',JD.flatMap(j=>j.playstyles_plus||[]),'Tous');opts('fAcc',JD.map(j=>j.acceleration),'Toutes');
   jDraw()}
 function jFilter(){const q=norm(F.q).trim().split(/\s+/).filter(Boolean);
   let L=JD.filter(j=>{if(F.fav&&!FAV.includes(j.nom))return false;if(F.club&&!j.dans_club)return false;
