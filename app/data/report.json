@@ -203,9 +203,575 @@
   "garder": "Tes 20 cartes 87+, les 11 joueurs de ton équipe et les récompenses des 100 tours, pour TOTY (attendu vers le 15 janvier, non confirmé)."
  },
  "meta": {
-  "updated": "",
-  "postes": [],
-  "body_types": []
+  "updated": "2026-12-21T14:55:00Z",
+  "postes": [
+   {
+    "poste": "Buteur (BU)",
+    "joueurs": [
+     {
+      "nom": "Ronaldo",
+      "carte": "Icône Thunderstruck 95",
+      "note": "95",
+      "meta": "94.4 S",
+      "prix": "12.71M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Att. avancé · 5★ gestes · 5★ mauvais pied",
+      "pourquoi": "Le meilleur buteur du jeu, mais hors budget."
+     },
+     {
+      "nom": "Mbappé",
+      "carte": "TOTW 92",
+      "note": "92",
+      "meta": "93.2 S",
+      "prix": "3.44M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Att. intérieur · 5★ gestes · 4★ mauvais pied",
+      "pourquoi": "Vitesse 97 et 5★ gestes : le top absolu sur le côté ou en pointe."
+     },
+     {
+      "nom": "Yıldız",
+      "carte": "90",
+      "note": "90",
+      "meta": "91.7 A+",
+      "prix": "147K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Buteur · 4★ gestes · 5★ mauvais pied",
+      "pourquoi": "Proposé par EasySBC pour ton 4-3-1-2 : le meilleur rapport sous 150K."
+     },
+     {
+      "nom": "Cha Bum Kun",
+      "carte": "Héros 89",
+      "note": "89",
+      "meta": "90.5 A",
+      "prix": "56.5K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Buteur · 4★ gestes · 5★ mauvais pied",
+      "pourquoi": "Le seul achat de ton équipe méta conseillée."
+     },
+     {
+      "nom": "Dumornay",
+      "carte": "88",
+      "note": "88",
+      "meta": "88.6 A+",
+      "prix": "32K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Faux 9 · 4★ gestes · 5★ mauvais pied",
+      "pourquoi": "Le meilleur buteur méta à moins de 50K."
+     },
+     {
+      "nom": "Adama Traoré",
+      "carte": "SBC Jokers Hiver 88",
+      "note": "88",
+      "meta": "87.4 A+",
+      "prix": "50.2K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Buteur · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Via SBC (70K de score) : utilise ton fodder au lieu de tes crédits."
+     }
+    ]
+   },
+   {
+    "poste": "Ailier (AG/AD)",
+    "joueurs": [
+     {
+      "nom": "Lamine Yamal",
+      "carte": "Thunderstruck 93",
+      "note": "93",
+      "meta": "93.3 S",
+      "prix": "2.22M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Att. intérieur · 5★ gestes · 4★ mauvais pied",
+      "pourquoi": "La référence à droite, hors budget."
+     },
+     {
+      "nom": "Diaby",
+      "carte": "Thunderstruck 87",
+      "note": "87",
+      "meta": "88.0 A+",
+      "prix": "34K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Att. intérieur · 4★ gestes · 3★ mauvais pied",
+      "pourquoi": "Vitesse 96 : le meilleur ailier méta à moins de 50K."
+     },
+     {
+      "nom": "Thompson",
+      "carte": "UWCL RTTK 88",
+      "note": "88",
+      "meta": "87.9 A+",
+      "prix": "32.3K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Att. intérieur · 4★ gestes · 3★ mauvais pied",
+      "pourquoi": "Vitesse 96, à peine moins méta que Diaby."
+     },
+     {
+      "nom": "Gervinho",
+      "carte": "87 (dans ton club)",
+      "note": "87",
+      "meta": "90.1 A+",
+      "prix": "dans ton club",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Ailier · 4★ gestes · 3★ mauvais pied",
+      "pourquoi": "Déjà dans ton club : remplace Rashford gratuitement."
+     }
+    ]
+   },
+   {
+    "poste": "Meneur (MOC)",
+    "joueurs": [
+     {
+      "nom": "Ayari",
+      "carte": "TOTW 87",
+      "note": "87",
+      "meta": "88.9 A+",
+      "prix": "21K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club, très solide au poste."
+     },
+     {
+      "nom": "Fiamma Benítez",
+      "carte": "Thunderstruck 87",
+      "note": "87",
+      "meta": "88.8 A+",
+      "prix": "11.8K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 3★ mauvais pied",
+      "pourquoi": "Excellent rapport qualité-prix à 12K."
+     },
+     {
+      "nom": "dos Santos",
+      "carte": "87",
+      "note": "87",
+      "meta": "88.5 A+",
+      "prix": "41.5K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Choisi par EasySBC pour ton 4-3-1-2."
+     },
+     {
+      "nom": "Tillman",
+      "carte": "Thunderstruck 88",
+      "note": "88",
+      "meta": "88.3 A+",
+      "prix": "17.3K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur de jeu · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Polyvalent MOC/MC/AG/BU pour 17K."
+     }
+    ]
+   },
+   {
+    "poste": "Milieu (MC)",
+    "joueurs": [
+     {
+      "nom": "Sawa",
+      "carte": "Icône Thunderstruck 92",
+      "note": "92",
+      "meta": "94.3 S",
+      "prix": "899K",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Le meilleur MC méta du moment."
+     },
+     {
+      "nom": "Fernández",
+      "carte": "89 (dans ton club)",
+      "note": "89",
+      "meta": "93.5 S",
+      "prix": "211K",
+      "budget": "150K à 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Box-to-box · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club : à mettre à la place de Scott."
+     },
+     {
+      "nom": "Guarín",
+      "carte": "88 (dans ton club)",
+      "note": "88",
+      "meta": "91.5 A+",
+      "prix": "106K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Box-to-box · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club, titulaire de ton équipe méta."
+     },
+     {
+      "nom": "Theo Hernández",
+      "carte": "Jokers Hiver 87",
+      "note": "87",
+      "meta": "90.0 S",
+      "prix": "26.3K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral / MC · 4★ gestes · 3★ mauvais pied",
+      "pourquoi": "Note S pour 26K : le meilleur rapport au milieu."
+     },
+     {
+      "nom": "Pedri",
+      "carte": "90",
+      "note": "90",
+      "meta": "89.8 A+",
+      "prix": "18.8K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Très bon MC technique pour moins de 20K."
+     },
+     {
+      "nom": "Valverde",
+      "carte": "87",
+      "note": "87",
+      "meta": "88.4 A+",
+      "prix": "18.8K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Box-to-box · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Le box-to-box méta pas cher."
+     }
+    ]
+   },
+   {
+    "poste": "Sentinelle (MDC)",
+    "joueurs": [
+     {
+      "nom": "Matthäus",
+      "carte": "Icône de base 90",
+      "note": "90",
+      "meta": "93.8 S",
+      "prix": "2.06M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "La référence MDC, hors budget."
+     },
+     {
+      "nom": "O'Reilly",
+      "carte": "88 (dans ton club)",
+      "note": "88",
+      "meta": "94.5 S",
+      "prix": "111.8K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Milieu déf. · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club : ton meilleur joueur."
+     },
+     {
+      "nom": "Hasegawa",
+      "carte": "UWCL RTTK 89",
+      "note": "89",
+      "meta": "92.5 S",
+      "prix": "31.8K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Note S pour 32K : achat prioritaire si tu as besoin d'un MDC."
+     },
+     {
+      "nom": "Jashari",
+      "carte": "86",
+      "note": "86",
+      "meta": "89.0 A+",
+      "prix": "2.9K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Meneur reculé · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "89 de note méta pour 3K : imbattable."
+     },
+     {
+      "nom": "Oberdorf",
+      "carte": "Thunderstruck 88",
+      "note": "88",
+      "meta": "88.4 A+",
+      "prix": "18K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Milieu déf. · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Très solide défensivement."
+     },
+     {
+      "nom": "Wharton",
+      "carte": "Thunderstruck 87",
+      "note": "87",
+      "meta": "88.3 A+",
+      "prix": "17K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Milieu déf. · 3★ gestes · 3★ mauvais pied",
+      "pourquoi": "Bon relanceur pour 17K."
+     }
+    ]
+   },
+   {
+    "poste": "Latéral (DG/DD)",
+    "joueurs": [
+     {
+      "nom": "Nuno Mendes",
+      "carte": "TOTW 90",
+      "note": "90",
+      "meta": "94.6 S",
+      "prix": "1.06M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Le meilleur latéral gauche, hors budget."
+     },
+     {
+      "nom": "Carlos Alberto",
+      "carte": "Icône Thunderstruck 92",
+      "note": "92",
+      "meta": "94.1 S",
+      "prix": "900K",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "La référence à droite, hors budget."
+     },
+     {
+      "nom": "Thierry Correia",
+      "carte": "86",
+      "note": "86",
+      "meta": "93.1 S",
+      "prix": "56.5K",
+      "budget": "50K à 150K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Note S à 56K, titulaire de ton équipe méta."
+     },
+     {
+      "nom": "Kerkez",
+      "carte": "87 (dans ton club)",
+      "note": "87",
+      "meta": "90.4 S",
+      "prix": "39K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 4★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club, garde-le."
+     },
+     {
+      "nom": "Hakimi",
+      "carte": "88",
+      "note": "88",
+      "meta": "88.4 A+",
+      "prix": "15.5K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Vitesse 92 pour 15K."
+     },
+     {
+      "nom": "Marcos Llorente",
+      "carte": "85",
+      "note": "85",
+      "meta": "88.2 A+",
+      "prix": "2.4K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Latéral · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "88 de note méta pour 2K."
+     }
+    ]
+   },
+   {
+    "poste": "Défenseur central (DC)",
+    "joueurs": [
+     {
+      "nom": "Álvaro Carreras",
+      "carte": "Thunderstruck 89 (dans ton club)",
+      "note": "89",
+      "meta": "95.6 S",
+      "prix": "700K",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Défenseur · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Déjà dans ton club : le 2e meilleur DC du jeu, à aligner tout de suite."
+     },
+     {
+      "nom": "Thuram",
+      "carte": "Icône Jokers Hiver 91",
+      "note": "91",
+      "meta": "95.3 S",
+      "prix": "2.22M",
+      "budget": "Plus de 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Défenseur · 3★ gestes · 5★ mauvais pied",
+      "pourquoi": "La référence DC, hors budget."
+     },
+     {
+      "nom": "Walker",
+      "carte": "Jokers Hiver 86",
+      "note": "86",
+      "meta": "92.6 S",
+      "prix": "38K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Défenseur · 3★ gestes · 4★ mauvais pied",
+      "pourquoi": "Note S pour 38K : le meilleur DC à moins de 50K."
+     },
+     {
+      "nom": "Richards",
+      "carte": "87 (dans ton club)",
+      "note": "87",
+      "meta": "95.5 S",
+      "prix": "dans ton club",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Défenseur · 2★ gestes · 3★ mauvais pied",
+      "pourquoi": "Déjà dans ton club, titulaire de ton équipe méta."
+     }
+    ]
+   },
+   {
+    "poste": "Gardien (G)",
+    "joueurs": [
+     {
+      "nom": "Kahn",
+      "carte": "Icône Thunderstruck 92",
+      "note": "92",
+      "meta": "94.0 S",
+      "prix": "389K",
+      "budget": "150K à 500K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Gardien · 1★ gestes · 2★ mauvais pied",
+      "pourquoi": "Le meilleur gardien, cher."
+     },
+     {
+      "nom": "Courtois",
+      "carte": "90",
+      "note": "90",
+      "meta": "92.2 S",
+      "prix": "21K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Gardien · 1★ gestes · 3★ mauvais pied",
+      "pourquoi": "Note S pour 21K : achat évident si tu changes de gardien."
+     },
+     {
+      "nom": "Alisson",
+      "carte": "87",
+      "note": "87",
+      "meta": "90.3 S",
+      "prix": "4.9K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Gardien libéro · 1★ gestes · 3★ mauvais pied",
+      "pourquoi": "90 de note méta pour 5K."
+     },
+     {
+      "nom": "Kobel",
+      "carte": "87",
+      "note": "87",
+      "meta": "90.0 S",
+      "prix": "4.9K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Gardien · 1★ gestes · 3★ mauvais pied",
+      "pourquoi": "Même niveau qu'Alisson, 5K."
+     },
+     {
+      "nom": "Joan García",
+      "carte": "86 (dans ton club)",
+      "note": "86",
+      "meta": "89.5 S",
+      "prix": "3.9K",
+      "budget": "Moins de 50K",
+      "acceleration": "",
+      "body": "",
+      "playstyles": "Gardien libéro · 1★ gestes · 3★ mauvais pied",
+      "pourquoi": "Déjà dans ton club : bien mieux que Tzolakis."
+     }
+    ]
+   }
+  ],
+  "body_types": [
+   {
+    "poste": "Buteur (BU)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Ailier (AG/AD)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Meneur (MOC)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Milieu (MC)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Sentinelle (MDC)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Latéral (DG/DD)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Défenseur central (DC)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   },
+   {
+    "poste": "Gardien (G)",
+    "conseil": "Pas encore relevé : le type d'accélération et le body type arrivent avec la mise à jour méta du vendredi."
+   }
+  ]
  },
  "tactiques": {
   "updated": "2026-12-21T12:40:00Z",
@@ -393,6 +959,10 @@
   ]
  },
  "sources": [
+  {
+   "url": "https://www.easysbc.io/fr/players",
+   "title": "EasySBC : joueurs et notes méta"
+  },
   {
    "url": "https://www.easysbc.io/fr/sbc",
    "title": "EasySBC : SBC actifs"
