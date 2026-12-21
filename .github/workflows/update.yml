@@ -1,0 +1,68 @@
+name: Rapport du soir et mise en ligne
+
+on:
+  schedule:
+    # 18:15 UTC = 19:15 heure suisse en hiver (20:15 en été).
+    - cron: "15 18 * * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Mettre aussi à jour la méta et les tactiques"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["app/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coach-fut27
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Recherche et rapport
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          FULL: ${{ inputs.full && '1' || '' }}
+        run: node scripts/update.mjs
+      - name: Enregistrer le rapport
+        if: always()
+        run: |
+          git config user.name "coach-fut27-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add app/data/report.json
+          git diff --cached --quiet || git commit -m "Rapport du $(date -u +%F)"
+          git push
+
+  deploy:
+    needs: update
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped' || needs.update.result == 'failure')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: deployment
+        uses: actions/deploy-pages@v4

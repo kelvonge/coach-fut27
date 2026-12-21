@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coach FUT 27</title>
+<meta name="description" content="Coach FC 27 Ultimate Team : grind du jour, classement des SBC, méta, tactiques des pros. Mis à jour chaque soir.">
+<meta name="theme-color" content="#0b0f17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Coach FUT">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f17;--pan:#141b27;--pan2:#1b2433;--line:#26324a;--ink:#eef2f7;--mut:#9fb0c6;--cy:#5fe1e0;--gold:#ffd46b;--ok:#4ade80;--bad:#ff8a8a;--vio:#a78bfa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+a{color:var(--cy)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px}
+.btn{min-height:44px;border:0;border-radius:12px;padding:10px 16px;background:var(--cy);color:#06131c;font-weight:700}
+select{min-height:44px;width:100%;background:var(--pan2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px}
+.mut{color:var(--mut)}.small{font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.yes{color:var(--ok)}.no{color:var(--bad)}
+.ic{flex:none;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#1a1206;font-family:"Barlow Condensed"}
+.bz{background:linear-gradient(135deg,#e7a274,#a8603a)}.ag{background:linear-gradient(135deg,#f1f3f6,#9aa3ae)}.or{background:linear-gradient(135deg,#ffe58a,#c9962c)}.ww{background:linear-gradient(135deg,#5fe1e0,#2a7fb8)}
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .t{font-weight:700}.item .d{font-size:14px;color:var(--mut)}
+.tier{flex:none;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed";font-weight:800;font-size:22px;color:#0b0f17}
+.tS{background:var(--gold)}.tA{background:var(--ok)}.tB{background:var(--cy)}.tC{background:#8ea0b8}.tSkip{background:var(--bad);font-size:13px}
+.verdict{display:inline-block;margin-top:4px;font-size:13px;font-weight:700;border-radius:8px;padding:2px 8px;background:var(--pan2)}
+.new{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--vio);color:#120b2b;margin-left:6px;vertical-align:2px}
+.src{margin-top:10px;font-size:13px}.src a{margin-right:10px;word-break:break-word}
+.empty{color:var(--mut);padding:8px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:linear-gradient(135deg,#0e3b4a,#123150 55%,#241c4d);border-bottom:1px solid #2b5c74;padding-top:env(safe-area-inset-top)}
+header .wrap{padding-top:20px;padding-bottom:18px}
+header h1{font-size:38px;font-weight:800}
+header h1 b{color:var(--cy)}
+.status{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{background:#0b0f17aa;border:1px solid #2b5c74;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:600}
+.chip b{color:var(--cy)}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#0b0f17f2;border-top:1px solid var(--line);backdrop-filter:blur(8px);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;color:var(--mut);text-decoration:none;font-size:12px;font-weight:600}
+nav.tabs a svg{width:22px;height:22px}
+nav.tabs a[aria-current=page]{color:var(--cy)}
+section.view{display:none}section.view.show{display:block}
+.vt{margin-top:20px;font-size:30px;font-weight:800}
+.vt+p{margin:4px 0 0;color:var(--mut)}
+</style>
+<header><div class="wrap">
+  <h1>Coach <b>FUT 27</b></h1>
+  <div class="status">
+    <div class="chip">Grind du jour <b id="hdrDone">0/9</b></div>
+    <div class="chip">Winter Wildcards <b id="hdrWW">0/100</b></div>
+    <div class="chip">Rapport <b id="hdrRep">…</b></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<!-- JOUR -->
+<section class="view" id="v-jour">
+<style>
+.step{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--pan2);margin-top:8px}
+.step .t{font-weight:700}.step .d{font-size:14px;color:var(--mut)}
+.ticks{margin-left:auto;display:flex;gap:6px}
+.tick{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#0f1520;font-weight:800;color:var(--mut)}
+.tick[aria-pressed=true]{background:var(--ok);color:#06210f;border-color:var(--ok)}
+.ctr{display:flex;align-items:center;gap:10px;margin-left:auto}
+.ctr button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#0f1520;font-size:22px;font-weight:700}
+.bar{height:10px;border-radius:6px;background:#0f1520;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--vio))}
+.todo li{margin:6px 0}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.next div{background:var(--pan2);border-radius:12px;padding:10px;text-align:center}
+.next small{display:block;color:var(--mut);font-weight:700;font-size:12px}
+.next b{font-family:"Barlow Condensed";font-size:20px;color:var(--gold)}
+</style>
+<h2 class="vt">Ce soir</h2>
+<p id="resume">Chargement du rapport…</p>
+<div class="card"><h3 style="font-size:22px">À faire</h3><ol class="todo" id="todo" style="padding-left:20px;margin:8px 0 0"></ol></div>
+<h2 class="vt">Grind du jour</h2>
+<p>Coche au fur et à mesure. Ça se remet à zéro chaque jour.</p>
+<div class="card" id="dailyList"></div>
+<div class="card">
+  <div class="row"><div class="ic ww">WW</div><div><div style="font-weight:700">Winter Wildcards Craft</div><div class="mut small">7 Ors → 5 Ors 79+ · environ 12 tours par jour</div></div>
+  <div class="ctr"><button id="wwMinus" aria-label="Retirer un tour">−</button><b id="wwN" style="font-family:'Barlow Condensed';font-size:26px;min-width:56px;text-align:center">0</b><button id="wwPlus" aria-label="Ajouter un tour">+</button></div></div>
+  <div class="bar"><i id="wwBar" style="width:0%"></i></div>
+  <div class="mut small" id="wwTxt" style="margin-top:6px"></div>
+</div>
+<div class="card">
+  <h3 style="font-size:22px">Ensuite, selon tes packs</h3>
+  <div class="next"><div><small>UN TOTW</small><b>10 × 82+</b></div><div><small>PLUS DE TOTW</small><b>85+</b></div><div><small>84 À 86</small><b>SBC IF</b></div></div>
+  <ul style="padding-left:18px;margin:12px 0 0">
+    <li><b style="color:var(--gold)">87+</b> : on garde pour les futurs SBC.</li>
+    <li><b style="color:var(--gold)">Winter Wildcards</b> : Ors 79-80 maximum.</li>
+    <li><b style="color:var(--gold)">Récompenses des 100 tours</b> : on garde pour TOTY.</li>
+  </ul>
+</div>
+</section>
+
+<!-- RAPPORT SBC -->
+<section class="view" id="v-sbc">
+<h2 class="vt">SBC et évolutions</h2>
+<p>Classés par rapport qualité-prix. <span id="sbcWhen"></span></p>
+<div class="card" id="sbcList"></div>
+<div id="sbcSrc"></div>
+</section>
+
+<!-- RÉGLAGES -->
+<section class="view" id="v-reglages">
+<style>
+.pre{background:var(--pan);border:1px solid var(--line);border-radius:16px;margin-top:10px;overflow:hidden}
+.pre.key{border:2px solid var(--cy)}
+.pre summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:56px;cursor:pointer}
+.pre summary::-webkit-details-marker{display:none}
+.pre summary .n{font-weight:700}
+.pre summary .r{margin-left:auto;font-family:"Barlow Condensed";font-size:20px;color:var(--cy);white-space:nowrap}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;border-top:1px solid var(--line)}
+.kv div{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.kv div:nth-child(even){text-align:right;font-weight:700}
+.why{padding:10px 14px;font-size:14px;color:var(--mut)}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.chain span{background:var(--pan2);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-weight:600;font-size:14px}
+.chain i{color:var(--cy);font-style:normal;font-weight:800}
+</style>
+<h2 class="vt">Menu grind et FC Enhancer</h2>
+<p>La chaîne de recyclage du moment, puis un réglage par SBC.</p>
+<div class="card">
+  <h3 style="font-size:20px">Menu grind actuel</h3>
+  <div class="chain" id="chain"></div>
+  <div id="grindSteps"></div>
+  <p id="garder" style="margin:10px 0 0"></p>
+</div>
+<div class="card">
+  <h3 style="font-size:20px">Base, pour tous les SBC</h3>
+  <div class="kv" style="margin-top:8px">
+    <div>Exclure joueurs actifs, toute l'équipe, Evolution</div><div class="yes">ON</div>
+    <div>Stockage, doublons, non-éch., femmes « uniquement »</div><div class="no">OFF</div>
+    <div>Prioriser : rangement, non-éch., doublons</div><div class="yes">ON</div>
+    <div>Tri</div><div>Moins bien notés</div>
+    <div>Concept d'utilisation</div><div class="no">OFF</div>
+  </div>
+</div>
+<div id="presets"></div>
+</section>
+
+<!-- MÉTA -->
+<section class="view" id="v-meta">
+<style>
+.pl{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pl:last-child{border:0}
+.ovr{flex:none;width:52px;height:60px;border-radius:10px;background:linear-gradient(160deg,#ffe58a,#a77d24);color:#1a1206;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Barlow Condensed";font-weight:800;font-size:24px;line-height:1}
+.ovr small{font-size:12px}
+.pl .t{font-weight:700}.pl .d{font-size:14px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.tags span{font-size:12px;font-weight:600;background:var(--pan2);border:1px solid var(--line);border-radius:7px;padding:2px 7px}
+.price{margin-left:auto;text-align:right;font-family:"Barlow Condensed";font-size:20px;color:var(--gold);white-space:nowrap}
+.price small{display:block;font-family:Barlow;font-size:12px;color:var(--mut)}
+</style>
+<h2 class="vt">Joueurs méta</h2>
+<p>Notes méta EasySBC, prix FUTBIN, body type. <span id="metaWhen"></span></p>
+<div class="card">
+  <div class="row"><div style="flex:1 1 160px"><label class="mut small" for="mPos">Poste</label><select id="mPos"></select></div><div style="flex:1 1 160px"><label class="mut small" for="mBud">Budget</label><select id="mBud"><option value="">Tous</option><option>Moins de 50K</option><option>50K à 150K</option><option>150K à 500K</option><option>Plus de 500K</option></select></div></div>
+  <p id="bodyTip" style="margin:12px 0 0"></p>
+  <div id="metaList"></div>
+</div>
+</section>
+
+<!-- TACTIQUES -->
+<section class="view" id="v-tactiques">
+<style>
+.tac{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.tac:last-child{border:0}
+.tac>div:nth-child(2){flex:1}
+.form{flex:none;width:64px;text-align:center;font-family:"Barlow Condensed";font-weight:800;font-size:18px;background:var(--pan2);border-radius:10px;padding:8px 4px}
+.tac .t{font-weight:700}.tac .d{font-size:13px;color:var(--mut)}
+.code{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.code button{min-height:40px;border-radius:10px;border:1px solid var(--line);background:#0f1520;padding:6px 10px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--cy)}
+.pop{height:6px;border-radius:4px;background:#0f1520;margin-top:6px;overflow:hidden;max-width:160px}
+.pop i{display:block;height:100%;background:var(--ok)}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{min-height:40px;border-radius:20px;border:1px solid var(--line);background:var(--pan2);padding:6px 12px;font-weight:600;font-size:14px}
+.filters button[aria-pressed=true]{background:var(--cy);color:#06131c;border-color:var(--cy)}
+</style>
+<h2 class="vt">Tactiques</h2>
+<p>Tactiques des pros, avec le code à importer en jeu. <span id="tacWhen"></span></p>
+<div class="card">
+  <div class="filters" id="tacF"></div>
+  <div id="tacList"></div>
+  <p class="mut small" style="margin:10px 0 0">Touche un code pour le copier.</p>
+</div>
+</section>
+
+<!-- ÉQUIPE -->
+<section class="view" id="v-equipe">
+<style>
+.pitch{position:relative;margin-top:10px;border-radius:16px;background:linear-gradient(#123a26,#0d2a1c);border:1px solid #1f5a3a;aspect-ratio:3/4;max-width:460px;margin-inline:auto;overflow:hidden}
+.pitch::before{content:"";position:absolute;inset:50% 0 auto;border-top:1px solid #ffffff22}
+.pp{position:absolute;transform:translate(-50%,-50%);text-align:center;width:23%;z-index:1}
+.pp .c{background:linear-gradient(160deg,#ffe58a,#a77d24);color:#1a1206;border-radius:8px;padding:4px 2px;font-family:"Barlow Condensed";font-weight:800;font-size:15px;line-height:1.05}
+.pp .c.buy{background:linear-gradient(160deg,#ff9f9f,#b94040);color:#fff}
+.pp .c small{display:block;font-size:11px;font-weight:700}
+.pp .m{font-size:11px;font-weight:700;color:#d8ffe8;margin-top:2px}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.cmp div{background:var(--pan2);border-radius:12px;padding:10px;text-align:center}
+.cmp b{display:block;font-family:"Barlow Condensed";font-size:30px}
+</style>
+<h2 class="vt">Mon équipe méta</h2>
+<p>Proposée par EasySBC avec ton club et 65 000 crédits, le 21.12.2026.</p>
+<div class="card">
+  <div class="cmp"><div><span class="mut small">Actuelle 4-3-3 (2)</span><b>88,4</b></div><div><span class="mut small">Proposée 4-3-1-2</span><b style="color:var(--ok)">92,7</b></div></div>
+  <div class="pitch" id="pitch"></div>
+  <p style="margin:12px 0 0"><b>Un seul achat :</b> Cha Bum Kun, environ 56 500 selon EasySBC (vérifie sur FUTBIN).</p>
+  <p class="mut small" style="margin:6px 0 0">Tactique : 4312 META de Cameron Rock, code @pXJw1X#J9&amp;A. Ton club n'est pas lu automatiquement : demande à Claude une mise à jour avec ton import EasySBC.</p>
+</div>
+</section>
+
+<p class="mut small" id="footer" style="margin:24px 0 0;text-align:center"></p>
+</main>
+
+<nav class="tabs" aria-label="Sections"><div class="in" id="tabs"></div></nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const store={get(k,d){try{const v=localStorage.getItem('cf27_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('cf27_'+k,JSON.stringify(v))}catch(e){}}};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fmtDate=iso=>{const d=new Date(iso);return isNaN(d)?'':d.toLocaleString('fr-CH',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})};
+const srcHtml=list=>{const l=(list||[]).map(s=>({u:safeUrl(s.url),t:s.title||s.url})).filter(s=>s.u);return l.length?`<div class="src card">Sources : ${l.slice(0,8).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(String(s.t).slice(0,50))}</a>`).join('')}</div>`:''};
+
+/* navigation */
+const ico={jour:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',sbc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',reglages:'<path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="18" r="2"/>',meta:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',tactiques:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/><circle cx="12" cy="12" r="3"/>',equipe:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5.5"/>'};
+const views=[['jour','Jour'],['sbc','SBC'],['reglages','Grind'],['meta','Méta'],['tactiques','Tactiques'],['equipe','Équipe']];
+$('tabs').innerHTML=views.map(([k,l])=>`<a href="#${k}" data-v="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ico[k]}</svg>${l}</a>`).join('');
+function route(){const h=location.hash.slice(1);const v=views.some(x=>x[0]===h)?h:'jour';
+  document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('show',s.id==='v-'+v));
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+
+/* grind du jour */
+const daily=[['bz','B','Daily Bronze','3 Bronzes → 12 Bronzes'],['ag','A','Daily Argent','3 Argents → 12 Argents'],['or','O','Daily Gold','5 Bronzes + 5 Argents → 10 Ors 75-82']];
+let day=store.get('day',{d:today(),t:{}});if(day.d!==today())day={d:today(),t:{}};
+function drawDaily(){$('dailyList').innerHTML=daily.map(([c,l,n,d],i)=>`<div class="step"><div class="ic ${c}">${l}</div><div><div class="t">${n}</div><div class="d">${d}</div></div><div class="ticks">${[0,1,2].map(j=>`<button class="tick" data-k="${i}-${j}" aria-pressed="${!!day.t[i+'-'+j]}" aria-label="${n}, fois ${j+1}">${j+1}</button>`).join('')}</div></div>`).join('');
+  $('hdrDone').textContent=Object.values(day.t).filter(Boolean).length+'/9'}
+$('dailyList').addEventListener('click',e=>{const b=e.target.closest('.tick');if(!b)return;if(day.d!==today())day={d:today(),t:{}};day.t[b.dataset.k]=!day.t[b.dataset.k];store.set('day',day);drawDaily()});
+drawDaily();
+let ww=store.get('ww',0);
+function drawWW(){$('wwN').textContent=ww;$('hdrWW').textContent=ww+'/100';$('wwBar').style.width=Math.min(100,ww)+'%';const left=Math.max(0,100-ww);
+  $('wwTxt').textContent=left?`Encore ${left} tours, environ ${Math.ceil(left/12)} jour(s) à 12 tours par jour.`:'100 tours faits ! Garde les récompenses pour TOTY.'}
+$('wwPlus').onclick=()=>{ww=Math.min(150,ww+1);store.set('ww',ww);drawWW()};
+$('wwMinus').onclick=()=>{ww=Math.max(0,ww-1);store.set('ww',ww);drawWW()};
+drawWW();
+
+/* réglages FC Enhancer (fixes) */
+const P=[
+ {n:'Daily Bronze',c:'bz',note:'45 – 64',prix:'1 000',ne:0,rar:'Aucune',rep:1},
+ {n:'Daily Argent',c:'ag',note:'65 – 74',prix:'1 000',ne:0,rar:'Aucune',rep:1},
+ {n:'Daily Gold',c:'or',note:'45 – 74',prix:'1 000',ne:0,rar:'Aucune',rep:1,w:'15 Bronzes + 15 Argents = 30 Ors.'},
+ {n:'Winter Wildcards Craft',c:'ww',k:1,note:'75 – 80',prix:'1 000',ne:1,rar:'Toutes les spéciales',rep:1,w:'Le max à 80 protège tes 81+. Non échangeables uniquement : il brûle les Ors gratuits des dailies.'},
+ {n:'Renfort 10 × 82+',c:'or',note:'79 – 86',prix:'15 000',ne:0,rar:'Aucune (garde TOTW et IF)',rep:0,w:'Dès qu\'un TOTW tombe. Répéter OFF si tu n\'as qu\'un TOTW.'},
+ {n:'Amélioration 85+',c:'or',note:'80 – 86',prix:'15 000',ne:0,rar:'Promos sauf TOTW',rep:0,w:'Quand tu n\'as plus de TOTW.'},
+ {n:'SBC IF (3×86 + 85 + 84)',c:'or',note:'82 – 86',prix:'15 000',ne:0,rar:'Aucune',rep:0,w:'Ou acheter le fodder à 11-12K.'}];
+$('presets').innerHTML=P.map(p=>`<details class="pre${p.k?' key':''}"><summary><div class="ic ${p.c}" style="width:34px;height:34px"></div><span class="n">${p.n}</span><span class="r">${p.note}</span></summary><div class="kv"><div>Note</div><div>${p.note}</div><div>Prix maximum</div><div>${p.prix}</div><div>Non échangeables uniquement</div><div class="${p.ne?'yes':'no'}">${p.ne?'ON':'OFF'}</div><div>Raretés à exclure</div><div>${p.rar}</div><div>Répéter les défis</div><div class="${p.rep?'yes':'no'}">${p.rep?'ON':'OFF'}</div></div>${p.w?`<div class="why">${p.w}</div>`:''}</details>`).join('');
+
+/* équipe (photo du 21.12.2026) */
+const XI=[['Joan García','G',86,'90,9',50,90],['Correia','DD',86,'93,1',86,72],['Richards','DC',87,'95,5',62,76],['Carreras','DC',89,'97,9',38,76],['Kerkez','DG',87,'92,6',14,72],['Fernández','MC',89,'93,5',80,50],["O'Reilly",'MC',88,'93,3',50,55],['Guarín','MC',88,'91,5',20,50],['dos Santos','MOC',87,'88,5',50,33],['Yıldız','BU',90,'91,7',70,14],['Cha Bum Kun','BU',89,'90,5',30,14,1]];
+$('pitch').innerHTML=XI.map(p=>`<div class="pp" style="left:${p[4]}%;top:${p[5]}%"><div class="c${p[6]?' buy':''}">${p[2]} ${p[1]}<small>${esc(p[0])}</small></div><div class="m">${p[3]}</div></div>`).join('');
+
+/* copie des codes */
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const old=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copié ✓'}catch(_){b.textContent='Copie refusée'}setTimeout(()=>b.textContent=old,1400)});
+
+/* rapport du soir */
+const tierCls=t=>({S:'tS',A:'tA',B:'tB',C:'tC'}[t]||'tSkip');
+let R=null,tf='Toutes';
+function render(r){R=r;
+  $('hdrRep').textContent=r.updated?fmtDate(r.updated):'—';
+  $('resume').textContent=r.resume||'Pas encore de rapport du soir.';
+  const todo=(r.a_faire||[]);$('todo').innerHTML=todo.length?todo.map(t=>`<li>${esc(t)}</li>`).join(''):'<li class="mut">Fais ton grind du jour.</li>';
+  const items=r.classement||[];$('sbcWhen').textContent=r.updated?'Mis à jour le '+fmtDate(r.updated)+'.':'';
+  $('sbcList').innerHTML=items.length?items.map(s=>`<div class="item"><div class="tier ${tierCls(s.tier)}">${esc(s.tier==='Skip'?'Skip':s.tier)}</div><div><div class="t">${esc(s.nom)}${s.nouveau?'<span class="new">NOUVEAU</span>':''}</div><div class="d">${esc(s.recompense)}${s.cout?' · coût '+esc(s.cout):''}${s.expiration?' · '+esc(s.expiration):''}</div><span class="verdict">${esc(s.verdict)}</span><div class="d" style="margin-top:4px">${esc(s.raison)}</div></div></div>`).join(''):'<p class="empty">Le premier classement arrive au prochain rapport du soir.</p>';
+  $('sbcSrc').innerHTML=srcHtml(r.sources);
+  const g=r.grind||{};$('chain').innerHTML=(g.chaine||[]).map(esc).map((s,i)=>(i?'<i>→</i>':'')+`<span>${s}</span>`).join('');
+  $('grindSteps').innerHTML=(g.etapes||[]).map((s,i)=>`<div class="item"><div class="tier tB">${i+1}</div><div><div class="t">${esc(s.nom)}</div><div class="d">${esc(s.entree)} → ${esc(s.sortie)}${s.repetitions?' · '+esc(s.repetitions):''}</div>${s.reglage?`<div class="d">FC Enhancer : ${esc(s.reglage)}</div>`:''}</div></div>`).join('');
+  $('garder').innerHTML=g.garder?`<b>À garder :</b> ${esc(g.garder)}`:'';
+  const m=r.meta||{};const postes=(m.postes||[]).map(p=>p.poste);
+  $('mPos').innerHTML=postes.length?postes.map(p=>`<option>${esc(p)}</option>`).join(''):'<option>—</option>';
+  $('metaWhen').textContent=m.updated?'Mis à jour le '+fmtDate(m.updated)+'.':'';
+  drawMeta();
+  const t=r.tactiques||{};$('tacWhen').textContent=t.updated?'Relevé le '+fmtDate(t.updated)+'.':'';drawTac();
+  $('footer').textContent=r.updated?'Dernier rapport : '+fmtDate(r.updated)+' · mis à jour chaque soir vers 19h15':'';
+}
+function drawMeta(){const m=R?.meta||{};const pos=$('mPos').value,bud=$('mBud').value;const p=(m.postes||[]).find(x=>x.poste===pos);
+  const bt=(m.body_types||[]).find(x=>x.poste===pos);$('bodyTip').innerHTML=bt?`<b>Body type :</b> ${esc(bt.conseil)}`:'';
+  const js=(p?.joueurs||[]).filter(j=>!bud||j.budget===bud);
+  $('metaList').innerHTML=js.length?js.map(j=>`<div class="pl"><div class="ovr">${esc(j.note)}<small>${esc(String(j.meta||'').slice(0,6))}</small></div><div><div class="t">${esc(j.nom)}</div><div class="d">${esc(j.carte)}</div><div class="tags">${[j.acceleration,j.body,j.playstyles].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="d" style="margin-top:4px">${esc(j.pourquoi)}</div></div><div class="price">${esc(j.prix)}<small>${esc(j.budget||'FUTBIN')}</small></div></div>`).join(''):'<p class="empty">Pas encore de joueurs pour ce filtre. La liste méta se met à jour chaque soir.</p>'}
+$('mPos').onchange=drawMeta;$('mBud').onchange=drawMeta;
+function drawTac(){const L=R?.tactiques?.liste||[];const forms=['Toutes',...new Set(L.map(t=>t.formation))];
+  $('tacF').innerHTML=forms.map(f=>`<button aria-pressed="${f===tf}" data-f="${esc(f)}">${esc(f)}</button>`).join('');
+  $('tacList').innerHTML=L.filter(t=>tf==='Toutes'||t.formation===tf).map(t=>`<div class="tac"><div class="form">${esc(t.formation)}</div><div><div class="t">${esc(t.nom)}</div><div class="d">${esc(t.createur)}${t.role?' · '+esc(t.role):''}${t.style?' · '+esc(t.style):''}${t.defense?' · défense '+esc(t.defense):''}${t.construction?' · '+esc(t.construction):''}${t.ligne?' · ligne '+esc(t.ligne):''}</div>${t.popularite?`<div class="pop"><i style="width:${Math.min(100,Number(t.popularite)*10)||0}%"></i></div>`:''}</div>${t.code?`<div class="code"><button data-c="${esc(t.code)}" aria-label="Copier le code ${esc(t.code)}">${esc(t.code)}</button>${t.popularite?`<span class="mut small">pop. ${esc(t.popularite)}</span>`:''}</div>`:''}</div>`).join('')||'<p class="empty">Aucune tactique.</p>'}
+$('tacF').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tf=b.dataset.f;drawTac()});
+
+const cached=store.get('report',null);if(cached)render(cached);
+fetch('data/report.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(r=>{store.set('report',r);render(r)}).catch(()=>{if(!cached)$('resume').textContent='Rapport indisponible hors connexion.'});
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
