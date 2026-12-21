@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:20:00Z",
+ "updated": "2026-12-21T15:45:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), prix du marché EasySBC",
  "joueurs": [
   {
@@ -677,18 +677,20 @@
     "Passe fusante"
    ],
    "playstyles": [
+    "Passe longue",
     "Tiki-taka",
     "Technique",
+    "Contrôle",
     "Résiste au pressing",
     "Passe incisive"
    ],
    "pays": "Espagne",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
+   "championnat": "LALIGA EA SPORTS",
+   "club": "FC Barcelone",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et fin",
+   "taille": "1,74 m",
+   "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/pedri/common/251854",
    "dans_club": false,
    "stats": {
@@ -718,8 +720,10 @@
     "Passe fusante"
    ],
    "playstyles": [
+    "Passe longue",
     "Lutte",
-    "Technique"
+    "Technique",
+    "Contrôle"
    ],
    "pays": "Angleterre",
    "championnat": "",
@@ -825,7 +829,8 @@
    "playstyles": [
     "Passe incisive",
     "Technique",
-    "Rapide"
+    "Rapide",
+    "Contrôle"
    ],
    "pays": "Suisse",
    "championnat": "",
@@ -948,19 +953,24 @@
    "prix": 32000,
    "gestes": 4,
    "mauvais_pied": 5,
-   "playstyles_plus": [],
+   "playstyles_plus": [
+    "Révolutionnaire"
+   ],
    "playstyles": [
+    "Tir en finesse",
+    "Ballon piqué",
     "Technique",
     "Foulée rapide",
+    "Tir rasant appuyé",
     "Passe incisive"
    ],
    "pays": "Haïti",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
+   "championnat": "Arkema PL",
+   "club": "OL Lyonnes",
+   "acceleration": "Explosif",
+   "body": "Petit et fin",
+   "taille": "1,60 m",
+   "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/melchie-dumornay/common/265898",
    "dans_club": false,
    "stats": {
@@ -992,6 +1002,7 @@
     "Interception"
    ],
    "playstyles": [
+    "Passe travaillée",
     "Lutte",
     "Contre",
     "Passe fusante"
@@ -1028,19 +1039,24 @@
    "prix": 15500,
    "gestes": 3,
    "mauvais_pied": 4,
-   "playstyles_plus": [],
+   "playstyles_plus": [
+    "Infatigable"
+   ],
    "playstyles": [
+    "Passe travaillée",
     "Lutte",
+    "Anticipation",
     "Résiste au pressing",
-    "Foulée rapide"
+    "Foulée rapide",
+    "Tir rasant appuyé"
    ],
    "pays": "Maroc",
    "championnat": "",
    "club": "",
-   "acceleration": "",
-   "body": "",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et fin",
    "taille": "",
-   "pied": "",
+   "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/achraf-hakimi/common/235212",
    "dans_club": false,
    "stats": {
@@ -1072,18 +1088,20 @@
     "Interception"
    ],
    "playstyles": [
+    "Anticipation",
+    "Forteresse aérienne",
     "Tir puissant",
     "Résiste au pressing",
     "Agressif",
     "Passe fusante"
    ],
    "pays": "Allemagne",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
+   "championnat": "GPFBL",
+   "club": "FC Bayern München",
+   "acceleration": "Allongé",
+   "body": "Moyen et trapu",
+   "taille": "1,74 m",
+   "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/lena-oberdorf/thunderstruck/50580365",
    "dans_club": false,
    "stats": {
@@ -1116,9 +1134,11 @@
     "Tir puissant"
    ],
    "playstyles": [
+    "Passe longue",
     "Interception",
     "Rapide",
-    "Foulée rapide"
+    "Foulée rapide",
+    "Infatigable"
    ],
    "pays": "Uruguay",
    "championnat": "",
@@ -1161,9 +1181,12 @@
     "Passe incisive"
    ],
    "playstyles": [
+    "Tir en finesse",
     "Génie",
     "Tir puissant",
-    "Résiste au pressing"
+    "Contrôle",
+    "Résiste au pressing",
+    "Révolutionnaire"
    ],
    "pays": "États-Unis",
    "championnat": "",
@@ -1203,6 +1226,8 @@
     "Lutte"
    ],
    "playstyles": [
+    "Passe travaillée",
+    "Contrôle",
     "Foulée rapide",
     "Agressif"
    ],
@@ -1246,6 +1271,7 @@
    "playstyles": [
     "Tiki-taka",
     "Génie",
+    "Contrôle",
     "Résiste au pressing",
     "Passe incisive"
    ],
@@ -1282,8 +1308,11 @@
    "prix": 2400,
    "gestes": 3,
    "mauvais_pied": 4,
-   "playstyles_plus": [],
+   "playstyles_plus": [
+    "Infatigable"
+   ],
    "playstyles": [
+    "Passe travaillée",
     "Tir puissant",
     "Rapide",
     "Foulée rapide"
@@ -1360,6 +1389,7 @@
     "Tiki-taka",
     "Génie",
     "Technique",
+    "Contrôle",
     "Passe incisive"
    ],
    "pays": "Espagne",
@@ -1404,7 +1434,9 @@
    ],
    "playstyles": [
     "Tiki-taka",
-    "Résiste au pressing"
+    "Anticipation",
+    "Résiste au pressing",
+    "Infatigable"
    ],
    "pays": "Pays-Bas",
    "championnat": "",
@@ -1444,7 +1476,9 @@
     "Interception"
    ],
    "playstyles": [
+    "Passe travaillée",
     "Lutte",
+    "Anticipation",
     "Foulée rapide"
    ],
    "pays": "Italie",
@@ -1487,9 +1521,12 @@
     "Foulée rapide"
    ],
    "playstyles": [
+    "Passe travaillée",
     "Génie",
     "Technique",
-    "Rapide"
+    "Rapide",
+    "Contrôle",
+    "Révolutionnaire"
    ],
    "pays": "France",
    "championnat": "",
@@ -1528,6 +1565,7 @@
    "mauvais_pied": 4,
    "playstyles_plus": [],
    "playstyles": [
+    "Passe longue",
     "Interception",
     "Tir puissant",
     "Résiste au pressing",
@@ -1573,7 +1611,9 @@
    ],
    "playstyles": [
     "Technique",
+    "Contrôle",
     "Résiste au pressing",
+    "Tir rasant appuyé",
     "Passe fusante"
    ],
    "pays": "États-Unis",
@@ -1613,7 +1653,8 @@
    ],
    "playstyles": [
     "Lutte",
-    "Tacle glissé"
+    "Tacle glissé",
+    "Forteresse aérienne"
    ],
    "pays": "Angleterre",
    "championnat": "",
