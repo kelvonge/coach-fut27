@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:45:00Z",
+ "updated": "2026-12-25T18:26:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -19,14 +19,16 @@
    "playstyles_plus": [],
    "playstyles": [],
    "pays": "Espagne",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
-   "url": "",
-   "dans_club": true
+   "championnat": "LALIGA EA SPORTS",
+   "club": "Real Madrid",
+   "acceleration": "Contrôlé",
+   "body": "Grand et fin",
+   "taille": "1,86 m",
+   "pied": "Gauche",
+   "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+   "dans_club": true,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84154969.3b496204aca80934a7e6d09f0963414bceafa85cb25756594e0075f81e7a0f24.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/243.91bcdcb7c4fc4d252fa90d2309eb6fcd1d9527b8d20728fd5f4d473117bef243.png"
   },
   {
    "nom": "Lilian Thuram",
@@ -74,7 +76,10 @@
    "playstyles": [
     "Passe fusante",
     "Passe travaillée",
-    "Rapide"
+    "Lutte",
+    "Anticipation",
+    "Rapide",
+    "Longue touche"
    ],
    "pays": "Portugal",
    "championnat": "Ligue 1 McDonald's",
@@ -130,7 +135,10 @@
    "playstyles": [
     "Passe incisive",
     "Passe longue",
-    "Contrôle"
+    "Interception",
+    "Contrôle",
+    "Résiste au pressing",
+    "Foulée rapide"
    ],
    "pays": "Japon",
    "championnat": "Icônes",
@@ -406,7 +414,7 @@
    "pays": "Belgique",
    "championnat": "LALIGA EA SPORTS",
    "club": "Real Madrid",
-   "acceleration": "",
+   "acceleration": "Allongé",
    "body": "Unique",
    "taille": "2,00 m",
    "pied": "Gauche",
@@ -429,7 +437,7 @@
    "postes": [
     "BU"
    ],
-   "carte": "Or rare",
+   "carte": "Thunderstruck",
    "meta": 91.7,
    "tier": "A+",
    "role": "",
@@ -441,12 +449,14 @@
    "pays": "Turquie",
    "championnat": "Serie A Enilive",
    "club": "Juventus",
-   "acceleration": "",
+   "acceleration": "Contrôlé",
    "body": "Grand et normal",
    "taille": "1,87 m",
    "pied": "Droit",
-   "url": "",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/277954-kenan-yildiz/27-50609602/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50609602.0dc7f3b7305510a2b70ec5c69feb58fe555035bb9823374e10331ba19814917d.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/45.a4dbb0ea26a9f9cfbf7e314d06cc024097310b964e1f02e71604ccaf0efd8301.png"
   },
   {
    "nom": "Gianluigi Donnarumma",
@@ -454,7 +464,7 @@
    "postes": [
     "G"
    ],
-   "carte": "Or rare",
+   "carte": "FUT Champions",
    "meta": 91.2,
    "tier": "A+",
    "role": "",
@@ -466,12 +476,14 @@
    "pays": "Italie",
    "championnat": "Premier League",
    "club": "Manchester City",
-   "acceleration": "",
+   "acceleration": "Allongé",
    "body": "",
    "taille": "1,96 m",
    "pied": "Droit",
-   "url": "",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/230621-gianluigi-donnarumma/27-84116701/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84116701.5017f47669360c89bbadd79e2133f06f0c0caf49a35a1e4cbba7ce94cfd3111d.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/10.cc6123c8e321e6bfad5d5bbbcd0579269055f59e34cbe660c1b60eb5562377b1.png"
   },
   {
    "nom": "Maarten Vandevoordt",
@@ -514,24 +526,35 @@
    "postes": [
     "BU"
    ],
-   "carte": "Héros",
+   "carte": "Icône Thunderstruck",
    "meta": 90.5,
    "tier": "A",
    "role": "",
    "prix": 67000,
-   "gestes": 0,
-   "mauvais_pied": 0,
-   "playstyles_plus": [],
-   "playstyles": [],
+   "gestes": 4,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Tir rasant appuyé"
+   ],
+   "playstyles": [
+    "Acrobatique",
+    "Tiki-taka",
+    "Rapide",
+    "Foulée rapide",
+    "Infatigable",
+    "Costaud"
+   ],
    "pays": "Corée du Sud",
    "championnat": "Icônes",
-   "club": "Icônes",
-   "acceleration": "",
-   "body": "",
+   "club": "Icône",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et normal",
    "taille": "1,79 m",
    "pied": "Droit",
-   "url": "",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/191208-cha-bum-kun/27-84077288/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84077288.aff22d426886f37a8f47cd238033f3f0937130a91fbe0989f5743bd21b2f020a.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/112658.37e62244e6d6b793262b575585ae32aa95fb5ca3a89bc681b4bdfd077ee47855.png"
   },
   {
    "nom": "Milos Kerkez",
@@ -966,7 +989,7 @@
    "pays": "Argentine",
    "championnat": "Liga F Moeve",
    "club": "Atlético de Madrid",
-   "acceleration": "",
+   "acceleration": "Contrôlé",
    "body": "Petit et normal",
    "taille": "1,68 m",
    "pied": "Droit",
@@ -1216,7 +1239,7 @@
   },
   {
    "nom": "Malik Tillman",
-   "note": 88,
+   "note": 89,
    "postes": [
     "MOC",
     "MDC",
@@ -1309,7 +1332,7 @@
   },
   {
    "nom": "Adam Wharton",
-   "note": 87,
+   "note": 88,
    "postes": [
     "MC",
     "MOC",
@@ -1336,7 +1359,7 @@
    "pays": "Angleterre",
    "championnat": "Premier League",
    "club": "Crystal Palace",
-   "acceleration": "",
+   "acceleration": "Contrôlé",
    "body": "Moyen et fin",
    "taille": "1,82 m",
    "pied": "Gauche",
@@ -1350,7 +1373,7 @@
     "DEF": 88,
     "PHY": 86
    },
-   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-259240.710e3bfaf1eeb708429853f54c2c2fe7017a5677622f9af43cc5bb0808bbc596.webp",
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-67368104.72deb1fe88f8eda64934b2b630496741f991bd5c1648b6b59ddb3b3c3c6c7cfb.webp",
    "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/club/1799.751dd68c756556806e1df443667c5ad9c1ee5d41582bc86c4bd9ef383cfd248a.png"
   },
   {
@@ -1601,7 +1624,7 @@
    "pays": "France",
    "championnat": "Bundesliga",
    "club": "Leverkusen",
-   "acceleration": "",
+   "acceleration": "Explosif",
    "body": "Petit et fin",
    "taille": "1,70 m",
    "pied": "Gauche",
@@ -1647,7 +1670,7 @@
    "pays": "Angleterre",
    "championnat": "Serie A Enilive",
    "club": "Lombardia FC",
-   "acceleration": "",
+   "acceleration": "Contrôlé",
    "body": "",
    "taille": "1,85 m",
    "pied": "Droit",
