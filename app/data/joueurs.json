@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:26:00Z",
+ "updated": "2026-12-26T18:50:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -88,7 +88,7 @@
    "body": "Moyen et normal",
    "taille": "1,80 m",
    "pied": "Gauche",
-   "url": "",
+   "url": "https://futmind.com/players/84138225/nuno-mendes",
    "dans_club": false
   },
   {
@@ -147,7 +147,7 @@
    "body": "Petit et fin",
    "taille": "1,65 m",
    "pied": "Droit",
-   "url": "",
+   "url": "https://futmind.com/players/84113086/homare-sawa",
    "dans_club": false
   },
   {
@@ -266,10 +266,16 @@
    "tier": "S",
    "role": "",
    "prix": 3440000,
-   "gestes": 0,
-   "mauvais_pied": 0,
-   "playstyles_plus": [],
-   "playstyles": [],
+   "gestes": 5,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Foulée rapide"
+   ],
+   "playstyles": [
+    "Tir en finesse",
+    "Acrobatique",
+    "Tir rasant appuyé"
+   ],
    "pays": "France",
    "championnat": "LALIGA EA SPORTS",
    "club": "Real Madrid",
@@ -277,7 +283,7 @@
    "body": "",
    "taille": "1,82 m",
    "pied": "Droit",
-   "url": "",
+   "url": "https://www.fifplay.com/fc-27/players/84117827/kylian-mbappe/",
    "dans_club": false
   },
   {
@@ -1795,11 +1801,11 @@
    "pays": "Pays-Bas",
    "championnat": "LALIGA EA SPORTS",
    "club": "Real Madrid",
-   "acceleration": "",
+   "acceleration": "Allongé",
    "body": "Grand et normal",
    "taille": "1,88 m",
    "pied": "Droit",
-   "url": "https://www.futbin.com/27/player/25309/denzel-dumfries",
+   "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
    "dans_club": false,
    "stats": {
     "RAP": 85,
@@ -1808,7 +1814,9 @@
     "DRI": 83,
     "DEF": 84,
     "PHY": 91
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50564744.fed47cfcb004da54f1b786f806da31a1536cb887273ed85f977d76439ae3fe9b.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/243.91bcdcb7c4fc4d252fa90d2309eb6fcd1d9527b8d20728fd5f4d473117bef243.png"
   }
  ]
 }
