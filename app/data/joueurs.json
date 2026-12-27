@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:50:00Z",
+ "updated": "2026-12-27T18:20:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -1817,6 +1817,190 @@
    },
    "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50564744.fed47cfcb004da54f1b786f806da31a1536cb887273ed85f977d76439ae3fe9b.webp",
    "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/243.91bcdcb7c4fc4d252fa90d2309eb6fcd1d9527b8d20728fd5f4d473117bef243.png"
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "championnat": "MLS",
+   "club": "Philadelphia Union",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "Cavan Sullivan",
+   "note": 87,
+   "postes": [
+    "MD"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Ailier",
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "pays": "États-Unis",
+   "url": "https://www.futwiz.com/sbcs/cavan-sullivan/300",
+   "stats": {
+    "RAP": 91,
+    "TIR": 86,
+    "PAS": 88,
+    "DRI": 89
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "championnat": "Premier League",
+   "club": "Arsenal",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "Bukayo Saka",
+   "note": 89,
+   "postes": [
+    "AG"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Ailier",
+   "gestes": 5,
+   "mauvais_pied": 4,
+   "pays": "Angleterre",
+   "url": "https://www.futwiz.com/sbcs/bukayo-saka/315",
+   "stats": {
+    "RAP": 91,
+    "TIR": 87,
+    "PAS": 88,
+    "DRI": 90
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [
+    "Tiki-taka"
+   ],
+   "playstyles": [],
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "Luka Modrić",
+   "note": 89,
+   "postes": [
+    "MC"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Meneur",
+   "gestes": 4,
+   "mauvais_pied": 5,
+   "pays": "Croatie",
+   "url": "https://www.futwiz.com/sbcs/luka-modric/318",
+   "stats": {
+    "RAP": 82,
+    "TIR": 85,
+    "PAS": 91,
+    "DRI": 90
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "championnat": "",
+   "club": "",
+   "acceleration": "Explosif",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "Antoine Griezmann",
+   "note": 88,
+   "postes": [
+    "MOC"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Meneur",
+   "pays": "France",
+   "url": "https://www.futwiz.com/sbcs/antoine-griezmann/325",
+   "stats": {
+    "RAP": 83,
+    "TIR": 88,
+    "PAS": 88,
+    "DRI": 90
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "Sandro Tonali",
+   "note": 88,
+   "postes": [
+    "DD"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Latéral",
+   "gestes": 3,
+   "mauvais_pied": 4,
+   "pays": "Italie",
+   "url": "https://www.futwiz.com/sbcs/sandro-tonali/326",
+   "stats": {
+    "RAP": 90,
+    "DEF": 83,
+    "PHY": 86
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "dans_club": false,
+   "nom": "David de Gea",
+   "note": 87,
+   "postes": [
+    "G"
+   ],
+   "carte": "Star Performer",
+   "role": "Gardien",
+   "pays": "Espagne",
+   "url": "https://www.futwiz.com/sbcs/david-de-gea/339",
+   "stats": {
+    "PLO": 88,
+    "JAM": 84,
+    "DEG": 80,
+    "REF": 91,
+    "POS": 88
+   }
   }
  ]
 }
