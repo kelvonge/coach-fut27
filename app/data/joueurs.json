@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:20:00Z",
+ "updated": "2026-12-28T18:20:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -1828,7 +1828,7 @@
    "club": "Philadelphia Union",
    "acceleration": "",
    "body": "",
-   "taille": "",
+   "taille": "1,70 m",
    "pied": "",
    "dans_club": false,
    "nom": "Cavan Sullivan",
@@ -1847,7 +1847,8 @@
     "TIR": 86,
     "PAS": 88,
     "DRI": 89
-   }
+   },
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=40,format=auto/2027/club/112134.82b44544359e8ed9b0382f8bc2c16382dafcf484cfa70cee8f18fc661a468ca6.png"
   },
   {
    "meta": "",
@@ -2000,6 +2001,76 @@
     "DEG": 80,
     "REF": 91,
     "POS": 88
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "acceleration": "",
+   "body": "",
+   "dans_club": false,
+   "nom": "Jules Koundé",
+   "note": 88,
+   "postes": [
+    "DC",
+    "DD",
+    "MD"
+   ],
+   "carte": "Jokers Hiver",
+   "role": "Défenseur",
+   "gestes": 3,
+   "mauvais_pied": 3,
+   "pays": "France",
+   "championnat": "LALIGA EA SPORTS",
+   "club": "FC Barcelone",
+   "taille": "",
+   "pied": "Droit",
+   "url": "https://www.futwiz.com/sbcs",
+   "stats": {
+    "RAP": 85,
+    "TIR": 56,
+    "PAS": 79,
+    "DRI": 82,
+    "DEF": 88,
+    "PHY": 86
+   }
+  },
+  {
+   "meta": "",
+   "tier": "",
+   "prix": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "acceleration": "",
+   "body": "",
+   "dans_club": false,
+   "nom": "Claudio Marchisio",
+   "note": 89,
+   "postes": [
+    "MC",
+    "MDC",
+    "MG"
+   ],
+   "carte": "Héros Jokers Hiver",
+   "role": "Milieu",
+   "gestes": 5,
+   "mauvais_pied": 4,
+   "pays": "Italie",
+   "championnat": "Serie A Enilive",
+   "club": "",
+   "taille": "1,80 m",
+   "pied": "Droit",
+   "url": "https://www.futwiz.com/sbcs",
+   "stats": {
+    "RAP": 85,
+    "TIR": 84,
+    "PAS": 88,
+    "DRI": 89,
+    "DEF": 83,
+    "PHY": 85
    }
   }
  ]
