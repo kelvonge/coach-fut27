@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:20:00Z",
+ "updated": "2026-12-29T19:30:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -1822,19 +1822,30 @@
    "meta": "",
    "tier": "",
    "prix": 0,
-   "playstyles_plus": [],
-   "playstyles": [],
+   "playstyles_plus": [
+    "Passe incisive"
+   ],
+   "playstyles": [
+    "Tir en finesse",
+    "Passe travaillée",
+    "Technique",
+    "Résiste au pressing",
+    "Foulée rapide"
+   ],
    "championnat": "MLS",
    "club": "Philadelphia Union",
-   "acceleration": "",
-   "body": "",
+   "acceleration": "Explosif",
+   "body": "Petit et fin",
    "taille": "1,70 m",
-   "pied": "",
+   "pied": "Gauche",
    "dans_club": false,
    "nom": "Cavan Sullivan",
    "note": 87,
    "postes": [
-    "MD"
+    "MD",
+    "MG",
+    "AD",
+    "AG"
    ],
    "carte": "Jokers Hiver",
    "role": "Ailier",
@@ -1846,7 +1857,9 @@
     "RAP": 91,
     "TIR": 86,
     "PAS": 88,
-    "DRI": 89
+    "DRI": 89,
+    "DEF": 60,
+    "PHY": 82
    },
    "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=40,format=auto/2027/club/112134.82b44544359e8ed9b0382f8bc2c16382dafcf484cfa70cee8f18fc661a468ca6.png"
   },
@@ -1854,19 +1867,28 @@
    "meta": "",
    "tier": "",
    "prix": 0,
-   "playstyles_plus": [],
-   "playstyles": [],
+   "playstyles_plus": [
+    "Technique"
+   ],
+   "playstyles": [
+    "Tir en finesse",
+    "Tir rasant appuyé",
+    "Passe fusante"
+   ],
    "championnat": "Premier League",
    "club": "Arsenal",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
+   "acceleration": "Explosif",
+   "body": "Moyen et fin",
+   "taille": "1,78 m",
+   "pied": "Gauche",
    "dans_club": false,
    "nom": "Bukayo Saka",
    "note": 89,
    "postes": [
-    "AG"
+    "AG",
+    "MD",
+    "MG",
+    "AD"
    ],
    "carte": "Jokers Hiver",
    "role": "Ailier",
@@ -1878,7 +1900,9 @@
     "RAP": 91,
     "TIR": 87,
     "PAS": 88,
-    "DRI": 90
+    "DRI": 90,
+    "DEF": 62,
+    "PHY": 77
    }
   },
   {
@@ -1889,12 +1913,12 @@
     "Tiki-taka"
    ],
    "playstyles": [],
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
+   "championnat": "Serie A Enilive",
+   "club": "Milano FC",
+   "acceleration": "Explosif",
    "body": "",
-   "taille": "",
-   "pied": "",
+   "taille": "1,72 m",
+   "pied": "Droit",
    "dans_club": false,
    "nom": "Luka Modrić",
    "note": 89,
@@ -1906,13 +1930,15 @@
    "gestes": 4,
    "mauvais_pied": 5,
    "pays": "Croatie",
-   "url": "https://www.futwiz.com/sbcs/luka-modric/318",
+   "url": "https://www.fut.gg/players/177003-luka-modric/27-117617515/",
    "stats": {
     "RAP": 82,
     "TIR": 85,
     "PAS": 91,
     "DRI": 90
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-117617515.35ecafea923d1774fa71851b382f65aa0afcb27ccb4e8a409d22246366cd4fe2.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/131681.3a102e77f97b98ad134526d70829ad10070a3d046ab2d2478b0c91f10dcbf52a.png"
   },
   {
    "meta": "",
@@ -1920,12 +1946,12 @@
    "prix": 0,
    "playstyles_plus": [],
    "playstyles": [],
-   "championnat": "",
-   "club": "",
+   "championnat": "MLS",
+   "club": "Orlando City",
    "acceleration": "Explosif",
    "body": "",
-   "taille": "",
-   "pied": "",
+   "taille": "1,76 m",
+   "pied": "Gauche",
    "dans_club": false,
    "nom": "Antoine Griezmann",
    "note": 88,
@@ -1935,13 +1961,19 @@
    "carte": "Jokers Hiver",
    "role": "Meneur",
    "pays": "France",
-   "url": "https://www.futwiz.com/sbcs/antoine-griezmann/325",
+   "url": "https://www.fut.gg/players/194765-antoine-griezmann/27-117635277/",
    "stats": {
     "RAP": 83,
     "TIR": 88,
     "PAS": 88,
-    "DRI": 90
-   }
+    "DRI": 90,
+    "DEF": 64,
+    "PHY": 78
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-117635277.7f1a1da966475d314a5618febd2e314bb3ea6095a459ffc53c1de8f49023376a.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/112606.ac103ad3766ca661a0141e8b2d347c7ed2dfdc4212165d4ded2de0ada261aabf.png",
+   "gestes": 4,
+   "mauvais_pied": 4
   },
   {
    "meta": "",
@@ -1949,17 +1981,19 @@
    "prix": 0,
    "playstyles_plus": [],
    "playstyles": [],
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
+   "championnat": "Premier League",
+   "club": "Tottenham",
+   "acceleration": "Contrôlé",
    "body": "",
-   "taille": "",
-   "pied": "",
+   "taille": "1,81 m",
+   "pied": "Droit",
    "dans_club": false,
    "nom": "Sandro Tonali",
    "note": 88,
    "postes": [
-    "DD"
+    "DD",
+    "MDC",
+    "MC"
    ],
    "carte": "Jokers Hiver",
    "role": "Latéral",
@@ -1969,6 +2003,9 @@
    "url": "https://www.futwiz.com/sbcs/sandro-tonali/326",
    "stats": {
     "RAP": 90,
+    "TIR": 76,
+    "PAS": 84,
+    "DRI": 85,
     "DEF": 83,
     "PHY": 86
    }
@@ -1979,12 +2016,12 @@
    "prix": 0,
    "playstyles_plus": [],
    "playstyles": [],
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
+   "championnat": "Serie A Enilive",
+   "club": "Fiorentina",
+   "acceleration": "Contrôlé",
    "body": "",
-   "taille": "",
-   "pied": "",
+   "taille": "1,92 m",
+   "pied": "Droit",
    "dans_club": false,
    "nom": "David de Gea",
    "note": 87,
@@ -1994,14 +2031,19 @@
    "carte": "Star Performer",
    "role": "Gardien",
    "pays": "Espagne",
-   "url": "https://www.futwiz.com/sbcs/david-de-gea/339",
+   "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
    "stats": {
     "PLO": 88,
     "JAM": 84,
     "DEG": 80,
     "REF": 91,
+    "VIT": 55,
     "POS": 88
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-67301944.fa6c790dd5e12b76b21df5b3f14ea111ad5cc6eab90276ff94ada03c6a84aa8d.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/110374.e07febd382129f34fcd55860e7104ad7ead4058da73a580cd3cdc3260139d788.png",
+   "gestes": 1,
+   "mauvais_pied": 3
   },
   {
    "meta": "",
@@ -2071,6 +2113,47 @@
     "DRI": 89,
     "DEF": 83,
     "PHY": 85
+   }
+  },
+  {
+   "nom": "Jobe Bellingham",
+   "note": 88,
+   "postes": [
+    "MC",
+    "MDC"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": "",
+   "tier": "",
+   "role": "Milieu box-to-box",
+   "prix": 0,
+   "gestes": 3,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Interception"
+   ],
+   "playstyles": [
+    "Passe fusante",
+    "Technique",
+    "Résiste au pressing",
+    "Infatigable"
+   ],
+   "pays": "Angleterre",
+   "championnat": "Bundesliga",
+   "club": "Borussia Dortmund",
+   "acceleration": "",
+   "body": "Grand et normal",
+   "taille": "1,91 m",
+   "pied": "Droit",
+   "url": "https://www.futbin.com/27/player/25515/jobe-bellingham",
+   "dans_club": false,
+   "stats": {
+    "RAP": 81,
+    "TIR": 82,
+    "PAS": 84,
+    "DRI": 87,
+    "DEF": 86,
+    "PHY": 88
    }
   }
  ]
