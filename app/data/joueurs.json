@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:30:00Z",
+ "updated": "2026-12-30T19:15:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
  "joueurs": [
   {
@@ -88,8 +88,10 @@
    "body": "Moyen et normal",
    "taille": "1,80 m",
    "pied": "Gauche",
-   "url": "https://futmind.com/players/84138225/nuno-mendes",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/252145-nuno-mendes/27-84138225/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84138225.b57af57139cbd7724565a914e1884840ba3cdaea92bfca789b2b251f9a1d4399.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/73.848604e662811fcb98b923c1cef5d3149e95d815ca1bd56b912d801fbeb33f7b.png"
   },
   {
    "nom": "Ronaldo",
@@ -147,8 +149,10 @@
    "body": "Petit et fin",
    "taille": "1,65 m",
    "pied": "Droit",
-   "url": "https://futmind.com/players/84113086/homare-sawa",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/227006-homare-sawa/27-84113086/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84113086.968b1c4df359730dfb40eda48092f82fd82a1301c8eb7732429f3ae7b2f753c6.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/112658.37e62244e6d6b793262b575585ae32aa95fb5ca3a89bc681b4bdfd077ee47855.png"
   },
   {
    "nom": "Carlos Alberto",
@@ -227,7 +231,7 @@
    "body": "",
    "taille": "",
    "pied": "",
-   "url": "",
+   "url": "https://www.fut.gg/players/238435-lothar-matthaus/27-238435/",
    "dans_club": false
   },
   {
@@ -292,7 +296,7 @@
    "postes": [
     "DD"
    ],
-   "carte": "Or rare",
+   "carte": "Thunderstruck",
    "meta": 93.1,
    "tier": "S",
    "role": "",
@@ -308,7 +312,7 @@
    "body": "",
    "taille": "",
    "pied": "",
-   "url": "",
+   "url": "https://www.fut.gg/players/247832-thierry-correia/27-50579480/",
    "dans_club": false
   },
   {
@@ -806,7 +810,9 @@
     "DRI": 87,
     "DEF": 80,
     "PHY": 80
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50575052.6d2926d5d32cd4cd746e0c416d40a2066dd6aa6745c9938839e102a837f6381f.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/1.d650c6c3f70725ab7196d30fd24d6ee4911d95372fe6bf7a68bb9b7abf0650ce.png"
   },
   {
    "nom": "Joan García",
@@ -1289,7 +1295,9 @@
     "DRI": 89,
     "DEF": 76,
     "PHY": 85
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50588501.56bc99ad04994f49a7d9f69a8b202403921f21ab72049152ab225936e6f6cad2.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/32.3c1e3cfdded9cec0bc52c174a41221e4c6416aa2d840a99b4c22477317341b96.png"
   },
   {
    "nom": "Wesley",
@@ -1852,7 +1860,7 @@
    "gestes": 4,
    "mauvais_pied": 4,
    "pays": "États-Unis",
-   "url": "https://www.futwiz.com/sbcs/cavan-sullivan/300",
+   "url": "https://www.fut.gg/players/73865-cavan-sullivan/27-117514377/",
    "stats": {
     "RAP": 91,
     "TIR": 86,
@@ -1861,7 +1869,8 @@
     "DEF": 60,
     "PHY": 82
    },
-   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=40,format=auto/2027/club/112134.82b44544359e8ed9b0382f8bc2c16382dafcf484cfa70cee8f18fc661a468ca6.png"
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=40,format=auto/2027/club/112134.82b44544359e8ed9b0382f8bc2c16382dafcf484cfa70cee8f18fc661a468ca6.png",
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-117514377.6f430062e301aa1bd0a70d1821b6932f064b9c3b8fa99c34f6ce7654a16c4db1.webp"
   },
   {
    "meta": "",
@@ -1895,7 +1904,7 @@
    "gestes": 5,
    "mauvais_pied": 4,
    "pays": "Angleterre",
-   "url": "https://www.futwiz.com/sbcs/bukayo-saka/315",
+   "url": "https://www.fut.gg/players/246669-bukayo-saka/27-50578317/",
    "stats": {
     "RAP": 91,
     "TIR": 87,
@@ -1903,7 +1912,9 @@
     "DRI": 90,
     "DEF": 62,
     "PHY": 77
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50578317.cd87c9491f019edb8495e72b16c2c649bd5a5a3d7002ecaa75d64ad22b5c6bb2.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/1.d650c6c3f70725ab7196d30fd24d6ee4911d95372fe6bf7a68bb9b7abf0650ce.png"
   },
   {
    "meta": "",
@@ -2000,7 +2011,7 @@
    "gestes": 3,
    "mauvais_pied": 4,
    "pays": "Italie",
-   "url": "https://www.futwiz.com/sbcs/sandro-tonali/326",
+   "url": "https://www.fut.gg/players/241096-sandro-tonali/27-50572744/",
    "stats": {
     "RAP": 90,
     "TIR": 76,
@@ -2008,7 +2019,9 @@
     "DRI": 85,
     "DEF": 83,
     "PHY": 86
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50572744.a04077039f86eef736a1fd74c65b4439dc55875fc57e813cc47a873eecc8b9e4.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/18.1a3b8bf7d91fd5b194ada1fea0ee504fcdde0a07d271dda1e6490d1f4015c59b.png"
   },
   {
    "meta": "",
@@ -2051,8 +2064,8 @@
    "prix": 0,
    "playstyles_plus": [],
    "playstyles": [],
-   "acceleration": "",
-   "body": "",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et normal",
    "dans_club": false,
    "nom": "Jules Koundé",
    "note": 88,
@@ -2068,9 +2081,9 @@
    "pays": "France",
    "championnat": "LALIGA EA SPORTS",
    "club": "FC Barcelone",
-   "taille": "",
+   "taille": "1,81 m",
    "pied": "Droit",
-   "url": "https://www.futwiz.com/sbcs",
+   "url": "https://www.fut.gg/players/241486-jules-kounde/27-50573134/",
    "stats": {
     "RAP": 85,
     "TIR": 56,
@@ -2078,7 +2091,9 @@
     "DRI": 82,
     "DEF": 88,
     "PHY": 86
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50573134.f0725847f109a8cc0106193ed72ae2c788a12c39326d6bf305d3644eb81129f9.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/241.7884c3386636cb32eaaa8cb83d0995083f1c03dc15e25bd1c31f790ea0d70588.png"
   },
   {
    "meta": "",
@@ -2086,8 +2101,8 @@
    "prix": 0,
    "playstyles_plus": [],
    "playstyles": [],
-   "acceleration": "",
-   "body": "",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et fin",
    "dans_club": false,
    "nom": "Claudio Marchisio",
    "note": 89,
@@ -2105,7 +2120,7 @@
    "club": "",
    "taille": "1,80 m",
    "pied": "Droit",
-   "url": "https://www.futwiz.com/sbcs",
+   "url": "https://www.fut.gg/players/173210-claudio-marchisio/27-84059290/",
    "stats": {
     "RAP": 85,
     "TIR": 84,
@@ -2113,7 +2128,8 @@
     "DRI": 89,
     "DEF": 83,
     "PHY": 85
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84059290.86213f88c9cde844c29d8e2e02ae631bd6b44b1875f7581001f78ffdd6dc18bd.webp"
   },
   {
    "nom": "Jobe Bellingham",
@@ -2141,11 +2157,11 @@
    "pays": "Angleterre",
    "championnat": "Bundesliga",
    "club": "Borussia Dortmund",
-   "acceleration": "",
+   "acceleration": "Allongé",
    "body": "Grand et normal",
    "taille": "1,91 m",
    "pied": "Droit",
-   "url": "https://www.futbin.com/27/player/25515/jobe-bellingham",
+   "url": "https://www.fut.gg/players/270964-jobe-bellingham/27-50602612/",
    "dans_club": false,
    "stats": {
     "RAP": 81,
@@ -2154,6 +2170,45 @@
     "DRI": 87,
     "DEF": 86,
     "PHY": 88
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50602612.6f502ad97e77b6e551e7b49069e4db964b80e6bc4fd8754c3a94e8e83214500e.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/22.9a875fac03329287a89bd2eebb9f5f746ae410e8e27da2e2bbb29dc962a1b5d6.png"
+  },
+  {
+   "nom": "Thierno Barry",
+   "note": 87,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": "",
+   "tier": "",
+   "role": "Attaquant",
+   "prix": 0,
+   "gestes": 3,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Tir puissant"
+   ],
+   "playstyles": [],
+   "pays": "France",
+   "championnat": "Premier League",
+   "club": "Everton",
+   "acceleration": "Allongé",
+   "body": "Grand et fin",
+   "taille": "1,95 m",
+   "pied": "Droit",
+   "url": "https://www.fut.gg/players/276295-thierno-barry/27-117716807/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-117716807.3dd956616e4b3723cc1cfc9b2440cf3dc8a262159e28e7a3bb14ee4122463bd1.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/7.7d92a954c822c834e873ba6d36cb9097f924e9dc1d55e356ef4b893031b9d1db.png",
+   "stats": {
+    "RAP": 88,
+    "TIR": 87,
+    "PAS": 79,
+    "DRI": 86,
+    "DEF": 40,
+    "PHY": 85
    }
   }
  ]
