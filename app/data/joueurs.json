@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T19:15:00Z",
- "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body)",
+ "updated": "2026-12-31T18:15:00Z",
+ "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body), FUTWIZ et Unplayed (TOTW 16), FUT Mind et FIFPlay (fiches)",
  "joueurs": [
   {
    "nom": "Álvaro Carreras",
@@ -294,24 +294,33 @@
    "nom": "Thierry Correia",
    "note": 86,
    "postes": [
-    "DD"
+    "DD",
+    "DG",
+    "MD",
+    "MG"
    ],
    "carte": "Thunderstruck",
    "meta": 93.1,
    "tier": "S",
    "role": "",
    "prix": 56500,
-   "gestes": 0,
-   "mauvais_pied": 0,
+   "gestes": 3,
+   "mauvais_pied": 4,
    "playstyles_plus": [],
-   "playstyles": [],
+   "playstyles": [
+    "Lutte",
+    "Anticipation",
+    "Rapide",
+    "Foulée rapide",
+    "Agressif"
+   ],
    "pays": "Portugal",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
+   "championnat": "Serie A Enilive",
+   "club": "Venezia",
+   "acceleration": "Contrôlé",
    "body": "",
-   "taille": "",
-   "pied": "",
+   "taille": "1,76 m",
+   "pied": "Droit",
    "url": "https://www.fut.gg/players/247832-thierry-correia/27-50579480/",
    "dans_club": false
   },
@@ -1990,8 +1999,14 @@
    "meta": "",
    "tier": "",
    "prix": 0,
-   "playstyles_plus": [],
-   "playstyles": [],
+   "playstyles_plus": [
+    "Lutte"
+   ],
+   "playstyles": [
+    "Passe fusante",
+    "Résiste au pressing",
+    "Interception"
+   ],
    "championnat": "Premier League",
    "club": "Tottenham",
    "acceleration": "Contrôlé",
@@ -2209,6 +2224,159 @@
     "DRI": 86,
     "DEF": 40,
     "PHY": 85
+   }
+  },
+  {
+   "nom": "Víctor Muñoz",
+   "note": 88,
+   "postes": [
+    "MG",
+    "MD",
+    "MC",
+    "MOC",
+    "AD",
+    "BU",
+    "AG"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": "",
+   "tier": "",
+   "role": "Ailier",
+   "prix": 0,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Espagne",
+   "championnat": "Premier League",
+   "club": "Liverpool",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/victor-munoz/76042",
+   "dans_club": false,
+   "stats": {
+    "RAP": 96,
+    "TIR": 83,
+    "PAS": 80,
+    "DRI": 89,
+    "DEF": 60,
+    "PHY": 75
+   }
+  },
+  {
+   "nom": "Erling Haaland",
+   "note": 93,
+   "postes": [
+    "BU"
+   ],
+   "carte": "TOTW",
+   "meta": "",
+   "tier": "",
+   "role": "Buteur",
+   "prix": 650000,
+   "gestes": 3,
+   "mauvais_pied": 0,
+   "playstyles_plus": [
+    "Tir rasant appuyé"
+   ],
+   "playstyles": [
+    "Tir puissant"
+   ],
+   "pays": "Norvège",
+   "championnat": "Premier League",
+   "club": "Manchester City",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "Gauche",
+   "url": "https://www.futwiz.com/fc27/player/erling-haaland/121693",
+   "dans_club": false,
+   "stats": {
+    "RAP": 89,
+    "TIR": 94,
+    "PAS": 75,
+    "DRI": 83,
+    "DEF": 50,
+    "PHY": 91
+   }
+  },
+  {
+   "nom": "Marcus Rashford",
+   "note": 85,
+   "postes": [
+    "BU",
+    "MG",
+    "AG"
+   ],
+   "carte": "TOTW",
+   "meta": "",
+   "tier": "",
+   "role": "Buteur",
+   "prix": 118000,
+   "gestes": 5,
+   "mauvais_pied": 0,
+   "playstyles_plus": [
+    "Tir puissant"
+   ],
+   "playstyles": [],
+   "pays": "Angleterre",
+   "championnat": "Premier League",
+   "club": "Manchester United",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://unplayed.gg/blog/fc-27-totw-16",
+   "dans_club": false,
+   "stats": {
+    "RAP": 93,
+    "TIR": 86,
+    "PAS": 82,
+    "DRI": 84,
+    "DEF": 36,
+    "PHY": 72
+   }
+  },
+  {
+   "nom": "Cole Palmer",
+   "note": 86,
+   "postes": [
+    "MD",
+    "MC",
+    "MOC",
+    "AD"
+   ],
+   "carte": "TOTW",
+   "meta": "",
+   "tier": "",
+   "role": "Meneur",
+   "prix": 22000,
+   "gestes": 0,
+   "mauvais_pied": 0,
+   "playstyles_plus": [],
+   "playstyles": [
+    "Tir en finesse",
+    "Passe incisive",
+    "Contrôle"
+   ],
+   "pays": "Angleterre",
+   "championnat": "Premier League",
+   "club": "Chelsea",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://unplayed.gg/blog/fc-27-totw-16",
+   "dans_club": false,
+   "stats": {
+    "RAP": 85,
+    "TIR": 84,
+    "PAS": 86,
+    "DRI": 87,
+    "DEF": 52,
+    "PHY": 65
    }
   }
  ]

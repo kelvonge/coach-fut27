@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T19:15:00Z",
- "resume": "Mercredi : Griezmann, le Défi Jokers Hiver 4, Snowy Showoff et l'évolution Retraite hivernale ont fermé à 19h. Nouveaux depuis hier soir : Thierno Barry 87 BU (25 000 pts, ≈20K), un choix 3 sur 10 Or 80+ (5 000 pts, 2 fois par jour) et un renfort UEFA RTTK/Star Performer à éviter, tous jusqu'au 5 janv. Nouvelle évolution gratuite Couche de givre pour un DC 83 max, jusqu'au 14 janv. Demain jeudi 19h : dernier jour du 10 × 81+ échangeable, de Tonali et des Matchs phares ; vendredi 19h, fin de Winter Wildcards.",
+ "updated": "2026-12-31T18:15:00Z",
+ "resume": "Jeudi 31 déc. : Tonali, les Matchs phares et le 10 × 81+ échangeable ont fermé à 19h. Nouveaux depuis mercredi soir : Víctor Muñoz 88 MG Jokers Hiver (85 000 pts, ≈57-61K, jusqu'au 6 janv.) et le Défi Jokers Hiver 5 (≈2,9K, gros pack Or). La TOTW 16 est en packs jusqu'au 6 janv. (Haaland 93, Palmer 86, Rashford 85). Demain vendredi 19h : fin de Winter Wildcards ; dernier jour pour João Pedro, El Shaarawy, O'Reilly, Zabiri, le TOTW 83+ et la connexion quotidienne. Running Riot attendu le même soir (selon le calendrier de la saison 3, cartes encore en fuite).",
  "a_faire": [
-  "Dailies, Renfort connexion quotidienne (3 × 79+), puis environ 12 tours de Winter Wildcards Craft.",
-  "Nouveau : 3/10 choix Or 80+ (5 000 pts, ≈4K) deux fois par jour avec une carte 86 ou deux 85, jusqu'au 5 janv.",
-  "Avant demain jeudi 19h : Renfort 10 × 81+ échangeable (≈3,8K) si ce n'est pas fait.",
-  "Avant vendredi 19h : João Pedro 88 BU (50 000 pts, ≈37K) à la place de Mambimbi, si ce n'est pas encore fait.",
-  "Ensuite Jobe Bellingham 88 MC/MDC (50 000 pts, jusqu'au 4 janv.) à la place de Manzambi.",
-  "Thierno Barry 87 BU (25 000 pts, ≈20K) : bon rapport, à faire avec tes 85-86 en trop, jusqu'au 5 janv.",
-  "Évolution gratuite Couche de givre sur un DC 83 max sans PlayStyle+ : 3 matchs, puis enchaîne sur Défense glaciale I.",
-  "Pas maintenant : Renfort UEFA RTTK et Star Performer (≈33K, carte au hasard), Koundé, Tonali, Marchisio et Saka."
+  "Dailies, Renfort connexion quotidienne (dernier jour demain 19h), puis environ 12 tours de Winter Wildcards Craft.",
+  "Avant demain vendredi 19h : João Pedro 88 BU (50 000 pts, ≈37K) à la place de Mambimbi, si ce n'est pas encore fait.",
+  "Avant demain 19h : finis Frénésie glacée et le Boost d'évolution Jokers Hiver (pack 2 × 85+), ils ferment avec la promo.",
+  "3/10 choix Or 80+ (5 000 pts, ≈4K) deux fois aujourd'hui avec une 86 ou deux 85.",
+  "Ensuite Jobe Bellingham 88 MC/MDC (50 000 pts, jusqu'au 4 janv.) à la place de Manzambi, puis Thierno Barry 87 BU (25 000 pts, jusqu'au 5 janv.).",
+  "Nouveau : Víctor Muñoz 88 MG (85 000 pts) seulement s'il te reste assez de 86-88 non échangeables après Pedro, Bellingham et Barry ; tu as jusqu'au 6 janv.",
+  "Évolution gratuite Couche de givre sur un DC 83 max sans PlayStyle+, puis Défense glaciale I.",
+  "Pas maintenant : Défi Jokers Hiver 5 (gros pack Or pour ≈2,9K), Renfort UEFA RTTK, Koundé, Marchisio et Saka. Garde du fodder pour Running Riot demain soir."
  ],
  "classement": [
   {
@@ -18,32 +18,21 @@
    "nouveau": false,
    "recompense": "3 Ors 79+ (non éch.)",
    "cout": "objet de connexion",
-   "expiration": "2 j",
+   "expiration": "24 h",
    "tier": "S",
-   "verdict": "À faire chaque jour",
+   "verdict": "Dernier jour demain",
    "raison": "Gratuit, nourrit le craft Winter Wildcards."
   },
   {
    "nom": "3/10 choix Or 80+",
    "type": "amélioration",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "3 Ors 80+ choisis parmi 10",
    "cout": "5 000 pts · ≈4K cr.",
-   "expiration": "6 j",
+   "expiration": "5 j",
    "tier": "S",
    "verdict": "Deux fois par jour",
    "raison": "Tu gardes les 3 meilleurs Ors sur 10 pour une seule carte 86 : idéal pour ton stock."
-  },
-  {
-   "nom": "Renfort 10 × 81+ échangeable",
-   "type": "amélioration",
-   "nouveau": false,
-   "recompense": "10 Ors 81+ échangeables",
-   "cout": "5 000 pts · ≈3,8K cr.",
-   "expiration": "24 h",
-   "tier": "S",
-   "verdict": "Dernier jour demain",
-   "raison": "Presque gratuit et tout est revendable, finit jeudi."
   },
   {
    "nom": "Renfort Art Jokers Hiver (craft)",
@@ -51,7 +40,7 @@
    "nouveau": false,
    "recompense": "Pack 5 joueurs 79+ (non éch.)",
    "cout": "7 Ors",
-   "expiration": "30 j",
+   "expiration": "29 j",
    "tier": "S",
    "verdict": "À faire en boucle",
    "raison": "Répétable, compte pour les 100 tours."
@@ -62,9 +51,9 @@
    "nouveau": false,
    "recompense": "João Pedro 88 BU/MOC Jokers Hiver (non éch.)",
    "cout": "50 000 pts · ≈37K cr.",
-   "expiration": "2 j",
+   "expiration": "24 h",
    "tier": "A",
-   "verdict": "Si pas encore fait",
+   "verdict": "Dernier jour demain",
    "raison": "Note méta ≈89 contre 84,6 pour Mambimbi, avec 9 de tes 86 et un 85."
   },
   {
@@ -73,7 +62,7 @@
    "nouveau": false,
    "recompense": "Bellingham 88 Jokers Hiver (non éch., Interception+)",
    "cout": "50 000 pts · ≈36K cr.",
-   "expiration": "5 j",
+   "expiration": "4 j",
    "tier": "A",
    "verdict": "À faire avant le 4 janv.",
    "raison": "Fiche sortie : 86 DEF, 88 PHY, 5★ mauvais pied, il remplace Manzambi (84,1)."
@@ -81,10 +70,10 @@
   {
    "nom": "Thierno Barry 87 BU",
    "type": "joueur",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "Barry 87 BU Jokers Hiver (non éch., Tir puissant+, 5★ mauvais pied)",
    "cout": "25 000 pts · ≈20K cr.",
-   "expiration": "6 j",
+   "expiration": "5 j",
    "tier": "A",
    "verdict": "Bon rapport, après João Pedro",
    "raison": "88 de vitesse et 1,95 m pour 4-5 de tes 85-86, mais accélération Allongé."
@@ -95,18 +84,29 @@
    "nouveau": false,
    "recompense": "1 Or 80+ au choix parmi 4",
    "cout": "5 Ors · ≈3,2K cr.",
-   "expiration": "5 j",
+   "expiration": "4 j",
    "tier": "A",
    "verdict": "Avec tes Ors du craft",
    "raison": "Répétable, recycle tes Ors 79-82 en 80+ choisi."
   },
   {
+   "nom": "Víctor Muñoz 88 MG",
+   "type": "joueur",
+   "nouveau": true,
+   "recompense": "Víctor Muñoz 88 MG Jokers Hiver (Liverpool, 96 de vitesse, non éch.)",
+   "cout": "85 000 pts · ≈57-61K cr.",
+   "expiration": "6 j",
+   "tier": "B",
+   "verdict": "Si fodder en trop",
+   "raison": "Ailier gauche très rapide, mais 85 000 pts : passe après João Pedro, Bellingham et Barry, et seulement avec tes non-échangeables."
+  },
+  {
    "nom": "Renfort UEFA RTTK et Star Performer",
    "type": "amélioration",
-   "nouveau": true,
+   "nouveau": false,
    "recompense": "1 carte UEFA RTTK ou Star Performer au hasard",
    "cout": "40 000 pts · ≈33K cr.",
-   "expiration": "6 j",
+   "expiration": "5 j",
    "tier": "C",
    "verdict": "Pas maintenant",
    "raison": "Pari coûteux : ton fodder 85-86 sert mieux à João Pedro, Bellingham et Barry."
@@ -117,7 +117,7 @@
    "nouveau": false,
    "recompense": "Sullivan 87 Jokers Hiver (non éch., Explosif)",
    "cout": "70 000 pts · ≈50K cr.",
-   "expiration": "3 j",
+   "expiration": "2 j",
    "tier": "A",
    "verdict": "Après João Pedro et Bellingham",
    "raison": "91 de vitesse à droite si Beney est encore titulaire."
@@ -128,7 +128,7 @@
    "nouveau": false,
    "recompense": "Koundé 88 DC Jokers Hiver (non éch.)",
    "cout": "150 000 pts · ≈108K cr.",
-   "expiration": "4 j",
+   "expiration": "3 j",
    "tier": "A",
    "verdict": "Seulement si fodder",
    "raison": "Remplacerait Sow (81,2), mais très cher pour ton stock."
@@ -139,10 +139,21 @@
    "nouveau": false,
    "recompense": "Marchisio 89 Héros Jokers Hiver",
    "cout": "330 000 pts · ≈237K cr.",
-   "expiration": "18 j",
+   "expiration": "17 j",
    "tier": "B",
    "verdict": "Plus tard",
    "raison": "Presque tout ton fodder : il dure jusqu'au 17 janv., attends TOTY."
+  },
+  {
+   "nom": "Défi Jokers Hiver 5",
+   "type": "défi",
+   "nouveau": true,
+   "recompense": "Gros pack Or",
+   "cout": "≈2,9K cr.",
+   "expiration": "2 j",
+   "tier": "Skip",
+   "verdict": "À éviter",
+   "raison": "Un pack Or ne vaut pas le fodder, garde tes cartes pour les SBC joueurs."
   }
  ],
  "grind": {
@@ -150,12 +161,12 @@
    "Bronze ×3",
    "Argent ×3",
    "Gold ×3 = 30 Ors",
-   "Connexion quotidienne (3 × 79+)",
+   "Connexion quotidienne (3 × 79+), dernier jour demain",
    "Winter Wildcards ×12",
    "Une 86 (ou deux 85) → 3/10 choix Or 80+, 2 fois par jour",
    "Ors 79-82 en trop → 1/4 choix Or 80+",
-   "Doublons 86 → TOTW 83+ → 10 × 82+",
-   "84-86 → João Pedro, puis Bellingham, puis Barry"
+   "Doublons 86 → TOTW 83+ (jusqu'à demain) → 10 × 82+",
+   "84-86 → João Pedro (demain), puis Bellingham, puis Barry, puis Muñoz si reste"
   ],
   "etapes": [
    {
@@ -190,15 +201,8 @@
     "nom": "Renfort connexion quotidienne",
     "entree": "L'objet de connexion du jour",
     "sortie": "3 Ors 79+ (non éch.)",
-    "repetitions": "1 par jour, jusqu'au 1er janv. 19h",
+    "repetitions": "1 par jour, dernier : demain 1er janv. 19h",
     "reglage": "aucun : utilise l'objet reçu à la connexion"
-   },
-   {
-    "nom": "Renfort 10 × 81+ échangeable",
-    "entree": "5 000 pts (une carte 87 ou deux 86)",
-    "sortie": "10 Ors 81+ échangeables",
-    "repetitions": "1 fois, dernier jour : demain jeudi 19h",
-    "reglage": "note 85-87, prix max 2 000, non-éch. ON, 88+ jamais"
    },
    {
     "nom": "3/10 choix Or 80+",
@@ -225,14 +229,14 @@
     "nom": "Renfort TOTW 1-15 83+",
     "entree": "15 000 pts (deux 86 ou trois 85-86)",
     "sortie": "1 TOTW 83+",
-    "repetitions": "illimité, jusqu'au 1er janv.",
+    "repetitions": "illimité, jusqu'à demain 1er janv. 19h",
     "reglage": "note 84-86, prix max 5 000, non-éch. ON, promos exclues"
    },
    {
     "nom": "João Pedro 88 BU",
     "entree": "50 000 pts (9 × 86 + 1 × 85)",
     "sortie": "BU méta à la place de Mambimbi",
-    "repetitions": "1 fois, avant vendredi 1er janv. 19h",
+    "repetitions": "1 fois, dernier jour : demain vendredi 19h",
     "reglage": "note 84-86, prix max 15 000, 87+ jamais"
    },
    {
@@ -255,9 +259,16 @@
     "sortie": "BU rapide et grand, 5★ mauvais pied",
     "repetitions": "1 fois, avant le 5 janv. 19h",
     "reglage": "note 84-86, prix max 10 000, non-éch. ON, 87+ jamais"
+   },
+   {
+    "nom": "Víctor Muñoz 88 MG",
+    "entree": "85 000 pts (une seule équipe, note min. 45)",
+    "sortie": "Ailier gauche à 96 de vitesse (non éch.)",
+    "repetitions": "1 fois, avant le 6 janv. 19h",
+    "reglage": "note 85-88, prix max 15 000, non-éch. ON, 89+ jamais"
    }
   ],
-  "garder": "Tes cartes 88-89, les 11 joueurs de ton équipe (plus Gervinho et Carreras), ton défenseur de Défense glaciale (étape III) et les récompenses des 100 tours. Ne vends pas tes grosses cartes avant TOTY (janvier, date non confirmée)."
+  "garder": "Tes cartes 88-89, les 11 joueurs de ton équipe (plus Gervinho et Carreras), ton défenseur de Défense glaciale (étape III) et les récompenses des 100 tours. Garde aussi quelques 86-87 pour les SBC Running Riot (dès demain soir, cartes en fuite). Ne vends pas tes grosses cartes avant TOTY (janvier, date non confirmée)."
  },
  "meta": {
   "updated": "2026-12-25T18:26:00Z",
@@ -1041,48 +1052,48 @@
  },
  "sources": [
   {
-   "url": "https://www.futevolution.com/news/fc-27-new-sbcs-december-30",
-   "title": "FUTEvolution : SBC du 30 déc. classés (3/10 Or 80+, Barry, UEFA RTTK)"
-  },
-  {
    "url": "https://futfc.gg/fc-sbc/",
-   "title": "FUTFC : tous les SBC en cours, coûts et dates (29 déc. 20h11)"
+   "title": "FUTFC : tous les SBC en cours, coûts et dates (30 déc. 20h26)"
   },
   {
-   "url": "https://www.fut.gg/players/276295-thierno-barry/27-117716807/",
-   "title": "FUT.GG : Thierno Barry Jokers Hiver 87"
+   "url": "https://unplayed.gg/blog/fc-27-victor-munoz-winter-wildcards-sbc",
+   "title": "Unplayed : SBC Víctor Muñoz 88 MG, coût et verdict"
   },
   {
-   "url": "https://www.destructoid.com/best-players-for-fc-27-frost-layer-evolution/",
-   "title": "Destructoid : évolution Frost Layer (Couche de givre)"
+   "url": "https://www.futwiz.com/guides/fc-27-totw-16",
+   "title": "FUTWIZ : TOTW 16 complète (Haaland 93)"
   },
   {
-   "url": "https://futmind.com/de/evolutions/2986/frostschicht?player=201024",
-   "title": "FUT Mind : Frostschicht, gains, chaînes et durée"
+   "url": "https://unplayed.gg/blog/fc-27-totw-16",
+   "title": "Unplayed : TOTW 16, stats et meilleures cartes"
   },
   {
-   "url": "https://www.futwiz.com/guides/fc-27-frozen-backline-iii-winter-wind-sub-zero-strike-evolutions",
-   "title": "FUTWIZ : Défense glaciale III, Vent d'hiver, Frappe glaciale"
+   "url": "https://futfc.gg/fc-27-running-riot-sbc-objective-leak/",
+   "title": "FUTFC : fuite des SBC et objectifs Running Riot"
   },
   {
-   "url": "https://www.sportsdunia.com/esports/ea-fc-27-totw-16-predictions",
-   "title": "Sportsdunia : pronostics TOTW 16"
+   "url": "https://timesaver.gg/blog/fc-27-best-sbcs-right-now",
+   "title": "Timesaver : meilleurs SBC et prix du fodder (29 déc.)"
   },
   {
    "url": "https://stupiddope.com/2026/12/fc-27-winter-wildcards-what-is-left-to-claim-before-january-1-and-the-order-to-claim-it-in/",
    "title": "Stupid Dope : ce qu'il reste avant le 1er janv."
   },
   {
-   "url": "https://fifauteam.com/fc-27-running-riot/",
-   "title": "FIFAUTeam : fuites Running Riot"
+   "url": "https://futmind.com/players/50579480/thierry-correia",
+   "title": "FUT Mind : Thierry Correia 86 Thunderstruck"
   },
   {
-   "url": "https://www.fut.gg/players/270964-jobe-bellingham/27-50602612/",
-   "title": "FUT.GG : Jobe Bellingham Jokers Hiver 88"
+   "url": "https://www.fifplay.com/fc-27/players/50572744/sandro-tonali/",
+   "title": "FIFPlay : Sandro Tonali 88 Jokers Hiver"
+  },
+  {
+   "url": "https://www.fut.gg/es-mx/colecciones/winter-wildcards-1/",
+   "title": "FUT.GG : collection Winter Wildcards 1"
   }
  ],
  "evolutions": {
-  "updated": "2026-12-30T19:15:00Z",
+  "updated": "2026-12-31T18:15:00Z",
   "liste": [
    {
     "nom": "Défense glaciale III",
@@ -1130,7 +1141,7 @@
     "conditions": "Note 86 max, aucun PlayStyle+",
     "gains": "Interception+ (aucune stat)",
     "cout": "Gratuit",
-    "expiration": "environ 10 j (jusqu'au 6 janv.)",
+    "expiration": "jusqu'au 6 janv.",
     "chaine": "",
     "candidats": "Manzambi 85 MDC s'il n'a pas de PlayStyle+ : Interception+ est très fort au milieu défensif"
    },
@@ -1187,21 +1198,21 @@
   ]
  },
  "objectifs": {
-  "updated": "2026-12-30T19:15:00Z",
+  "updated": "2026-12-31T18:15:00Z",
   "liste": [
    {
     "nom": "Frénésie glacée (Frozen Frenzy)",
     "type": "Objectif",
     "reste": "Voir les objectifs Winter Wildcards dans le jeu",
     "recompense": "Récompenses Winter Wildcards (détail non publié)",
-    "expiration": "vendredi 1er janv. 19h"
+    "expiration": "demain vendredi 1er janv. 19h"
    },
    {
     "nom": "Boost d'évolution Jokers Hiver",
     "type": "Objectif",
     "reste": "4 objectifs (voir dans le jeu)",
     "recompense": "Pack 2 × 85+ Or et badge Premium Jokers Hiver (évolution)",
-    "expiration": "1er janv."
+    "expiration": "demain 1er janv. 19h"
    },
    {
     "nom": "Tous les événements en direct (Completionist)",
@@ -1248,20 +1259,16 @@
   ],
   "semaine": [
    {
-    "jour": "mercredi",
-    "quoi": "30 déc. 19h : fermés Griezmann, Défi Jokers Hiver 4, Snowy Showoff et Retraite hivernale"
-   },
-   {
     "jour": "jeudi",
-    "quoi": "31 déc. 19h : dernier jour pour le 10 × 81+ échangeable, Tonali et Matchs phares ; TOTW 16 attendue (pronostics : Haaland, João Pedro, non confirmés)"
+    "quoi": "31 déc. 19h : fermés Tonali, Matchs phares et 10 × 81+ échangeable ; TOTW 16 en packs depuis mercredi (Haaland 93, Palmer 86, Rashford 85) jusqu'au 6 janv."
    },
    {
     "jour": "vendredi",
-    "quoi": "1er janv. 19h : fin de Winter Wildcards ; João Pedro, El Shaarawy, O'Reilly, Zabiri (POTM LALIGA), TOTW 83+ et connexion quotidienne expirent ; Running Riot annoncé (fuite FIFAUTeam, non confirmé par EA)"
+    "quoi": "1er janv. 19h : fin de Winter Wildcards ; João Pedro, El Shaarawy, O'Reilly, Zabiri (POTM LALIGA), TOTW 83+ et connexion quotidienne expirent ; Running Riot attendu (1er-8 janv. selon le calendrier saison 3, cartes en fuite)"
    },
    {
     "jour": "samedi",
-    "quoi": "2 janv. : Sullivan et Bremer expirent"
+    "quoi": "2 janv. : Sullivan, Bremer et Défi Jokers Hiver 5 expirent"
    },
    {
     "jour": "dimanche",
@@ -1274,15 +1281,20 @@
    {
     "jour": "mardi",
     "quoi": "5 janv. 19h : Barry, 3/10 choix Or 80+, Renfort UEFA RTTK et POTM Liga F expirent"
+   },
+   {
+    "jour": "mercredi",
+    "quoi": "6 janv. 19h : Víctor Muñoz, Thunderstruck Upgrade, choix Icône JdM et TOTW 16 expirent"
    }
   ]
  },
  "marche": {
-  "updated": "2026-12-30T19:15:00Z",
+  "updated": "2026-12-31T18:15:00Z",
   "conseils": [
    "Prix des joueurs suivis non relevés ce soir (pages de prix FUTBIN et FUT.GG non lisibles par mes outils) : courbes inchangées, vérifie dans le jeu avant d'acheter.",
-   "Vendredi 19h : fin de Winter Wildcards et Running Riot annoncé (fuite) : les prix des cartes méta baissent souvent le jour d'une nouvelle promo, attends avant d'acheter.",
-   "João Pedro, Bellingham et Barry demandent tous des 84-86 : garde ton stock, n'en vends pas cette semaine.",
+   "Le fodder a beaucoup monté depuis Noël (une équipe 75 000 pts passée d'environ 30K le 26 déc. à 59K le 29 déc. selon Timesaver) : n'achète pas de fodder ce soir, utilise ton stock.",
+   "Demain 19h : fin de Winter Wildcards et Running Riot attendu : les prix des cartes méta baissent souvent le jour d'une nouvelle promo, attends avant d'acheter.",
+   "TOTW 16 : Haaland 93 sorti autour de 650K et Rashford 85 autour de 118K le soir de la sortie (relevé FUTFC), les prix TOTW baissent en général pendant la semaine.",
    "Chaque vente perd 5 % de taxe EA : revends seulement si l'écart de prix dépasse largement 5 %."
   ],
   "suivi": [
@@ -1321,8 +1333,8 @@
   ]
  },
  "sbc": {
-  "updated": "2026-12-30T19:15:00Z",
-  "source": "FUTFC (tous les SBC en cours, relevé du 29 déc. 20h11), FUTEvolution (nouveaux SBC du 30 déc.), FUT.GG (fiche Barry) ; votes EasySBC non relus ce soir (site non lisible)",
+  "updated": "2026-12-31T18:15:00Z",
+  "source": "FUTFC (tous les SBC en cours, relevé du 30 déc. 20h26), Unplayed (Víctor Muñoz, TOTW 16), Timesaver (votes FUT.GG du 29 déc.) ; votes EasySBC non relus ce soir (site non lisible)",
   "categories": [
    "Quotidiens",
    "Joueurs",
@@ -1340,13 +1352,13 @@
     "cout_credits": 200,
     "recompense": "3 Ors 79+ (non éch.)",
     "meta_recompense": "",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Oui",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "À faire chaque jour",
-    "raison": "Lié à la connexion quotidienne Winter Wildcards : 3 Ors 79+ qui nourrissent le craft.",
+    "raison": "Lié à la connexion quotidienne Winter Wildcards : 3 Ors 79+ qui nourrissent le craft Dernier jour : demain 19h.",
     "url": "https://futfc.gg/fc-sbc/"
    },
    {
@@ -1358,7 +1370,7 @@
     "cout_credits": 200,
     "recompense": "12 Bronzes",
     "meta_recompense": "",
-    "expiration": "15 j",
+    "expiration": "14 j",
     "repetable": "3 fois par jour",
     "nouveau": false,
     "votes_pct": 98,
@@ -1376,7 +1388,7 @@
     "cout_credits": 400,
     "recompense": "12 Argents",
     "meta_recompense": "",
-    "expiration": "15 j",
+    "expiration": "14 j",
     "repetable": "3 fois par jour",
     "nouveau": false,
     "votes_pct": 99,
@@ -1394,7 +1406,7 @@
     "cout_credits": 2100,
     "recompense": "10 Ors 75-82",
     "meta_recompense": "",
-    "expiration": "15 j",
+    "expiration": "14 j",
     "repetable": "3 fois par jour",
     "nouveau": false,
     "votes_pct": 94,
@@ -1412,9 +1424,9 @@
     "cout_credits": 4200,
     "recompense": "3 Ors 80+ choisis parmi 10",
     "meta_recompense": "",
-    "expiration": "6 j",
+    "expiration": "5 j",
     "repetable": "2 par jour",
-    "nouveau": true,
+    "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Deux fois par jour",
@@ -1430,7 +1442,7 @@
     "cout_credits": 4600,
     "recompense": "5 Ors 79+",
     "meta_recompense": "",
-    "expiration": "30 j",
+    "expiration": "29 j",
     "repetable": "Illimité",
     "nouveau": false,
     "votes_pct": 88,
@@ -1441,24 +1453,6 @@
    },
    {
     "rang": 7,
-    "nom": "Renfort 10 × 81+ échangeable",
-    "categorie": "Choix et packs",
-    "tier": "S",
-    "cout_score": 5000,
-    "cout_credits": 3800,
-    "recompense": "10 Ors 81+ échangeables (Mbappé possible)",
-    "meta_recompense": "",
-    "expiration": "24 h",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": null,
-    "votes": null,
-    "verdict": "Dernier jour demain",
-    "raison": "5 000 pts (une carte 87 ou deux 86) pour 10 cartes échangeables : si ce n'est pas fait, avant jeudi 31 déc. 19h.",
-    "url": "https://www.futwiz.com/sbcs"
-   },
-   {
-    "rang": 8,
     "nom": "João Pedro",
     "categorie": "Joueurs",
     "tier": "A",
@@ -1466,17 +1460,17 @@
     "cout_credits": 36800,
     "recompense": "João Pedro 88 BU/MOC Jokers Hiver (non éch.)",
     "meta_recompense": "89.4 (Futmind)",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Avant vendredi 19h",
-    "raison": "Note méta ≈89 contre 84,6 pour Mambimbi, 50 000 pts (9 de tes 86 + un 85) ; il finit vendredi 1er janv. 19h.",
+    "raison": "Note méta ≈89 contre 84,6 pour Mambimbi, 50 000 pts (9 de tes 86 + un 85) ; il finit vendredi 1er janv. 19h Dernier jour : demain 19h.",
     "url": "https://futmind.com/articles/26057/joao-pedro-sbc-88-ovr-winter-wildcards-for-50000-score"
    },
    {
-    "rang": 9,
+    "rang": 8,
     "nom": "Jobe Bellingham",
     "categorie": "Joueurs",
     "tier": "A",
@@ -1484,7 +1478,7 @@
     "cout_credits": 36100,
     "recompense": "Jobe Bellingham 88 MC/MDC Jokers Hiver (non éch., Interception+, 5★ mauvais pied, 86 DEF, 88 PHY)",
     "meta_recompense": "",
-    "expiration": "5 j",
+    "expiration": "4 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1494,7 +1488,7 @@
     "url": "https://www.futwiz.com/guides/fc-27-jobe-bellingham-sbc"
    },
    {
-    "rang": 10,
+    "rang": 9,
     "nom": "Thierno Barry",
     "categorie": "Joueurs",
     "tier": "A",
@@ -1502,9 +1496,9 @@
     "cout_credits": 20600,
     "recompense": "Thierno Barry 87 BU Jokers Hiver (Tir puissant+, 5★ mauvais pied)",
     "meta_recompense": "",
-    "expiration": "6 j",
+    "expiration": "5 j",
     "repetable": "Non",
-    "nouveau": true,
+    "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Bon rapport",
@@ -1512,7 +1506,7 @@
     "url": "https://www.fut.gg/sbc/players/27-335-thierno-barry/"
    },
    {
-    "rang": 11,
+    "rang": 10,
     "nom": "1/4 choix joueur Or 80+",
     "categorie": "Choix et packs",
     "tier": "A",
@@ -1520,7 +1514,7 @@
     "cout_credits": 3200,
     "recompense": "1 joueur Or 80+ au choix parmi 4",
     "meta_recompense": "",
-    "expiration": "5 j",
+    "expiration": "4 j",
     "repetable": "Oui",
     "nouveau": false,
     "votes_pct": null,
@@ -1528,6 +1522,24 @@
     "verdict": "Avec tes Ors 79-82",
     "raison": "5 Ors contre un 80+ choisi parmi 4 (≈3,2K) : bon recyclage des Ors du craft, répétable jusqu'au 4 janv.",
     "url": "https://futfc.gg/fc-sbc/"
+   },
+   {
+    "rang": 11,
+    "nom": "Víctor Muñoz",
+    "categorie": "Joueurs",
+    "tier": "B",
+    "cout_score": 85000,
+    "cout_credits": 60700,
+    "recompense": "Víctor Muñoz 88 MG Jokers Hiver (Liverpool, 96 de vitesse, non éch.)",
+    "meta_recompense": "",
+    "expiration": "6 j",
+    "repetable": "Non",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "Si fodder en trop",
+    "raison": "Une vingtaine de 86 : à faire seulement avec tes non-échangeables restants après João Pedro, Bellingham et Barry.",
+    "url": "https://unplayed.gg/blog/fc-27-victor-munoz-winter-wildcards-sbc"
    },
    {
     "rang": 12,
@@ -1538,13 +1550,13 @@
     "cout_credits": 11300,
     "recompense": "1 TOTW 83+ des équipes 1 à 15 (non éch.)",
     "meta_recompense": "",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Illimité",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Avec tes doublons",
-    "raison": "Deux de tes 86 en double donnent un TOTW 83+, qui nourrit ensuite le 10 × 82+ ; jusqu'au 1er janv.",
+    "raison": "Deux de tes 86 en double donnent un TOTW 83+, qui nourrit ensuite le 10 × 82+ ; jusqu'au 1er janv Dernier jour : demain 19h.",
     "url": "https://futmind.com/articles/26053/83-totw-1-15-upgrade-15000-score-for-83-totw-pack"
    },
    {
@@ -1556,7 +1568,7 @@
     "cout_credits": 50400,
     "recompense": "Sullivan 87 MD Jokers Hiver (non éch., 91 RAP, 4★ gestes, 4★ mauvais pied)",
     "meta_recompense": "",
-    "expiration": "3 j",
+    "expiration": "2 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1574,7 +1586,7 @@
     "cout_credits": 20000,
     "recompense": "10 Ors 82+",
     "meta_recompense": "",
-    "expiration": "13 j",
+    "expiration": "12 j",
     "repetable": "3 fois par jour",
     "nouveau": false,
     "votes_pct": 87,
@@ -1610,7 +1622,7 @@
     "cout_credits": 108200,
     "recompense": "Koundé 88 DC/DD/MD Jokers Hiver (non éch.)",
     "meta_recompense": "",
-    "expiration": "4 j",
+    "expiration": "3 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1628,53 +1640,17 @@
     "cout_credits": 18400,
     "recompense": "El Shaarawy 87 MOC (non éch., 5★ gestes et mauvais pied)",
     "meta_recompense": "89.6 (Futmind)",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Si tu joues avec un MOC",
-    "raison": "Pas cher (25 000 pts), mais ta 4-3-3 (2) n'a pas de MOC : seulement pour un 2e système.",
+    "raison": "Pas cher (25 000 pts), mais ta 4-3-3 (2) n'a pas de MOC : seulement pour un 2e système Dernier jour : demain 19h.",
     "url": "https://futmind.com/articles/26058/stephan-el-shaarawy-sbc-87-ovr-card-for-25000-score"
    },
    {
     "rang": 18,
-    "nom": "Matchs phares",
-    "categorie": "Choix et packs",
-    "tier": "B",
-    "cout_score": null,
-    "cout_credits": 16200,
-    "recompense": "Jumbo pack mixte Électrum (éch.)",
-    "meta_recompense": "",
-    "expiration": "24 h",
-    "repetable": "4 défis",
-    "nouveau": false,
-    "votes_pct": null,
-    "votes": null,
-    "verdict": "Avec tes doublons",
-    "raison": "Pack Électrum échangeable, 4 défis : fais-le avec tes doublons avant jeudi 31 déc.",
-    "url": "https://www.futwiz.com/sbcs/marquee-matchups/254"
-   },
-   {
-    "rang": 19,
-    "nom": "Sandro Tonali",
-    "categorie": "Joueurs",
-    "tier": "B",
-    "cout_score": 100000,
-    "cout_credits": 73500,
-    "recompense": "Tonali 88 DD/MDC/MC Jokers Hiver (non éch., 90 RAP, Contrôlé)",
-    "meta_recompense": "",
-    "expiration": "24 h",
-    "repetable": "Non",
-    "nouveau": false,
-    "votes_pct": null,
-    "votes": null,
-    "verdict": "Plus tard",
-    "raison": "100 000 pts (≈66K) pour un DD : seulement si Dähler est encore titulaire et qu'il te reste beaucoup de fodder ; finit jeudi.",
-    "url": "https://www.futwiz.com/sbcs/sandro-tonali/326"
-   },
-   {
-    "rang": 20,
     "nom": "1/3 choix Héros 86+ base ou Ultimate Scream",
     "categorie": "Choix et packs",
     "tier": "B",
@@ -1682,7 +1658,7 @@
     "cout_credits": 57800,
     "recompense": "1 Héros 86+ au choix parmi 3 (non éch.)",
     "meta_recompense": "",
-    "expiration": "10 j",
+    "expiration": "9 j",
     "repetable": "Oui",
     "nouveau": false,
     "votes_pct": null,
@@ -1692,7 +1668,7 @@
     "url": "https://www.futwiz.com/sbcs"
    },
    {
-    "rang": 21,
+    "rang": 19,
     "nom": "Uli Hoeneß",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1700,7 +1676,7 @@
     "cout_credits": 195400,
     "recompense": "Hoeneß 89 BU Héros Jokers Hiver (non éch.) + 3 grands packs Or échangeables",
     "meta_recompense": "",
-    "expiration": "9 j",
+    "expiration": "8 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1710,7 +1686,7 @@
     "url": "https://futmind.com/articles/26056/uli-hoeness-sbc-89-ovr-hero-for-270000-score"
    },
    {
-    "rang": 22,
+    "rang": 20,
     "nom": "Claudio Marchisio",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1718,7 +1694,7 @@
     "cout_credits": 236900,
     "recompense": "Marchisio 89 MC/MDC/MG Héros Jokers Hiver",
     "meta_recompense": "",
-    "expiration": "18 j",
+    "expiration": "17 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1728,7 +1704,7 @@
     "url": "https://www.futwiz.com/sbcs"
    },
    {
-    "rang": 23,
+    "rang": 21,
     "nom": "1/3 choix j. mix campagne 86+",
     "categorie": "Choix et packs",
     "tier": "B",
@@ -1736,7 +1712,7 @@
     "cout_credits": 55100,
     "recompense": "1 joueur 86+ au choix parmi 3 (non éch.)",
     "meta_recompense": "",
-    "expiration": "22 j",
+    "expiration": "21 j",
     "repetable": "Oui",
     "nouveau": false,
     "votes_pct": null,
@@ -1746,7 +1722,7 @@
     "url": "https://futmind.com/articles/26054/1-of-3-86-campaign-mix-player-pick-75000-score-guide"
    },
    {
-    "rang": 24,
+    "rang": 22,
     "nom": "Bukayo Saka",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1754,7 +1730,7 @@
     "cout_credits": 216400,
     "recompense": "Saka 89 AG Jokers Hiver (non éch., 5★ gestes, 4★ mauvais pied)",
     "meta_recompense": "",
-    "expiration": "10 j",
+    "expiration": "9 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1764,7 +1740,7 @@
     "url": "https://www.futwiz.com/sbcs/bukayo-saka/315"
    },
    {
-    "rang": 25,
+    "rang": 23,
     "nom": "Jairzinho",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1772,7 +1748,7 @@
     "cout_credits": 231900,
     "recompense": "Jairzinho 87 AD Icône Jokers Hiver",
     "meta_recompense": "88.2",
-    "expiration": "9 j",
+    "expiration": "8 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 85,
@@ -1782,7 +1758,7 @@
     "url": "https://www.easysbc.io/fr/sbc/jairzinho/298"
    },
    {
-    "rang": 26,
+    "rang": 24,
     "nom": "Ligue et nation avancé",
     "categorie": "Fondamentaux",
     "tier": "B",
@@ -1800,7 +1776,7 @@
     "url": "https://www.futwiz.com/sbcs/league-nation-advanced/10"
    },
    {
-    "rang": 27,
+    "rang": 25,
     "nom": "POTM de novembre de Serie A",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1808,7 +1784,7 @@
     "cout_credits": 35400,
     "recompense": "Donyell Malen 87 BU (POTM Serie A)",
     "meta_recompense": "84.2",
-    "expiration": "8 j",
+    "expiration": "7 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 76,
@@ -1818,7 +1794,7 @@
     "url": "https://www.easysbc.io/fr/sbc/serie-a-potm-november/264"
    },
    {
-    "rang": 28,
+    "rang": 26,
     "nom": "POTM de novembre de Premier League",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1826,7 +1802,7 @@
     "cout_credits": 52700,
     "recompense": "Florian Wirtz 88 MOC (POTM Premier League)",
     "meta_recompense": "",
-    "expiration": "9 j",
+    "expiration": "8 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
@@ -1836,7 +1812,7 @@
     "url": "https://www.futwiz.com/sbcs/premier-league-potm-november/278"
    },
    {
-    "rang": 29,
+    "rang": 27,
     "nom": "Marek Hamšík",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1844,7 +1820,7 @@
     "cout_credits": 110400,
     "recompense": "Hamšík 89 BU Héros Jokers Hiver",
     "meta_recompense": "88.6",
-    "expiration": "4 j",
+    "expiration": "3 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 74,
@@ -1854,7 +1830,7 @@
     "url": "https://www.easysbc.io/fr/sbc/marek-hamsik/306"
    },
    {
-    "rang": 30,
+    "rang": 28,
     "nom": "Nico O'Reilly",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1862,17 +1838,17 @@
     "cout_credits": 132000,
     "recompense": "O'Reilly 88 MDC Jokers Hiver (non éch.)",
     "meta_recompense": "",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Seulement si fodder en trop",
-    "raison": "Upgrade sur Manzambi (84,1), mais 180K de score = la moitié de ton fodder.",
+    "raison": "Upgrade sur Manzambi (84,1), mais 180K de score = la moitié de ton fodder Dernier jour : demain 19h.",
     "url": "https://www.futwiz.com/sbcs/nico-oreilly/309"
    },
    {
-    "rang": 31,
+    "rang": 29,
     "nom": "Bremer",
     "categorie": "Joueurs",
     "tier": "B",
@@ -1880,7 +1856,7 @@
     "cout_credits": 132000,
     "recompense": "Bremer 88 DC Jokers Hiver",
     "meta_recompense": "88.4",
-    "expiration": "3 j",
+    "expiration": "2 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 68,
@@ -1890,7 +1866,7 @@
     "url": "https://www.easysbc.io/fr/sbc/bremer/311"
    },
    {
-    "rang": 32,
+    "rang": 30,
     "nom": "Relance Bronze et Argent",
     "categorie": "Fondamentaux",
     "tier": "B",
@@ -1908,7 +1884,7 @@
     "url": "https://www.easysbc.io/fr/sbc/bronze-and-silver-re-roll/8"
    },
    {
-    "rang": 33,
+    "rang": 31,
     "nom": "1/4 choix j. Bilan de l'année",
     "categorie": "Choix et packs",
     "tier": "B",
@@ -1916,7 +1892,7 @@
     "cout_credits": 45300,
     "recompense": "1/4 joueur SBC de nov.",
     "meta_recompense": "",
-    "expiration": "14 j",
+    "expiration": "13 j",
     "repetable": "1 fois",
     "nouveau": false,
     "votes_pct": 62,
@@ -1926,7 +1902,7 @@
     "url": "https://www.easysbc.io/fr/sbc/1-of-4-year-in-review-player-pick/276"
    },
    {
-    "rang": 34,
+    "rang": 32,
     "nom": "Renfort UEFA RTTK et Star Performer",
     "categorie": "Choix et packs",
     "tier": "C",
@@ -1934,9 +1910,9 @@
     "cout_credits": 33000,
     "recompense": "1 carte UEFA RTTK ou Star Performer au hasard",
     "meta_recompense": "",
-    "expiration": "6 j",
+    "expiration": "5 j",
     "repetable": "1 par jour",
-    "nouveau": true,
+    "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Pas maintenant",
@@ -1944,7 +1920,7 @@
     "url": "https://www.futevolution.com/news/fc-27-new-sbcs-december-30"
    },
    {
-    "rang": 35,
+    "rang": 33,
     "nom": "Renfort Thunderstruck",
     "categorie": "Choix et packs",
     "tier": "C",
@@ -1952,7 +1928,7 @@
     "cout_credits": 26000,
     "recompense": "1 Thunderstruck au hasard, sans Icône (non éch.)",
     "meta_recompense": "",
-    "expiration": "7 j",
+    "expiration": "6 j",
     "repetable": "2 fois tous les 3 j",
     "nouveau": false,
     "votes_pct": null,
@@ -1962,7 +1938,7 @@
     "url": "https://www.futwiz.com/sbcs/thunderstruck-upgrade/317"
    },
    {
-    "rang": 36,
+    "rang": 34,
     "nom": "POTM de novembre de LALIGA",
     "categorie": "Joueurs",
     "tier": "C",
@@ -1970,17 +1946,17 @@
     "cout_credits": 18600,
     "recompense": "Yassir Zabiri 86 BU (POTM LALIGA)",
     "meta_recompense": "",
-    "expiration": "2 j",
+    "expiration": "24 h",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": null,
     "votes": null,
     "verdict": "Bof",
-    "raison": "Zabiri 86 BU, pas prioritaire : João Pedro est bien meilleur pour ton attaque.",
+    "raison": "Zabiri 86 BU, pas prioritaire : João Pedro est bien meilleur pour ton attaque Dernier jour : demain 19h.",
     "url": "https://www.futwiz.com/sbcs/laliga-potm-november/247"
    },
    {
-    "rang": 37,
+    "rang": 35,
     "nom": "Renfort Icône base",
     "categorie": "Icônes",
     "tier": "C",
@@ -1988,7 +1964,7 @@
     "cout_credits": 198000,
     "recompense": "1 Icône de base",
     "meta_recompense": "",
-    "expiration": "14 j",
+    "expiration": "13 j",
     "repetable": "1 fois",
     "nouveau": false,
     "votes_pct": 42,
@@ -1998,7 +1974,7 @@
     "url": "https://www.easysbc.io/fr/sbc/base-icon-upgrade/283"
    },
    {
-    "rang": 38,
+    "rang": 36,
     "nom": "POTM de novembre de Ligue 1",
     "categorie": "Joueurs",
     "tier": "C",
@@ -2006,7 +1982,7 @@
     "cout_credits": 11300,
     "recompense": "Amine Gouiri 86 BU (POTM Ligue 1)",
     "meta_recompense": "83.5",
-    "expiration": "15 j",
+    "expiration": "14 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 31,
@@ -2016,7 +1992,7 @@
     "url": "https://www.easysbc.io/fr/sbc/ligue-1-potm-november/301"
    },
    {
-    "rang": 39,
+    "rang": 37,
     "nom": "Jalon de la galerie",
     "categorie": "Fondamentaux",
     "tier": "C",
@@ -2034,7 +2010,7 @@
     "url": "https://www.futwiz.com/sbcs/gallery-milestone-sbc/153"
    },
    {
-    "rang": 40,
+    "rang": 38,
     "nom": "Intro aux SBC joueurs",
     "categorie": "Fondamentaux",
     "tier": "C",
@@ -2052,7 +2028,7 @@
     "url": "https://www.futwiz.com/sbcs/intro-to-player-sbcs/20"
    },
    {
-    "rang": 41,
+    "rang": 39,
     "nom": "Intro aux SBC simplifiés",
     "categorie": "Fondamentaux",
     "tier": "C",
@@ -2070,7 +2046,7 @@
     "url": "https://www.futwiz.com/sbcs/intro-to-streamlined-sbcs/7"
    },
    {
-    "rang": 42,
+    "rang": 40,
     "nom": "Intro aux SBC d'amélioration",
     "categorie": "Fondamentaux",
     "tier": "C",
@@ -2088,7 +2064,7 @@
     "url": "https://www.futwiz.com/sbcs/intro-to-upgrade-sbcs/3"
    },
    {
-    "rang": 43,
+    "rang": 41,
     "nom": "Intro aux SBC",
     "categorie": "Fondamentaux",
     "tier": "C",
@@ -2106,7 +2082,7 @@
     "url": "https://www.futwiz.com/sbcs/intro-to-sbcs/1"
    },
    {
-    "rang": 44,
+    "rang": 42,
     "nom": "Renfort Campagnes mix 86+",
     "categorie": "Choix et packs",
     "tier": "C",
@@ -2114,7 +2090,7 @@
     "cout_credits": 29700,
     "recompense": "1 carte campagne 86+ au hasard (non éch.)",
     "meta_recompense": "",
-    "expiration": "22 j",
+    "expiration": "21 j",
     "repetable": "Oui",
     "nouveau": false,
     "votes_pct": null,
@@ -2124,7 +2100,25 @@
     "url": "https://futmind.com/articles/26055/86-campaign-mix-upgrade-40000-score-ends-jan-21"
    },
    {
-    "rang": 45,
+    "rang": 43,
+    "nom": "Défi Jokers Hiver 5",
+    "categorie": "Choix et packs",
+    "tier": "Skip",
+    "cout_score": null,
+    "cout_credits": 2900,
+    "recompense": "Gros pack Or",
+    "meta_recompense": "",
+    "expiration": "2 j",
+    "repetable": "Non",
+    "nouveau": true,
+    "votes_pct": null,
+    "votes": null,
+    "verdict": "À éviter",
+    "raison": "Un pack Or pour ≈2,9K : garde ce fodder pour les SBC joueurs et Running Riot.",
+    "url": "https://futfc.gg/fc-sbc/"
+   },
+   {
+    "rang": 44,
     "nom": "POTM de novembre de Bundesliga",
     "categorie": "Joueurs",
     "tier": "Skip",
@@ -2132,7 +2126,7 @@
     "cout_credits": 11600,
     "recompense": "Niclas Füllkrug 86 BU (POTM Bundesliga)",
     "meta_recompense": "78.2",
-    "expiration": "8 j",
+    "expiration": "7 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 23,
@@ -2142,7 +2136,7 @@
     "url": "https://www.easysbc.io/fr/sbc/bundesliga-potm-november/263"
    },
    {
-    "rang": 46,
+    "rang": 45,
     "nom": "POTM Liga F novembre",
     "categorie": "Joueurs",
     "tier": "Skip",
@@ -2150,7 +2144,7 @@
     "cout_credits": 13800,
     "recompense": "Synne Jensen 86 BU (POTM Liga F)",
     "meta_recompense": "82.0",
-    "expiration": "6 j",
+    "expiration": "5 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 23,
@@ -2160,7 +2154,7 @@
     "url": "https://www.easysbc.io/fr/sbc/liga-f-potm-november/252"
    },
    {
-    "rang": 47,
+    "rang": 46,
     "nom": "Choix j. Icône de base JdM",
     "categorie": "Icônes",
     "tier": "Skip",
@@ -2168,7 +2162,7 @@
     "cout_credits": 301700,
     "recompense": "1/3 Rummenigge, Totti, Cafu",
     "meta_recompense": "",
-    "expiration": "7 j",
+    "expiration": "6 j",
     "repetable": "Non",
     "nouveau": false,
     "votes_pct": 20,
@@ -2178,7 +2172,7 @@
     "url": "https://www.easysbc.io/fr/sbc/base-icon-matchday-player-pick/270"
    },
    {
-    "rang": 48,
+    "rang": 47,
     "nom": "1/3 choix j. Icône de base",
     "categorie": "Icônes",
     "tier": "Skip",
@@ -2186,7 +2180,7 @@
     "cout_credits": 352200,
     "recompense": "1/3 Icône de base",
     "meta_recompense": "",
-    "expiration": "14 j",
+    "expiration": "13 j",
     "repetable": "2 fois",
     "nouveau": false,
     "votes_pct": 18,
@@ -2196,7 +2190,7 @@
     "url": "https://www.easysbc.io/fr/sbc/1-of-3-base-icon-player-pick/284"
    },
    {
-    "rang": 49,
+    "rang": 48,
     "nom": "Amélioration Or",
     "categorie": "Fondamentaux",
     "tier": "Skip",
@@ -2214,7 +2208,7 @@
     "url": "https://www.easysbc.io/fr/sbc/gold-upgrade/6"
    },
    {
-    "rang": 50,
+    "rang": 49,
     "nom": "Renfort Bronze",
     "categorie": "Fondamentaux",
     "tier": "Skip",
@@ -2232,7 +2226,7 @@
     "url": "https://www.easysbc.io/fr/sbc/bronze-upgrade/4"
    },
    {
-    "rang": 51,
+    "rang": 50,
     "nom": "Amélioration Argent",
     "categorie": "Fondamentaux",
     "tier": "Skip",
