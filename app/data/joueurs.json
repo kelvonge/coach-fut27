@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T18:15:00Z",
- "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos), FUTBIN (prix, taille, pied, club, body), FUTWIZ et Unplayed (TOTW 16), FUT Mind et FIFPlay (fiches)",
+ "updated": "2027-01-01T18:45:00Z",
+ "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos, accélération, body, taille), FUTBIN (prix), FUT Mind (Running Riot : notes méta, stats, PlayStyles), Unplayed et FUTWIZ (fiches)",
  "joueurs": [
   {
    "nom": "Álvaro Carreras",
@@ -225,14 +225,16 @@
    "playstyles_plus": [],
    "playstyles": [],
    "pays": "Allemagne",
-   "championnat": "",
-   "club": "",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
+   "championnat": "Icônes",
+   "club": "ICON",
+   "acceleration": "Contrôlé",
+   "body": "Moyen et normal",
+   "taille": "1,74 m",
+   "pied": "Droit",
    "url": "https://www.fut.gg/players/238435-lothar-matthaus/27-238435/",
-   "dans_club": false
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-238435.3c49eac48e0bf251cc1d5a91c5dc415795cc251ca60745cb2ac54737aea3ef66.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/112658.a596b4bb1336f9a23fc92b5b97a3adb65801b027cd433a9221e465cda856edb1.png"
   },
   {
    "nom": "Lamine Yamal",
@@ -284,11 +286,13 @@
    "championnat": "LALIGA EA SPORTS",
    "club": "Real Madrid",
    "acceleration": "Explosif",
-   "body": "",
+   "body": "Unique",
    "taille": "1,82 m",
    "pied": "Droit",
-   "url": "https://www.fifplay.com/fc-27/players/84117827/kylian-mbappe/",
-   "dans_club": false
+   "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-84117827/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84117827.2ce230b13a4b47c1ebf2831ae64baa3101372c667b6b2826db0c5df94f937792.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/243.91bcdcb7c4fc4d252fa90d2309eb6fcd1d9527b8d20728fd5f4d473117bef243.png"
   },
   {
    "nom": "Thierry Correia",
@@ -318,11 +322,13 @@
    "championnat": "Serie A Enilive",
    "club": "Venezia",
    "acceleration": "Contrôlé",
-   "body": "",
+   "body": "Moyen et normal",
    "taille": "1,76 m",
    "pied": "Droit",
    "url": "https://www.fut.gg/players/247832-thierry-correia/27-50579480/",
-   "dans_club": false
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50579480.f63ca0436c5b943198d8f783e34ca657747a4765946cf001b96f2dd0efae5593.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/205.f33150e7a5af4f472ccd273f300f7d4bc408c7bb3749fe632ede1d670d757b5f.png"
   },
   {
    "nom": "Kyle Walker",
@@ -877,7 +883,7 @@
    "championnat": "LALIGA EA SPORTS",
    "club": "Atlético de Madrid",
    "acceleration": "Allongé",
-   "body": "",
+   "body": "Unique",
    "taille": "1,88 m",
    "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/jan-oblak/common/200389",
@@ -1241,8 +1247,8 @@
    "pays": "Uruguay",
    "championnat": "LALIGA EA SPORTS",
    "club": "Real Madrid",
-   "acceleration": "",
-   "body": "",
+   "acceleration": "Contrôlé",
+   "body": "Unique",
    "taille": "1,82 m",
    "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/federico-valverde/common/239053",
@@ -1694,7 +1700,7 @@
    "championnat": "Serie A Enilive",
    "club": "Lombardia FC",
    "acceleration": "Contrôlé",
-   "body": "",
+   "body": "Unique",
    "taille": "1,85 m",
    "pied": "Droit",
    "url": "https://www.easysbc.io/fr/players/curtis-jones/thunderstruck/50574082",
@@ -1936,7 +1942,7 @@
    "championnat": "Serie A Enilive",
    "club": "Milano FC",
    "acceleration": "Explosif",
-   "body": "",
+   "body": "Moyen et fin",
    "taille": "1,72 m",
    "pied": "Droit",
    "dans_club": false,
@@ -1969,7 +1975,7 @@
    "championnat": "MLS",
    "club": "Orlando City",
    "acceleration": "Explosif",
-   "body": "",
+   "body": "Unique",
    "taille": "1,76 m",
    "pied": "Gauche",
    "dans_club": false,
@@ -2010,7 +2016,7 @@
    "championnat": "Premier League",
    "club": "Tottenham",
    "acceleration": "Contrôlé",
-   "body": "",
+   "body": "Unique",
    "taille": "1,81 m",
    "pied": "Droit",
    "dans_club": false,
@@ -2047,7 +2053,7 @@
    "championnat": "Serie A Enilive",
    "club": "Fiorentina",
    "acceleration": "Contrôlé",
-   "body": "",
+   "body": "Unique",
    "taille": "1,92 m",
    "pied": "Droit",
    "dans_club": false,
@@ -2243,18 +2249,18 @@
    "tier": "",
    "role": "Ailier",
    "prix": 0,
-   "gestes": 0,
-   "mauvais_pied": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
    "playstyles_plus": [],
    "playstyles": [],
    "pays": "Espagne",
    "championnat": "Premier League",
    "club": "Liverpool",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
-   "url": "https://www.ea.com/games/ea-sports-fc/ratings/player-ratings/victor-munoz/76042",
+   "acceleration": "Explosif",
+   "body": "Moyen et normal",
+   "taille": "1,73 m",
+   "pied": "Droit",
+   "url": "https://www.fut.gg/players/76042-victor-munoz-villanueva-victor-munoz/27-50407690/",
    "dans_club": false,
    "stats": {
     "RAP": 96,
@@ -2263,7 +2269,9 @@
     "DRI": 89,
     "DEF": 60,
     "PHY": 75
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50407690.5e88dc4d66af62dbdb3ebeda51a0532116eb86c0856c1b67325b324ac96c35cb.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/9.955494d96c8ef8164db50d2ac1a2f2cadd7e59b8dd55e131ddd2a3cea3d8870a.png"
   },
   {
    "nom": "Erling Haaland",
@@ -2287,11 +2295,11 @@
    "pays": "Norvège",
    "championnat": "Premier League",
    "club": "Manchester City",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
+   "acceleration": "Allongé",
+   "body": "Unique",
+   "taille": "1,95 m",
    "pied": "Gauche",
-   "url": "https://www.futwiz.com/fc27/player/erling-haaland/121693",
+   "url": "https://www.fut.gg/players/239085-erling-haaland/27-151234029/",
    "dans_club": false,
    "stats": {
     "RAP": 89,
@@ -2300,7 +2308,9 @@
     "DRI": 83,
     "DEF": 50,
     "PHY": 91
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-151234029.ed96a971bda6cbebea75b4ce99d4ac2b975d624cc9f0e0e19ebf94c57b541689.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/10.cc6123c8e321e6bfad5d5bbbcd0579269055f59e34cbe660c1b60eb5562377b1.png"
   },
   {
    "nom": "Marcus Rashford",
@@ -2324,11 +2334,11 @@
    "pays": "Angleterre",
    "championnat": "Premier League",
    "club": "Manchester United",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
-   "url": "https://unplayed.gg/blog/fc-27-totw-16",
+   "acceleration": "Contrôlé",
+   "body": "Unique",
+   "taille": "1,88 m",
+   "pied": "Droit",
+   "url": "https://www.fut.gg/players/231677-marcus-rashford/27-67340541/",
    "dans_club": false,
    "stats": {
     "RAP": 93,
@@ -2337,7 +2347,9 @@
     "DRI": 84,
     "DEF": 36,
     "PHY": 72
-   }
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-67340541.be1c8b7dd8417d80bfa481c36bbd10900a10e600c03a3b2d83a663c72565dcc5.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/11.ee0eb00b5aa0e747f1a492a00d34f390c00bab4e63ef22fda2fdb07514a5b79d.png"
   },
   {
    "nom": "Cole Palmer",
@@ -2364,11 +2376,11 @@
    "pays": "Angleterre",
    "championnat": "Premier League",
    "club": "Chelsea",
-   "acceleration": "",
-   "body": "",
-   "taille": "",
-   "pied": "",
-   "url": "https://unplayed.gg/blog/fc-27-totw-16",
+   "acceleration": "Contrôlé",
+   "body": "Grand et fin",
+   "taille": "1,85 m",
+   "pied": "Gauche",
+   "url": "https://www.fut.gg/players/257534-cole-palmer/27-84143614/",
    "dans_club": false,
    "stats": {
     "RAP": 85,
@@ -2377,6 +2389,223 @@
     "DRI": 87,
     "DEF": 52,
     "PHY": 65
+   },
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-84143614.00c8976ffbd47d3353aa311ab7eb961c42d4c4e77ba881d04ac85692dcf1f41a.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/5.60213e35ed10001a541717a214704362e6f4b1098beb16a0511aabd13d242bc0.png"
+  },
+  {
+   "nom": "Derry Scherhant",
+   "note": 87,
+   "postes": [
+    "AG",
+    "MG",
+    "MOC",
+    "BU"
+   ],
+   "carte": "Running Riot",
+   "meta": 90.8,
+   "tier": "A",
+   "role": "Attaquant avancé",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Rapide"
+   ],
+   "playstyles": [
+    "Tir rasant appuyé",
+    "Révolutionnaire",
+    "Passe incisive",
+    "Technique",
+    "Contrôle"
+   ],
+   "pays": "Allemagne",
+   "championnat": "Bundesliga",
+   "club": "SC Freiburg",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/25.55426cf9184be0f51d274c61be526e1ef7c1e458e356712401071a82b499caa6.png",
+   "stats": {
+    "RAP": 90,
+    "TIR": 86,
+    "PAS": 85,
+    "DRI": 86,
+    "DEF": 41,
+    "PHY": 76
+   }
+  },
+  {
+   "nom": "Fermín López",
+   "note": 88,
+   "postes": [
+    "MOC",
+    "MC",
+    "MG",
+    "AG"
+   ],
+   "carte": "Running Riot",
+   "meta": 92.9,
+   "tier": "S",
+   "role": "Box-to-box",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Passe incisive"
+   ],
+   "playstyles": [
+    "Tir rasant appuyé",
+    "Révolutionnaire",
+    "Passe fusante",
+    "Génie",
+    "Contrôle",
+    "Résiste au pressing"
+   ],
+   "pays": "Espagne",
+   "championnat": "LALIGA EA SPORTS",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.fut.gg/players/277179-fermin-lopez-marin-fermin/27-117717691/",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "",
+   "stats": {
+    "RAP": 87,
+    "TIR": 88,
+    "PAS": 85,
+    "DRI": 88,
+    "DEF": 74,
+    "PHY": 84
+   }
+  },
+  {
+   "nom": "Ivan Toney",
+   "note": 87,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Running Riot",
+   "meta": 89.2,
+   "tier": "A",
+   "role": "Attaquant avancé",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Tir rasant appuyé"
+   ],
+   "playstyles": [
+    "Tir en finesse",
+    "Ballon piqué",
+    "Technique",
+    "Lutte"
+   ],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://www.fut.gg/players/212228-ivan-toney/27-117652740/",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "",
+   "stats": {
+    "RAP": 86,
+    "TIR": 89,
+    "PAS": 77,
+    "DRI": 85,
+    "DEF": 58,
+    "PHY": 88
+   }
+  },
+  {
+   "nom": "James Trafford",
+   "note": 86,
+   "postes": [
+    "G"
+   ],
+   "carte": "Running Riot",
+   "meta": 89.7,
+   "tier": "A",
+   "role": "Gardien",
+   "prix": 0,
+   "gestes": 1,
+   "mauvais_pied": 3,
+   "playstyles_plus": [],
+   "playstyles": [],
+   "pays": "Angleterre",
+   "championnat": "",
+   "club": "",
+   "acceleration": "",
+   "body": "",
+   "taille": "",
+   "pied": "",
+   "url": "https://futmind.com/articles/26704/league-titans-earn-86-james-trafford-by-jan-8",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "",
+   "stats": {
+    "PLO": 86,
+    "JAM": 85,
+    "DEG": 86,
+    "REF": 88,
+    "VIT": 55,
+    "POS": 84
+   }
+  },
+  {
+   "nom": "James Rodríguez",
+   "note": 87,
+   "postes": [
+    "MOC",
+    "MC",
+    "AD"
+   ],
+   "carte": "Jokers Hiver",
+   "meta": "",
+   "tier": "",
+   "role": "Meneur",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 5,
+   "playstyles_plus": [
+    "Passe fusante"
+   ],
+   "playstyles": [
+    "Tir puissant",
+    "Tir rasant appuyé",
+    "Passe incisive",
+    "Génie",
+    "Technique"
+   ],
+   "pays": "Colombie",
+   "championnat": "Liga Colombia",
+   "club": "Atl. Nacional",
+   "acceleration": "Explosif",
+   "body": "Moyen et normal",
+   "taille": "1,80 m",
+   "pied": "Gauche",
+   "url": "https://www.fut.gg/players/198710-james-rodriguez/27-50530358/",
+   "dans_club": false,
+   "photo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=300,format=auto/2027/player-item/27-50530358.b9f9a6626358e19a870d5aef4cce7fca248bcf14f70ef6c3fca792d5486edc9f.webp",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=80,format=auto/2027/club/101100.cd4c21105a4b32fdc7c17068b59fdba9380049b82a9ffc34f1b5b3e0aaee9240.png",
+   "stats": {
+    "RAP": 87,
+    "TIR": 89,
+    "PAS": 92,
+    "DRI": 88,
+    "DEF": 55,
+    "PHY": 72
    }
   }
  ]
