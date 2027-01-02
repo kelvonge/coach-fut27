@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:45:00Z",
+ "updated": "2027-01-02T18:45:00Z",
  "source": "EasySBC (notes méta, stats, PlayStyles), FUT.GG (photos, logos, accélération, body, taille), FUTBIN (prix), FUT Mind (Running Riot : notes méta, stats, PlayStyles), Unplayed et FUTWIZ (fiches)",
  "joueurs": [
   {
@@ -2468,7 +2468,7 @@
    ],
    "pays": "Espagne",
    "championnat": "LALIGA EA SPORTS",
-   "club": "",
+   "club": "FC Barcelone",
    "acceleration": "",
    "body": "",
    "taille": "",
@@ -2544,16 +2544,16 @@
    "playstyles_plus": [],
    "playstyles": [],
    "pays": "Angleterre",
-   "championnat": "",
-   "club": "",
+   "championnat": "Premier League",
+   "club": "Leeds United",
    "acceleration": "",
    "body": "",
-   "taille": "",
+   "taille": "1,92 m",
    "pied": "",
    "url": "https://futmind.com/articles/26704/league-titans-earn-86-james-trafford-by-jan-8",
    "dans_club": false,
    "photo": "",
-   "club_logo": "",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,width=40,format=auto/2027/club/8.dd81045971b62b8a8ddc5806f24011bade4bad0d5af4cd545c8fb11360f45a6d.png",
    "stats": {
     "PLO": 86,
     "JAM": 85,
@@ -2606,6 +2606,93 @@
     "DRI": 88,
     "DEF": 55,
     "PHY": 72
+   }
+  },
+  {
+   "nom": "Evanilson",
+   "note": 88,
+   "postes": [
+    "BU",
+    "MOC"
+   ],
+   "carte": "Running Riot",
+   "meta": 90.1,
+   "tier": "A",
+   "role": "Attaquant avancé",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Tir en finesse"
+   ],
+   "playstyles": [
+    "Tir rasant appuyé",
+    "Passe incisive",
+    "Technique",
+    "Contrôle",
+    "Lutte"
+   ],
+   "pays": "Brésil",
+   "championnat": "Premier League",
+   "club": "AFC Bournemouth",
+   "acceleration": "",
+   "body": "",
+   "taille": "1,83 m",
+   "pied": "",
+   "url": "https://www.fut.gg/players/256612-evanilson/27-50588260/",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=80/2027/club/1943.062458016f65bf7790c24e87919cdf2076d2a645937cf60f058f8c8b02d1e48b.png",
+   "stats": {
+    "RAP": 88,
+    "TIR": 87,
+    "PAS": 80,
+    "DRI": 86,
+    "DEF": 40,
+    "PHY": 83
+   }
+  },
+  {
+   "nom": "Gustavo Varela",
+   "note": 86,
+   "postes": [
+    "BU"
+   ],
+   "carte": "Running Riot",
+   "meta": 89.9,
+   "tier": "A",
+   "role": "Attaquant avancé",
+   "prix": 0,
+   "gestes": 4,
+   "mauvais_pied": 4,
+   "playstyles_plus": [
+    "Tir en finesse"
+   ],
+   "playstyles": [
+    "Foulée rapide",
+    "Tir rasant appuyé",
+    "Révolutionnaire",
+    "Résiste au pressing",
+    "Lutte"
+   ],
+   "pays": "Portugal",
+   "championnat": "Serie A Enilive",
+   "club": "AC Monza",
+   "acceleration": "",
+   "body": "",
+   "taille": "1,84 m",
+   "pied": "",
+   "url": "https://www.fut.gg/players/72337-gustavo-miguel-pereira-s-varela-gustavo-varela/27-117512849/",
+   "dans_club": false,
+   "photo": "",
+   "club_logo": "",
+   "stats": {
+    "RAP": 89,
+    "TIR": 86,
+    "PAS": 75,
+    "DRI": 86,
+    "DEF": 42,
+    "PHY": 82
    }
   }
  ]
